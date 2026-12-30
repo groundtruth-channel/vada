@@ -23,7 +23,9 @@ VADA is the current project name.
 
 ## Repository map
 
-The documentation structure and registers will be established under `docs/`. Until then, this README is only the initial repository charter; it is not a complete project specification.
+- `docs/00-governance/AI_COLLABORATION_PROTOCOL.md`: owner-issued collaboration, response-format, and knowledge-continuity rules. This is a working-governance document, not a product specification.
+- `docs/00-governance/INITIAL_SOURCE_INVENTORY.md`: preliminary source inventory and recovery status.
+- `docs/00-governance/PRODUCT_DISCOVERY_PROGRESS.md`: dated product-discovery findings, open questions, and progress history.
 
 ## Change control
 
