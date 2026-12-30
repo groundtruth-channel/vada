@@ -261,3 +261,48 @@ The next inquiry must determine:
 - how to handle a dispute that remains unresolved indefinitely without either keeping every topic permanently active or falsely declaring it settled.
 
 **Current status:** The distinction between objection, evidence assessment, administrative action, and factual resolution is analytically established for continued discussion. The rules for ending or time-bounding an unresolved dispute remain open. No technical design, implementation, or final policy is authorized.
+
+
+## 13. Discussion update — administrative suspension without epistemic closure
+
+**Date:** 2026-12-30  
+**Status:** Analytical distinctions retained; final closure rules remain unresolved and no owner-approved policy is recorded.
+
+The latest analysis distinguishes three different outcomes that must not be collapsed:
+- **Factual resolution:** the available evidence establishes what happened, to the degree the matter permits.
+- **Ending active waiting/inquiry:** an authorized administrative decision stops or pauses the current effort to obtain further information.
+- **Operational disposition:** an authorized decision determines what the organization will do despite any remaining uncertainty.
+
+### 13.1 Stable analytical distinctions
+
+- Ending an inquiry does not establish the truth of either side of an unresolved disagreement.
+- An operational decision may be necessary before factual resolution; the record must preserve that it was made under uncertainty.
+- The status of the underlying factual disagreement must remain distinct from the status of the operational action and from whether active investigation is continuing.
+- Elapsed time, lack of objection, or continuation of an operational course does not establish consent or factual truth.
+- A later piece of evidence may justify reassessment without erasing the earlier decision or the information available when it was made.
+- A decision can be temporary, conditional, or reviewable, but those labels need meaningful review triggers or conditions; otherwise “temporary” can become permanent in practice.
+- A low-attention or suspended topic cannot be equated with abandonment. If monitoring is retained, its scope, triggers, and limitations must remain explicit; “silent monitoring” should not be assumed to be complete or cost-free.
+- The value of further inquiry depends not only on its expected ability to change a decision, but also on potential harm, time sensitivity, reversibility, information availability, and the cost of delay. VADA may estimate and explain these factors; authority to stop an inquiry must remain with an appropriately authorized person or governance process.
+- A subsequent decision that changes the practical effect of an earlier decision does not rewrite the historical fact that the earlier decision was made. The record should distinguish supersession of an action from erasure of its history.
+
+### 13.2 Qualifications and unresolved risks
+
+- “The owner decides” is not a universal rule until the company's authority structure is understood. Decision rights may be constrained by law, governance, delegated roles, contractual obligations, or the rights of other parties.
+- A real-world event may make a particular action obsolete or impossible, but it does not necessarily resolve every underlying question or remove consequences and liabilities already created.
+- An indefinite “suspended-open” state may preserve epistemic honesty but can also conceal neglect. Conversely, mandatory periodic review of every suspended topic may waste resources and create notification fatigue. The appropriate balance is unresolved.
+- A “final closure” should not be defined as a guarantee that no new evidence can ever matter. It may be possible to close a particular operational process or declare that no further action is currently warranted while retaining a documented route for reopening if specified material evidence or events emerge.
+- The proposal that every suspended topic receive periodic review is not yet validated. Review frequency, event-driven triggers, monitoring coverage, and the circumstances in which monitoring may stop require separate examination.
+- “Cost of further inquiry exceeds expected value” is a decision aid, not a self-executing mathematical threshold. Estimates may be incomplete, and a low expected information value does not automatically override legal, safety, or other mandatory duties.
+
+### 13.3 Next unresolved question — what can legitimately end a suspended topic?
+
+The next analysis must distinguish at least:
+1. factual resolution;
+2. operational completion or obsolescence (the relevant action is no longer possible or needed);
+3. an authorized decision to cease further inquiry or follow-up;
+4. retention of a historical record with a defined reopening condition;
+5. exceptional cases where legal, safety, contractual, or governance duties require continued action or retention.
+
+It must test whether “final closure” can mean final for a defined purpose and scope, rather than an assertion that the underlying truth can never be revisited. It must also examine who can authorize each kind of closure, what evidence or external event is required, what residual obligations survive, and what later event reopens the matter.
+
+**Current status:** The distinction between factual resolution, ending active inquiry, and operational disposition is retained as an analytical finding. The legitimate grounds, authority, scope, and reversibility of final closure remain open. No technical design, implementation, or final policy is authorized.
