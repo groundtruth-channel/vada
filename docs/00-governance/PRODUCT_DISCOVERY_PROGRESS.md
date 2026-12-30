@@ -216,3 +216,48 @@ Likewise, an objection supported by the owner's firsthand knowledge may warrant 
 - How can a classification remain operationally usable without being treated as final, approved by silence, or immune from later challenge?
 
 **Current status:** The “contestable classification” framework is a useful analytical proposal, but the objection-handling mechanism remains unresolved. No design, implementation, or final policy is authorized by this discussion.
+
+
+## 12. Discussion update — objection without a single judge
+
+**Date:** 2026-12-30  
+**Status:** Stable analytical distinctions identified; no final owner-approved policy or workflow.
+
+DeepSeek's latest analysis argues that an objection process need not have one universal judge. It separates the right to object, assessment of the information/evidence, and authority over the resulting administrative action. The review retains the distinctions below as stable analytical conclusions for further product discovery, without treating DeepSeek's full proposed allocation of powers as approved.
+
+### 12.1 Stable analytical distinctions
+
+- **Right to object is distinct from evidential substantiation.** A person entitled to challenge a classification should be able to register disagreement or provide context even when they cannot yet provide documentary proof.
+- **Registering an objection is distinct from reopening the full assessment.** An objection should remain part of the record; whether it requires a new assessment depends on whether it adds evidence, information, a new hypothesis, or another material reason. This distinction must not be used to dismiss repeated concerns automatically.
+- **Evidence assessment is distinct from administrative authority.** Assessing what available information supports does not itself confer authority to approve, reject, suspend, or execute a business action.
+- **An unresolved disagreement is a legitimate epistemic outcome.** Conflicting or insufficient evidence must not be forced into a false finding that either side is correct.
+- **Owner-provided information has provenance even when it cannot be independently verified.** It should be recorded as information attributed to the owner, with its verification status made explicit; unverifiable does not mean worthless, and attribution does not make it independently proven.
+- **A challenge is not proof that the original classification is wrong; lack of substantiation is not proof that the original classification is right.**
+- **Repeated objections and repeated system assessments require history.** The record should preserve who said what, when, on what basis, what was assessed, and what remained unresolved. Repetition alone should not be silently interpreted as either proof of bias or proof that nothing has changed.
+- **A reviewer’s expertise or title is not a substitute for examining the basis of their conclusion.** A reviewer can contribute independent knowledge or evidence without automatically receiving administrative decision authority.
+- **The end of an evidential inquiry and the end of an administrative dispute are different.** A business may need an authorized decision despite the facts remaining uncertain; that decision should not be misrepresented as having resolved the underlying factual disagreement.
+
+### 12.2 Important cautions retained
+
+- DeepSeek's formulation that the owner alone has final procedural authority needs qualification: the owner's authority may be bounded by law, company governance, prior delegations, and the rights of other authorized parties. It should not be described as unlimited or universal.
+- VADA should not be described as the exclusive owner of evidence assessment in an absolute sense. It can assess and explain the evidence available to it; the owner, staff, experts, and external sources may contribute knowledge or challenge its interpretation.
+- An owner's statement is evidence of what the owner reports or knows, but it is not automatically proof of the underlying external event. Its relevance and weight depend on context and provenance.
+- A new hypothesis does not always justify automatically raising vigilance. Its relevance, plausibility, potential impact, time sensitivity, and the cost of temporary caution need examination.
+- “High impact + any objection + time pressure” is not yet a sufficiently precise universal rule for preventing a reduction in vigilance. It remains a candidate for testing, not an approved threshold.
+- “No new information” cannot be inferred merely because the owner repeats the same words. VADA may have misunderstood the concern, failed to recognize implicit context, or overlooked a change in circumstances.
+- A record being preserved does not settle who may access it, correct it, restrict its visibility, or request lawful deletion. The proposed conflict between traceability and privacy/retention rights remains open.
+
+### 12.3 Next unresolved question — ending an unresolved dispute
+
+The latest DeepSeek response identifies the distinction between **resolving the factual disagreement** and **ending the period in which the organization waits for resolution**.
+
+The next inquiry must determine:
+- whether a disagreement can remain factually unresolved while an authorized person makes a time-bounded operational decision;
+- what events or constraints justify such a decision (external deadline, expiring option, accumulating cost, safety or legal exposure, or diminishing value of further inquiry);
+- who is authorized to decide that the organization must proceed despite unresolved facts;
+- whether the decision is temporary, reviewable, reversible, or final for the specific action;
+- how the unresolved disagreement remains visible in the record after the operational decision;
+- how to prevent elapsed time alone from being mistaken for evidence or consent;
+- how to handle a dispute that remains unresolved indefinitely without either keeping every topic permanently active or falsely declaring it settled.
+
+**Current status:** The distinction between objection, evidence assessment, administrative action, and factual resolution is analytically established for continued discussion. The rules for ending or time-bounding an unresolved dispute remain open. No technical design, implementation, or final policy is authorized.
