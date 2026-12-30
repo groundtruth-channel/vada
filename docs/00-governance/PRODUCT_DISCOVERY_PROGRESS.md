@@ -155,3 +155,64 @@ Suggested next tests:
 ## 10. Change log
 
 - **2026-12-30:** Created this working progress register to preserve the current product-discovery discussion, including delegation, suspended-topic life cycle, the responsible-dim-state hypothesis, and the open question of oversight of VADA's own oversight. No existing source file was replaced, renamed, or deleted.
+
+
+## 11. Discussion update — auditability and contesting a dim classification
+
+**Date:** 2026-12-30  
+**Status:** Analytical findings and critical review; no product rule approved.
+
+DeepSeek's analysis developed the “oversight of oversight” question into a broader proposal: treat every dim classification as a traceable, contestable, reversible record that carries its evidence, assumptions, sources, visibility limitations, history, and declared boundaries. It also explored expected artifacts, silent sources, unanswered questions, falsification-oriented review, independent review modes, silent indicators, slow trends, missed-alert measurement limits, owner-facing oversight summaries, and conditions that should prevent reduced vigilance.
+
+### 11.1 Findings worth retaining for further analysis
+
+- Repeating the original assessment with the same evidence and reasoning does not constitute an independent audit and may reproduce the original error.
+- The following dimensions must remain distinct: actual risk, estimated likelihood, uncertainty, information quality, VADA's ability to detect change, and the impact if the classification is wrong.
+- “No information” must not be interpreted as “no risk”; missing evidence is not evidence of absence.
+- Expected artifacts and expected source activity may make some absences observable, provided the baseline is grounded in an external commitment or a defensible historical pattern rather than invented by the same assessment being checked.
+- A source going silent may indicate loss of visibility rather than a change in the underlying topic.
+- A dangling question that VADA cannot answer confidently is evidence of a knowledge limitation, not reassurance.
+- A classification should be challenged with falsification-oriented questions: what would disprove it, what alternative explanations fit the observations, and what signals would expose those alternatives?
+- A second model's agreement is not validation. Disagreement can be a reason to investigate; agreement alone does not establish correctness.
+- Human review can add information or perspective unavailable to VADA, but a human reviewer is not automatically independent or infallible.
+- Some missed errors will remain undiscovered and therefore unmeasurable. Quality evaluation can include discovered missed escalations, unnecessary alerts, and confirmed detections, while acknowledging the unknown remainder.
+- Owner-facing visibility may need exception-based, periodic, and on-demand forms rather than exposing every internal review.
+- A dim classification should not be justified by silence alone; there should be a positive, explainable basis for reducing attention.
+
+### 11.2 Critical qualifications added during review
+
+1. **Independence is substantive, not merely personal.** A human reviewer may share the same assumptions or defer to the system. Conversely, an external source, a different method, or later evidence may reveal something material. The relevant question is what genuinely independent information or challenge the review adds.
+2. **Expected silence is not proof of safety.** An external baseline can establish that no event was due or that an expected event is overdue. It does not certify the whole topic as safe; it only informs the interpretation of that particular absence.
+3. **Visibility and topic status should not be collapsed.** Urgency, visibility/observability, uncertainty, potential impact, and owner-attention need may be separate dimensions. “Dim under blindness” may be a useful communication phrase, but should not conceal those distinct dimensions.
+4. **High impact does not automatically mean constant owner alerts.** It may justify stronger internal monitoring, a different review method, or a required human review while still avoiding repetitive notifications. Monitoring intensity and owner notification are not the same thing.
+5. **Owner acknowledgement is not a truth test.** No response must not be treated as approval. But requiring owner confirmation for every dim classification would also make the system's epistemic assessment depend on an unavailable human response. The record can state that the owner has not reviewed it while retaining its evidence-based, provisional status.
+6. **External confirmation is scoped evidence, not universal reassurance.** A bank, regulator, customer, or supplier can confirm a particular fact within its knowledge; that confirmation does not establish that every related risk is absent.
+7. **“Low uncertainty” and “low risk” are not interchangeable.** A well-observed topic can still be dangerous; a poorly observed topic can be low impact. These dimensions must not be compressed into a single score without explicit justification.
+
+### 11.3 The latest unresolved question: who judges an objection?
+
+DeepSeek frames the problem as a choice between VADA, the owner, a third party, or an objective standard. The review identifies a possible false dichotomy: **the right to raise an objection, the evidential strength of the objection, and the authority to decide what action follows are different questions.**
+
+A useful distinction for continued analysis (not an approved mechanism):
+
+- **Right to object:** the owner should be able to flag a classification or provide contrary context without first proving the system wrong.
+- **Evidence assessment:** VADA may organize and test the stated reasons, compare them with available evidence, and identify what remains unknown. It should not silently dismiss owner-provided information merely because it cannot independently verify it.
+- **Disposition and authority:** the next step depends on the type of objection and the consequences. Some objections may require fact-finding; some may expose new evidence; some may remain unresolved; and some may require the owner's decision or a previously authorized independent reviewer. A decision about action is not identical to a verdict that the objection is “true” or “false”.
+
+Potential procedural outcomes to examine include: received, information supplied, under examination, substantiated, not substantiated on current evidence, unresolved, and referred for human/authorized review. These are illustrative labels only, not a proposed final state machine.
+
+An objection lacking supporting reasons should not automatically erase the classification, but it should not be treated as proof that the classification is correct either. It can be recorded as an unsubstantiated challenge, with a clear distinction between “no supporting evidence was supplied” and “the challenge was disproved”.
+
+Likewise, an objection supported by the owner's firsthand knowledge may warrant reassessment even before documentary proof is available. The system should preserve the source and status of that knowledge rather than force it into a false binary of verified/untrue.
+
+### 11.4 Open questions carried forward
+
+- Which kinds of objection require immediate reassessment, temporary caution, or escalation, especially where potential harm is high?
+- What minimum information should an objection contain, while preserving the owner's ability to report a concern without already knowing its cause?
+- How should VADA handle owner-provided knowledge that is credible but not independently verifiable?
+- When is an independent reviewer genuinely independent, and who may act in that role under the company's authority structure?
+- Which standards can be externally grounded (contracts, deadlines, legal obligations, agreed service levels, observed baselines), and which remain context-dependent judgments?
+- How should the system distinguish an objection being unsupported, unresolved, or actually contradicted by evidence?
+- How can a classification remain operationally usable without being treated as final, approved by silence, or immune from later challenge?
+
+**Current status:** The “contestable classification” framework is a useful analytical proposal, but the objection-handling mechanism remains unresolved. No design, implementation, or final policy is authorized by this discussion.
