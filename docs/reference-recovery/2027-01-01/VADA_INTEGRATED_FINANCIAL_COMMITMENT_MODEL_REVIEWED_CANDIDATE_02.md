@@ -728,3 +728,34 @@ These are specification-level findings only. They do not establish that the data
 
 No source REQ/AC/TST baseline is changed by this review. C01–C55 remain analytical cases; the historical 32 TST baseline remains separate. Execution remains 0 implemented / 0 passed / 0 failed.
 
+
+
+
+## 21. Current-decision overlay and controlled closure boundary — 2027-01-01
+
+### 21.1 Historical decision table precedence
+
+Section 19 is retained as a historical candidate-stage register. It must not be used as the current status of OPEN-01..04, REQ-05-05, AP-PRO or CTL-01/CTL-02. The current master specification Sections 32 and 45 control product-level decisions and their limits. In particular:
+- OPEN-01 has a decided 90-day rolling detection window and relationship-based grouping; no general monetary threshold or default delegation is inferred.
+- OPEN-02 has a decided suspicion-case, preservation, scoped-hold, notification and no-auto-reversal path.
+- OPEN-03 has a decided compensating-control design boundary; it is not represented as a legally equivalent substitute for an independent professional/auditor where required.
+- OPEN-04 has Morocco as first launch country; this is not blanket validation of all sectors or regulated activities.
+- REQ-05-05 has a design-level conditional treatment in the master specification; it is not a blanket authority for automatic journal posting.
+- AP-PRO remains conditional for professional identity, qualifications and scope.
+- CTL-02 is the operational identifier; CTL-01 is preserved historically; intercompany activation remains conditional.
+
+### 21.2 R7 — safe group-level status proposal, not an approved policy
+
+For a payment group with a known unresolved bank reversal that is not yet allocated to an invoice, the safe analytical presentation is to retain the original payment and reversal as separate linked bank events and visibly flag the payment group as **reversal unresolved / settlement exception**. Do not silently leave the group presented as unconditionally settled, but also do not guess which invoice is affected or rewrite individual invoice allocations. This is a design recommendation for owner/professional review, not an approved accounting policy or executed behavior.
+
+### 21.3 Financial-model closure gaps
+
+Candidate 02 remains analytically coherent but not fully closed. Before it can be treated as implementation-ready, it still needs:
+1. a typed net-bank-movement/reversal vector paired with gross payment allocation conservation;
+2. inventory movement grain by legal owner/entity, location, item, lot/serial, unit, quality state and evidence;
+3. invoice component allocation/valuation basis for tax, withholding, retention, freight, discounts, fees and rounding;
+4. source-explicit/derived/conditional/unmapped C01–C55 trace links to REQ/AC/TST/DOM/F/SUB/journeys;
+5. fixed reproducible fixtures, state/balance deltas and authority checks for each case;
+6. reconciliation to the current master specification and Moroccan professional/legal constraints.
+
+No new baseline TST is created. C01–C55 remain analytical cases. No accounting policy, owner decision, implementation, or test result is created by this addendum.
