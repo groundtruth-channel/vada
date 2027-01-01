@@ -235,3 +235,20 @@ Therefore the source inspected did not contain a full 111-row named function reg
 The 115 figure is superseded: commit `bc43122756661dd21c3068830e6e67ce9b1962b7` corrected it to 114 by summing the original 31 domain counts. Preserve 114 as the source baseline unless a source-native later version is produced.
 
 A full root-cause analysis and corrective catalogue specification is now recorded in `VADA_FUNCTION_SUBFUNCTION_DOCUMENTATION_ROOT_CAUSE_AND_CORRECTIVE_ACTION_01.md`. This RCA does not pretend the catalogue is already authored; it defines the controlled repair as a new versioned catalogue, separating source-verbatim, source-derived and newly proposed detail, and requiring bidirectional coverage checks. No original source or owner decision is changed.
+
+
+
+## 15. Reconstructed 31-DOM / 111-F / 114-SUB catalogue created — 2027-01-01
+
+A single consolidated, versioned derived catalogue has now been authored and read back from GitHub:
+`docs/02-pre-implementation-journey/2027-01-01/VADA_FUNCTIONAL_CATALOGUE_31_DOM_111_FUNCTIONS_114_SUBFUNCTIONS_RECONSTRUCTED_01.md`.
+
+It contains all 31 DOM count slots, all 111 function slots and all 114 subfunction slots; all 103 REQ rows are individually included with their recovered DOM/F/SUB/AC/TST links. The catalogue also includes function-level derived descriptions, 103 local source-linked SUB entries, an operational card structure for each recovered SUB, domain-level journey cross-links, the 14 journey register, current-decision invariants, and a deterministic count reconciliation.
+
+**Reconciled result:** 111 declared F slots = 105 F identifiers found in REQ rows + 6 explicitly marked UNRECOVERED; 114 declared SUB slots = 103 local SUB identifiers found in REQ rows + 11 explicitly marked UNRECOVERED. The 6 F gaps occur in DOM-06, 07, 08, 11, 12 and 17. The 11 SUB gaps occur in DOM-03, 04, 06, 07, 09, 11, 12, 14, 16, 17 and 26.
+
+The catalogue does not claim that derived titles are source-native names, does not invent the missing identifiers, and does not misclassify cross-domain SUB references as local inventory. It applies the current Section 32 decisions and does not reopen OPEN-01..04, REQ-05-05, AP-PRO or CTL-02.
+
+**What this closes:** the previous absence of a single detailed 31/111/114 working catalogue and the omission of row-level F/SUB/REQ/AC/TST trace consolidation from one artefact.
+
+**What remains open:** the six and eleven source-name/description gaps cannot be truthfully recovered from the available sources; full normative standalone AC cards, complete test cards/fixtures, complete journey cards, C01–C55 trace/fixtures, 58-axis evidence, professional/external validation and owner approval remain outstanding. This catalogue is a derived specification proposal, not owner approval and not execution evidence. Test execution remains 0/0/0.
