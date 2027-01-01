@@ -361,3 +361,22 @@ The original V4.6 source itself disclosed the limitation. Its scope note says fu
 **Count correction:** 114 is the source-backed branch total. The prior 115 was corrected in commit `bc43122756661dd21c3068830e6e67ce9b1962b7`; Gemini's contextual 115 has no source-native support and must remain superseded.
 
 The controlled repair and preventive controls are specified in `VADA_FUNCTION_SUBFUNCTION_DOCUMENTATION_ROOT_CAUSE_AND_CORRECTIVE_ACTION_01.md`. The item-level catalogue itself is still to be authored; this finding does not falsely mark it complete. Overall readiness remains NOT READY FOR IMPLEMENTATION, execution 0/0/0.
+
+
+
+## 17. Detailed functional catalogue delivered — 2027-01-01
+
+The previously outstanding authoring task to consolidate the 31-domain / 111-function / 114-subfunction working catalogue has been completed as one versioned derived specification:
+`docs/02-pre-implementation-journey/2027-01-01/VADA_FUNCTIONAL_CATALOGUE_31_DOM_111_FUNCTIONS_114_SUBFUNCTIONS_RECONSTRUCTED_01.md`.
+
+The catalogue was generated from the 103 recovered REQ rows and the V4.6 per-DOM aggregate counts, then verified by reading the saved GitHub file back. It contains:
+- 31 domain records with the source-declared per-domain function/subfunction counts;
+- 111 function slots, including 105 REQ-linked F identifiers and 6 explicit UNRECOVERED slots;
+- 114 subfunction slots, including 103 locally REQ-linked SUB identifiers and 11 explicit UNRECOVERED slots;
+- derived function descriptions, per-SUB operational cards, all 103 REQ rows with AC/TST links, and candidate journey cross-links to the 14 journeys;
+- provenance labels distinguishing source counts, source-linked identifiers, derived descriptions/controls, conditional applicability and unrecovered slots;
+- current Section 32 decision invariants and explicit no-execution/no-approval limits.
+
+**Correction to prior remaining-work wording:** the catalogue authoring/consolidation is no longer pending. The source recovery of the six function and eleven subfunction names/descriptions remains unresolved because no source-native item-level catalogue was found in the inspected V4.6/R1/trace/Gemini materials. The derived catalogue must not be misrepresented as original-source recovery or owner-approved final functionality.
+
+**Gate effect:** one substantial specification artefact is now delivered and traceable. This does not close standalone AC semantics, complete TST cards and fixtures (including TST-26), full executable journey cards, C01–C55 case-level trace/fixtures, 58-axis evidence, applied Moroccan professional/CNDP/external validation, owner decisions and final approval. Readiness remains **NOT READY FOR IMPLEMENTATION**; execution remains 0/0/0. No fifth review round, no code, no migration, no production integration and no APK.
