@@ -251,3 +251,12 @@ The update:
 - reiterates that the Section 43 matrix is derived, not source-native, and that evidence placeholders are not execution evidence.
 
 **Remaining AC work:** this is a targeted semantic correction, not completion of 37 standalone normative AC cards. Each card still needs a controlled source-backed definition of applicability, preconditions, expected state, prohibited behavior, pass/fail/blocked conditions, evidence, authority, exceptions, and reproducible test fixture. No AC/TST has been executed. Execution remains 0/0/0. No owner decision was changed and no source original was modified.
+
+
+## 12. Progress update — direct V4.6 F/SUB source verification (2027-01-01)
+
+The original Library source `vada.docx` was directly inspected and compared with the existing F/SUB audit. Its SHA-256 is `ff12071065056e4f1e18f63857959576e6ff8c7a3260475c080bac100c562aed` (40,315 bytes). The original contains 103 REQ paragraphs and a consolidated DOM inventory declaring 111 functions / 114 branches. Parsing its REQ function/branch cells independently reproduces 105 unique F identifiers and 103 unique SUB identifiers.
+
+The audit now records that the six F slots and eleven per-DOM SUB count gaps are present in the original source representation as well as the extracted text. The original DOCX contains aggregate per-DOM counts but no separate complete named register for all 111 functions and 114 branches. No missing function or branch names were invented. These count gaps remain specification/traceability evidence gaps; they do not by themselves prove absent business capabilities.
+
+**Current F/SUB status:** direct original-DOCX count verification complete; missing function/branch descriptions remain unrecovered and require another verified source if one exists. Function-level mapping to 24 vision domains, AC/TST, journeys and the 58-axis register remains incomplete. No source original or owner decision was changed; execution remains 0/0/0.
