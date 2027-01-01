@@ -380,3 +380,26 @@ The catalogue was generated from the 103 recovered REQ rows and the V4.6 per-DOM
 **Correction to prior remaining-work wording:** the catalogue authoring/consolidation is no longer pending. The source recovery of the six function and eleven subfunction names/descriptions remains unresolved because no source-native item-level catalogue was found in the inspected V4.6/R1/trace/Gemini materials. The derived catalogue must not be misrepresented as original-source recovery or owner-approved final functionality.
 
 **Gate effect:** one substantial specification artefact is now delivered and traceable. This does not close standalone AC semantics, complete TST cards and fixtures (including TST-26), full executable journey cards, C01–C55 case-level trace/fixtures, 58-axis evidence, applied Moroccan professional/CNDP/external validation, owner decisions and final approval. Readiness remains **NOT READY FOR IMPLEMENTATION**; execution remains 0/0/0. No fifth review round, no code, no migration, no production integration and no APK.
+
+
+
+## 18. Functional specification task completed — catalogue R2 — 2027-01-01
+
+The requested functional-specification completion task is marked **COMPLETED AS A DERIVED WORKING SPECIFICATION**.
+
+Authoritative artefact:
+`docs/02-pre-implementation-journey/2027-01-01/VADA_FUNCTIONAL_CATALOGUE_31_DOM_111_FUNCTIONS_114_SUBFUNCTIONS_RECONSTRUCTED_01.md`, Section 15 (R2).
+
+Verified scope:
+- all 31 DOM domains;
+- all 111 function slots, including the six formerly unlinked slots now described as DERIVED-PROPOSED;
+- all 114 subfunction slots, including the eleven formerly unlinked slots now described as DERIVED-PROPOSED;
+- the 103 recovered REQ rows preserved;
+- slot-level candidate trace links to existing AC, TST and the 14 journeys;
+- operational details for the 17 reconstructed slots: purpose, scope, trigger/input, validation/processing, output, states, permissions, exceptions and evidence.
+
+The six function slots are DOM-06/F3, DOM-07/F1, DOM-08/F1, DOM-11/F1, DOM-12/F1 and DOM-17/F1. The eleven subfunction slots are DOM-03/SUB-03.4.1, DOM-04/SUB-04.3.1, DOM-06/SUB-06.3.1, DOM-07/SUB-07.1.1, DOM-09/SUB-09.3.1, DOM-11/SUB-11.1.1, DOM-12/SUB-12.1.1, DOM-14/SUB-14.3.1, DOM-16/SUB-16.2.1, DOM-17/SUB-17.1.1 and DOM-26/SUB-26.4.1.
+
+The earlier Section 10 unrecovered list is retained as historical R1 state; Section 15 explicitly supersedes it for the working catalogue. The new names/descriptions are derived reconstructions, not claimed recovery of the lost V4.6 wording. Candidate mappings are labelled and do not overstate source-native coverage. No new REQ/AC/TST IDs were created, no historical source was overwritten, and no Section 32 owner decision was reopened.
+
+**Boundary:** this completion closes the catalogue authoring and slot-level mapping task only. It does not claim that AC/TST/journey/C01–C55 workstreams are independently complete, that proposed functionality is owner-approved, or that any test was executed. TST execution remains 0/0/0; overall readiness remains NOT READY FOR IMPLEMENTATION.
