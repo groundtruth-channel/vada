@@ -6554,3 +6554,974 @@ This document records the owner's expressed direction and a recommended implemen
 > كل ما ينجزه VADA أو ينتجه أو يتابعه يظل خاضعاً للمراجعة البشرية من صاحب الشركة أو مختص مؤهل ومخوّل قبل اعتماده أو توقيعه أو إيداعه أو إرساله أو استخدامه خارجياً أو ترتيب أثر رسمي أو جوهري عليه. ولا يعني نجاح التنفيذ التقني اكتمال العمل رسمياً. ويجب الفصل بين إنجاز VADA، والمراجعة البشرية، والاعتماد من صاحب الصلاحية، والتنفيذ الخارجي الفعلي. ولا ينقل هذا المبدأ مسؤوليات VADA أو مشغله أو المختص أو أي طرف آخر إلى صاحب الشركة، ولا يعفي أي طرف من واجباته القانونية.
 
 
+
+
+---
+
+# الملحق المصدري: قبول الشروط مرة واحدة وإشعار المسؤولية
+
+**المسار:** `docs/reference-recovery/2027-01-01/VADA_ONE_TIME_TERMS_ACCEPTANCE_AND_RESPONSIBILITY_NOTICE_01.md`  
+**Blob SHA:** `dc85cfbbd0177c9271df845e86b4892fdbf0ca39`  
+**الحجم:** 4330 محرف
+
+# VADA — One-Time Terms Acceptance and Responsibility Notice
+**Date:** 2027-01-01  
+**Status:** Owner-confirmed product requirement; legal wording and enforceability require Moroccan legal review.  
+**Scope:** Onboarding, terms acceptance, responsibility notice, and evidence of acceptance.
+
+## 1. Owner-confirmed requirement
+The user-facing responsibility notice and Terms of Use should be presented for explicit acceptance once at the beginning of the company's/user's first use of VADA (normally during account creation, company activation, or first onboarding). They should not be repeatedly displayed for every task, document, session, or ordinary use.
+
+## 2. Acceptance and evidence
+VADA should retain an auditable record of:
+- the user/account and, where applicable, the company context that accepted;
+- the exact terms/notice version;
+- date and time of acceptance;
+- the acceptance event and the method by which affirmative consent was given.
+
+The product should not treat mere continued use, a pre-ticked box, or a hidden notice as equivalent to explicit acceptance unless Moroccan counsel confirms a legally valid method.
+
+## 3. Material changes
+If the terms or responsibility allocation change materially, VADA may require acceptance of the updated version before continued use of affected services. Non-material editorial changes need not automatically trigger a new acceptance; versioning and legal review should determine the policy.
+
+## 4. Separate transaction confirmations
+One-time acceptance of the Terms of Use does not remove confirmations needed for particular sensitive actions. A separate confirmation may still be required when the user approves a payment, authorizes a representative, signs or submits a document, or triggers another consequential action. That confirmation is for the specific action, not a repeated acceptance of the general disclaimer.
+
+## 5. Responsibility allocation
+The terms should clearly explain that:
+- VADA generates, extracts, organizes, and assists; its output is not automatically a final professional opinion, legal approval, filing, or official submission.
+- The company/user must review relevant outputs, personally or through a suitably qualified professional, before approval, signature, filing, submission, or external use.
+- The company/user remains responsible, to the extent provided by applicable law, for its source data, instructions, decisions, approvals, and actions.
+- The operator must not be made responsible for errors caused by incorrect or incomplete user-supplied data, user modifications, or use contrary to clear instructions, to the extent legally permitted.
+- Nothing in the notice purports to exclude or transfer liabilities that applicable law does not permit to be excluded, including responsibility for the operator's own legally attributable acts, defects, negligence, security failures, or mandatory duties, where applicable.
+- A general disclaimer cannot determine in advance that every possible error is solely the company's or owner's responsibility.
+
+## 6. Product behavior
+1. Present the full Terms of Use and responsibility notice during first-use onboarding.
+2. Require an affirmative, unticked-by-default acceptance action before enabling the relevant service.
+3. Store the accepted version and acceptance evidence.
+4. Do not repeat the general notice during ordinary use.
+5. Re-request acceptance only when a material update or legal requirement warrants it.
+6. Keep action-specific confirmations separate from the general terms acceptance.
+
+## 7. Legal validation still required
+Before release, Moroccan counsel should review the final wording, the method and proof of electronic acceptance, the identity of the contracting parties (company, operator, and user), mandatory consumer/business protections where relevant, data-protection obligations, liability limits, and the treatment of material terms updates. This product requirement is not itself a legal opinion or a blanket liability waiver.
+
+## 8. Status boundary
+This record captures the user's product requirement for one-time initial acceptance and the distinction between general terms acceptance and action-specific confirmation. It does not close OPEN-01 through OPEN-04, approve final contractual wording, or claim that the operator can lawfully disclaim all liability.
+
+
+
+
+---
+
+# الملحق المصدري: البحث المهني والتوصيات
+
+**المسار:** `docs/reference-recovery/2027-01-01/VADA_PROFESSIONAL_PRACTICE_RESEARCH_AND_RECOMMENDATIONS_01.md`  
+**Blob SHA:** `154e8ea345b550bc2ecae68b51fd1efe1be5224d`  
+**الحجم:** 10877 محرف
+
+# VADA — Professional Research and Recommended Decision Model
+Date: 2027-01-01
+Scope: Morocco-first launch; owner responsibility; accountant/legal-professional delegation; transaction aggregation; suspected document manipulation.
+Status: Research-based recommendation for owner review. NOT an owner-approved decision, legal opinion, or closure of OPEN items.
+Original source documents are not modified.
+
+## Executive recommendation
+VADA should operate as an owner-governed company operating system. The owner remains the decision-maker for company matters within their legal authority, while qualified professionals may perform clearly scoped accounting, legal, review, and advisory work. Delegation must not silently grant unrestricted company access, approval, signature, payment, or record-alteration powers.
+
+## 1. Accounting roles — Morocco
+Law 15-89 regulates the chartered-accountant profession. Its Article 1 describes the professional's accounting-review/organization scope and reserves specified attestations on the regularity and sincerity of financial statements, other opinions on accounts, and statutory auditor missions to the expert-comptable. Article 3 prohibits practising the profession or using the protected title without registration with the Order, subject to the stated diploma-title exception.
+Primary source: Official Bulletin / SGG, Law 15-89:
+https://www.sgg.gov.ma/Portals/0/lois/Loi_15-89_Fr.pdf
+Supporting OEC description:
+https://www.oec.ma/aboutus
+
+Recommendation:
+- Distinguish ordinary bookkeeping/accounting support, expert-comptable, and commissaire aux comptes; do not use the labels interchangeably.
+- Verify professional status and scope before listing a regulated service or title.
+- Let the owner assign a written task: bookkeeping, review, tax preparation, advice, financial statement work, or statutory audit where legally applicable.
+- The professional submits work and findings; owner approvals and legal signatory powers remain governed by company law, statutes, mandates, and the particular task.
+- Do not market VADA as replacing a regulated professional or imply that appointing a professional removes the legal responsibilities of the company's actual manager/directors.
+
+## 2. Legal professionals
+The official published Moroccan legal text located for this research describes the avocat profession as independent and restricts practice/title to qualified lawyers (Dahir-law 1-93-162, subject to checking subsequent amendments/current law before implementation).
+Official Bulletin copy:
+https://aute.gov.ma/s/a/library/2023-11-01/a2aa3722-2669-43f7-8951-af6fbdccf9b4.pdf
+WIPO Lex record:
+https://www.wipo.int/wipolex/fr/legislation/details/2972
+
+Recommendation:
+- Distinguish lawyer/avocat from other legal consultants and administrative support.
+- Verify current professional status and jurisdiction/competence before representing a provider as an avocat.
+- Use a written mandate defining the matter, deliverables, phases, fees, confidentiality, and who may sign or represent the company.
+- VADA may organize contracts, deadlines, evidence, and drafts; it must not imply that AI output is a lawyer's opinion or file/sign/represent without proper authority.
+
+Important current-law limitation: this research did not establish the full amendment/consolidation history of the Moroccan lawyer-profession legislation as at 2027-01-01. Verify current official law and effective dates before implementing professional eligibility rules.
+
+## 3. Delegated access and data protection
+Morocco's Law 09-08 includes requirements for subcontracted processing to be governed by a contract/legal act, with the subcontractor acting on the controller's instructions, and confidentiality obligations. CNDP guidance describes purpose limitation, proportionality, security, processor oversight, notifications/authorizations, and international-transfer procedures where applicable.
+Sources:
+https://www.dgssi.gov.ma/sites/default/files/legislative/brochure/2024-07/law%2009-08%20in%20french.pdf
+https://www.cndp.ma/conditions/
+https://www.cndp.ma/procedures-de-notification-process/
+
+Recommendation:
+- Grant least-privilege access per company, matter, document class, and duration.
+- Separate view, annotate, prepare, submit-for-review, approve, sign, export, and payment capabilities.
+- No default authority to approve, sign, pay, delete, overwrite originals, or alter posted accounting records.
+- Log access, downloads/exports, changes, approvals, delegation, revocation, and handover.
+- Use engagement/processing terms, confidentiality, security, incident handling, retention/deletion, and return/export clauses.
+- Assess CNDP notification/authorization and cross-border transfer requirements for VADA's actual data flows and hosting locations before launch. Do not assume every processing activity has the same formalities.
+
+## 4. Internal controls and segregation of duties
+Cornell's internal-control guidance describes transaction initiation/processing, approval, custody, and reconciliation as functions that should not all be performed by one person; where separation is impractical, compensating controls and increased oversight are needed.
+Source:
+https://finance.cornell.edu/controller/internalcontrols/unitlevelactivities/segregation
+
+Recommendation:
+- Define roles separately: requester, preparer, reviewer, approver, payer/executor, recorder, reconciler.
+- Small-business mode may allow owner self-approval where appropriate, but require visible disclosure, immutable audit trail, stronger checks, and periodic independent review for higher-risk activities.
+- Professional reviewer recommendations do not automatically become owner approval.
+- Avoid giving the same user conflicting capabilities without explicit risk-based compensating controls.
+
+## 5. OPEN-01 — related transactions / split purchasing
+Owner direction already received: staged detection and present transactions to the owner before allowing them.
+Recommended workflow:
+1. Detect potential relationships using explainable signals: same supplier/beneficiary, purpose/category, request or purchase-order chain, contract, goods/service, time proximity, requester, invoice/payment references, and amendments.
+2. Build an economic-transaction group, while preserving each original transaction and its lifecycle stage.
+3. Show the owner the linked items, aggregate exposure, evidence, confidence/uncertainty, and reason for linkage.
+4. Before approval/commitment inside VADA, require owner decision: approve group, approve legitimate installments with documented basis, request clarification, reject, or refer for review.
+5. Preserve an audit record of decision and rationale.
+6. Escalate by risk; do not equate every installment or similar purchase with misconduct.
+7. Do not claim to block an external bank payment unless a separately authorized and technically verified integration exists.
+
+Still open for owner specification: thresholds, windows, aggregation dimensions, risk levels, legitimate-installment evidence, cancellation/amendment handling, emergencies, and scope across linked domains.
+
+## 6. OPEN-02 — suspected document manipulation
+COSO/ACFE Fraud Risk Management Guide (Second Edition, March 2023) supports risk-based fraud governance, oversight, and transaction-level controls, including approvals and segregation where transactions are potentially problematic.
+Source:
+https://downloads.ctfassets.net/rb9cdnjh59cm/38niR1KQg3knFZBp7rMmwb/1458f67994b694bccca63d1e5bbbf9f1/COSO-Fraud-Risk-Management-Guide-2023.pdf
+
+Recommended workflow:
+1. Label as “indicator requiring verification,” never as “fraud proven” based solely on a mismatch or automated score.
+2. Preserve the received original, source, timestamp, file hash/identity, extraction result, and all later versions/corrections; never overwrite the original.
+3. Suspend approval/use of the disputed document in the relevant VADA workflow; notify the owner/authorized reviewer promptly.
+4. Present exact discrepancies and evidence, and request supplier clarification or qualified review.
+5. Do not automatically reverse accounting entries or delete prior records merely because a suspicion exists.
+6. Once reviewed, record the authorized decision and, if correction is required, create a traceable correcting entry linked to the original.
+7. Distinguish an internal VADA workflow hold from stopping an external bank transfer or legally due payment; the latter needs separate authority, integration, and legal assessment.
+
+The user's earlier OPEN-02 selection was expressly not informed because the term “fraud” had not been explained. It must not be recorded as final owner approval.
+
+## 7. Recommended owner decision package (for confirmation)
+A. OPEN-04: Morocco is the initial launch country (owner-stated direction); launch company types, activities, and exact product scope remain to be defined.
+B. OPEN-03: Owner responsibility principle; accountants and legal professionals may be assigned through VADA or engaged externally. Use verified professional categories, written scopes, least-privilege access, and owner-controlled approvals. The precise legal allocation of liability depends on legal form, office/mandate, and applicable law; do not claim that all liability always rests personally on the shareholder/owner.
+C. OPEN-01: Detect and group potentially linked transactions; explain evidence and cumulative value; require owner decision before VADA approval/commitment. Use staged risk escalation and do not infer fixed numeric thresholds yet.
+D. OPEN-02: Proposed process is preserve original → flag as unverified suspicion → suspend disputed document's VADA approval → notify owner → investigate/obtain clarification → record decision → traceable correction if justified. No automatic accusation or accounting reversal.
+
+## 8. Outstanding validation before implementation
+- Confirm current consolidated Moroccan laws, decrees, professional rules, and legal effective dates for accountants and lawyers.
+- Confirm which accounting services can be provided by each professional category and whether any task is reserved.
+- Confirm company-law duties and signatory/representation rules by company form (e.g. SARL, SA, SNC), rather than assuming “owner” and “legal manager” are always the same person.
+- Obtain Moroccan professional/legal review of the proposed engagement, delegation, data-processing, retention, and incident procedures.
+- Map VADA's actual data hosting and international transfers against CNDP requirements.
+- Owner must still set OPEN-01 numeric parameters and approve final OPEN-02 workflow.
+
+## Governance
+This document is a research and recommendation supplement only. It does not modify original source documents, close OPEN-01..04, approve proposed requirements, or change implementation evidence. Implementation remains 0/0/0 until supported by separate evidence.
+
+
+
+
+---
+
+# الملحق المصدري: تدقيق الجاهزية ومصفوفة المحاور الـ58
+
+**المسار:** `docs/reference-recovery/2027-01-01/VADA_FINAL_APPROVAL_READINESS_AUDIT_01.md`  
+**Blob SHA:** `848baccf977991917c870e5dd52cc8c6378db14a`  
+**الحجم:** 36082 محرف
+
+# VADA — Final Approval Readiness Audit 01
+
+- Date: 2027-01-01
+- Status: **NOT READY FOR FINAL OWNER APPROVAL**
+- Purpose: Establish the verified repository baseline and the remaining closure gates for reaching one coherent, final pre-build VADA model.
+- This is an audit/status record, not a new product requirement, owner decision, legal opinion, accounting policy, or implementation claim.
+
+## 1. Repository state verified for this audit
+
+Repository: `groundtruth-channel/vada`
+Default branch returned by GitHub: `main`
+Repository tree: 68 entries; recursive tree response was not truncated.
+Top-level contents: source PDFs/DOCX, `README.md`, and `docs/`.
+No application source tree, web frontend, backend service, database migrations/schema, executable tests, or CI workflow files were present in the returned repository tree.
+
+The repository therefore currently contains recovered source material and analysis/specification records, not an implementation that can be executed for conformance testing. This is a repository observation at the audit time, not a claim about unlinked external systems or another repository.
+
+## 2. Current authoritative evidence set
+
+The following records are present on `main` and were read for this audit:
+
+- `VADA_INTEGRATED_FINANCIAL_COMMITMENT_MODEL_SPECIFICATION_DRAFT_01.md` — unified analytical financial commitment model, C01–C55, lifecycle tracks, event/temporal model, allocations, reconciliation, exceptions, permissions and acceptance criteria.
+- `OWNER_CLARIFICATIONS_OPEN_01_03_04_2027-01-01.md` — latest recorded owner clarifications for OPEN-01, OPEN-03 and OPEN-04.
+- `VADA_OWNER_DECISION_UNIVERSAL_HUMAN_REVIEW_01.md` — explicit owner decision applying human review across all VADA outputs and follow-ups, with separate technical completion, review, approval and external execution states.
+- `OWNER_DECISION_PACKAGE_OPEN_01_TO_04_DRAFT_01.md` — earlier draft decision package; it must be read together with, and not instead of, the later owner clarification record.
+- `GEMINI_FINAL_AUDIT_CRITICAL_ASSESSMENT_01.md` and `GEMINI_INTEGRATED_REVIEW_CRITIQUE_01.md` — prior source-grounded audit critiques and qualifications.
+- Recovered V4.6 and R1 text extracts, plus original source-native PDF/DOCX files retained at repository root.
+
+The integrated financial model remains explicitly a draft. It does not supersede source baselines or close OPEN items. C01–C55 are analytical scenarios, not executed tests.
+
+## 3. Owner decisions and clarifications currently evidenced
+
+### 3.1 Confirmed owner direction — OPEN-04
+
+Morocco is selected as the first launch country. The full initial product scope remains undefined: target legal forms/company sizes, activities/sectors, customer segments, languages, currencies, cross-border scope and feature availability still need owner decisions.
+
+### 3.2 Confirmed owner direction — OPEN-01
+
+VADA must detect potentially related transactions, present them to the company owner, and obtain the owner's decision before allowing the relevant operation to proceed. A staged approach is intended.
+
+Still open: linkage indicators, aggregation dimensions, thresholds, time windows, severity levels, legitimate installment treatment, cancellation/amendment handling, emergency exceptions, and the precise stage/action that is held pending the owner's decision. No numeric threshold or automatic external bank/payment blocking capability is approved by this clarification.
+
+### 3.3 Confirmed owner direction — OPEN-03
+
+The company owner remains responsible for review of company accounts and legal affairs, and may engage an accountant/legal specialist through the application or use an external professional.
+
+Still open: qualification/verification of professionals, delegated access scope, conflicts of interest, review versus signature/filing authority, alternative controls where no independent auditor exists, referral triggers, disclosure and detailed responsibility boundaries. This does not establish that an in-app professional is automatically licensed or legally authorized.
+
+### 3.4 OPEN-02 — no informed final owner decision yet
+
+The prior owner response about immediate notification and suspension must not be treated as final because the fraud scenario was not understood at the time. The three fixed source controls remain: freeze the relevant record when suspicion is raised, preserve the original, and prohibit automatic accounting reversal. Notification, investigation, timing, outcome and subsequent correction remain open.
+
+### 3.5 Universal human review — confirmed owner principle
+
+All VADA work, outputs and follow-ups remain reviewable by the company owner or a qualified and authorized specialist before approval, signature, filing, external transmission or material official use. Technical completion is not approval or proof of external execution. This principle does not transfer all VADA/operator/professional legal responsibility to the owner.
+
+## 4. Baseline/source audit items still requiring controlled closure
+
+The recovered audits identify the following items. They must not be silently promoted to owner decisions or closed by inference:
+
+1. **REQ baseline:** 103 REQ IDs match between the inspected V4.6 and R1 extracted texts. This proves identifier-set equality only, not semantic equivalence or status correctness.
+2. **AC baseline:** 37 AC IDs and a linkage/inventory table are present in the inspected R1 extraction. Independent normative criterion definitions, pass/fail boundaries and evidence requirements have not yet been demonstrated across the complete source. Verify against original pages before making a stronger absence claim.
+3. **TST-26:** source-description gap placeholder; inputs, steps, expected result, evidence and pass/fail are not specified as a complete independent test.
+4. **26/27:** separate editorial/count discrepancy: V4.6 section heading says 26 tests while the list appears to include 26 substantive descriptions plus the TST-26 gap placeholder. Do not describe this as 27 fully specified tests.
+5. **REQ-05-05:** remains pending owner decision.
+6. **AP-PRO:** remains conditional pending actual launch activities, applicable professional boundaries and formal verification.
+7. **CTL-01 / CTL-02:** unverified difference; not a demonstrated normative conflict until exact source statements and versions are compared.
+8. **BASE/COND/OWNER/PROPOSED/EXT:** classification reconciliation remains unproven until the source lists, IDs and authority of that taxonomy are established.
+9. **PDF extraction:** Arabic tables/reading order may be distorted. Critical table cells and disputed wording require visual comparison against source-native PDFs; extracted Markdown alone is not sufficient proof.
+10. **Execution:** remains 0 implemented / 0 passed / 0 failed in the recovered status records. The repository tree contains no executable product/test implementation to run in this audit.
+
+## 5. Financial commitment model — current judgment
+
+The single integrated specification consolidates C01–C55 and provides an end-to-end structural model. It appropriately separates internal authorization, contractual commitment, physical/service performance, inventory, supplier claim/invoice, cash settlement, accounting review and exception handling. It also distinguishes as-known-at-time from restated-with-current-knowledge views and keeps unresolved FX, tax, accounting, legal, authority and materiality parameters explicit.
+
+However, structural completeness of a draft is not final validation. Before owner approval, the model still needs:
+- a systematic contradiction/edge-case review of all C01–C55 expected states, balance equations and allocation conservation;
+- cross-checking every material behavior against the actual V4.6/R1 requirement and acceptance source, without changing the baseline;
+- explicit mapping of each unresolved parameter to an owner decision, qualified Moroccan professional review, or documented deferral;
+- resolution of any ambiguity in terms such as accepted performance, cancelled scope, returns, advances, payable, credit, fees and historical restatement;
+- a final change-impact and traceability review after the owner decisions are recorded.
+
+No accounting journal policy, tax treatment, FX rate source, currency base, materiality threshold or professional authority limit is approved by the analytical model itself.
+
+## 6. Required route to final owner approval — one integrated closure cycle
+
+1. **Freeze the evidence baseline for review:** identify the exact source versions, extracted copies, owner decisions and draft model version. Preserve originals.
+2. **Complete the integrated source-to-model audit:** trace all relevant REQ/AC/TST and owner decisions into the full model; record confirmed alignment, contradiction, missing evidence and unresolved policy separately.
+3. **Complete the model integrity review:** test all C01–C55 logically against lifecycle states, equations, allocations, temporal views, inventory, cash, legal-entity boundaries, permissions, idempotency and concurrency. This is a specification-level review only while no executable implementation exists.
+4. **Prepare one consolidated owner decision record:** include only genuine owner choices, present plain-language consequences and recommended safe options where appropriate, and preserve the already-confirmed directions above. Do not ask the owner to decide matters that belong to a qualified professional.
+5. **Complete the Morocco professional/legal/tax/accounting verification for the selected launch scope:** cite official current sources and record which rules apply to which in-scope features. A qualified Moroccan professional must review matters requiring professional judgment.
+6. **Incorporate only explicit decisions:** update derived specifications and traceability records without overwriting original source assets or silently changing the V4.6/R1 baseline.
+7. **Run final independent consistency review:** confirm there are no unresolved internal contradictions, all open decisions are either decided or explicitly deferred with bounded consequences, and every remaining limitation is visible.
+8. **Present one final approval candidate to the owner:** version, scope, change log, decisions, exclusions, professional qualifications, unresolved deferrals and exact approval statement. The owner—not this audit—gives final approval.
+9. **After approval only:** translate the approved model into implementation architecture and build plans. Implementation conformance and APK/web release remain later work, not a precondition to approving a pre-build model unless an existing approved gate says otherwise.
+
+## 7. Approval gate definition
+
+The model is **ready to submit for final owner approval** only when:
+- source and decision traceability is complete for the agreed pre-build scope;
+- the internal model review has no unresolved contradiction that changes expected behavior;
+- all owner choices are explicitly decided or expressly deferred by the owner;
+- professional/legal/tax/accounting matters are verified or visibly excluded/deferred with safe boundaries;
+- the final candidate is versioned, reproducible and preserves original sources.
+
+The model is **finally approved** only after the owner explicitly approves that exact candidate version.
+
+## 8. Current conclusion
+
+**Current state: NOT READY FOR FINAL OWNER APPROVAL.**
+
+Progress already evidenced:
+- Morocco selected as first launch country.
+- Staged OPEN-01 detection/review direction recorded.
+- Owner responsibility and internal/external professional-support direction for OPEN-03 recorded.
+- Universal human-review principle recorded.
+- Integrated financial commitment model with C01–C55 drafted in one document.
+
+Remaining critical work:
+- complete launch scope;
+- OPEN-02 informed decision;
+- detailed OPEN-01 and OPEN-03 policy choices;
+- REQ-05-05 decision;
+- source verification of AC/TST-26/26–27 and other qualified source discrepancies;
+- Morocco professional/legal/tax/accounting mapping;
+- final C01–C55 and whole-model contradiction/traceability review.
+
+This audit does not close any OPEN item, change the baseline, approve an accounting/legal/tax policy, or claim implementation or tests.
+
+
+---
+
+## 9. Revalidation addendum — direct repository reads on 2027-01-01
+
+This addendum records a fresh, direct read of the repository files through GitHub. It supersedes only earlier statements in this audit about whether these repository copies had been directly opened; it does not supersede any source document or alter any owner decision.
+
+### 9.1 Directly read source and working files
+
+The following repository files were fetched directly in this revalidation:
+
+| File | Blob SHA | Read result |
+|---|---|---|
+| `docs/reference-recovery/2027-01-01/extracted/VADA_V4.6_EXTRACTED.md` | `68ca84fdb0fac7900cb181c90a08c477a316ea05` | 200 extracted lines; all 103 REQ IDs, 37 AC IDs, 32 TST IDs and 31 DOM identifiers are present in the extracted text |
+| `docs/reference-recovery/2027-01-01/extracted/V5.10-B_V5_FINAL_CONSOLIDATED_R1_EXTRACTED.md` | `49207902ac4139eab4ce98502f69b3fa65aa9aea` | 1,633 extracted lines; 32 TST cards and the traceability, AC inventory, discrepancy and evidence sections are present |
+| `docs/01-product-discovery/VADA_UNIFIED_FUNCTIONAL_SPECIFICATION_PARTIAL_BASELINE_SOURCE_CONSOLIDATION_2026-12-31.md` | `513d8b5899cb26a723c9853bc7cf57c29b5ff9cb` | 771 lines; 55 individual REQ specification sections |
+| `docs/01-product-discovery/VADA_COMPREHENSIVE_PRODUCT_VISION.md` | `6174a11d552bdf293c497fe84b7a5a4abb320799` | 365 lines; vision describes 24 company domains and carries owner selections/open matters |
+| `docs/reference-recovery/2027-01-01/extracted/VADA_MASTER_CONTINUITY_REGISTER_V1_EXTRACTED.md` | `56f98d843c2cf6c340f5f3ba14f0000d339e7933` | 1,076 extracted lines; continuity, decisions, open matters, traceability and external-validation registers |
+| `docs/reference-recovery/2027-01-01/extracted/VADA_OPEN_01_COMPREHENSIVE_REVIEW_EXTRACTED.md` | `c674197653a528ec952b32ebe5e5fae02e5851f4` | 806 extracted lines; OPEN-01 dependencies, alternatives, owner decisions and external-validation points |
+| `docs/02-pre-implementation-journey/2027-01-01/VADA_PRE_IMPLEMENTATION_COMPREHENSIVE_REVIEW_01.md` | `75291e9522426736b057cccf14bba24b9d084bc0` | 181 lines; the 58-axis integrated journey and its explicit limitations were reviewed |
+| `docs/reviews/2027-01-01/VADA_UNIFIED_CORRECTIVE_REVIEW_LEGAL_MERGE.md` | `b0c9b5286e9a1d4e8544528be725af6ab086be51` | 18,433 characters; legal corrections and their qualifications were reviewed |
+| `docs/reference-recovery/2027-01-01/VADA_INTEGRATED_FINANCIAL_COMMITMENT_MODEL_REVIEWED_CANDIDATE_02.md` | `e9ac6bb33050d260a4e4436866ea796a4ab8fe5a` | 88,878 characters; integrated C01–C55 analytical model reviewed |
+
+The recovered PDF-derived text remains an extraction, not a visual re-verification of every source-native PDF table cell. Source-native originals remain preserved at repository root.
+
+### 9.2 Identifier-set comparison — verified result
+
+A direct identifier comparison was run against the V4.6 and R1 extracted texts:
+
+- REQ: 103 unique IDs in each; no missing or additional ID in either direction.
+- AC: 37 unique IDs in each; no missing or additional ID in either direction.
+- TST: 32 unique IDs in each; no missing or additional ID in either direction.
+
+This proves identifier-set equality only. It does not prove semantic equivalence, complete AC definitions, correct expected results, or test execution.
+
+### 9.3 Correct interpretation of the 55 detailed functional records
+
+The current partial functional consolidation contains 55 individual REQ sections. These correspond to the 33 BASE plus 22 COND records in its own classification. The remaining 48 records are explicitly separated as:
+- OWNER: 4 records — REQ-01-06, REQ-05-05, REQ-17-02, REQ-26-03;
+- PROPOSED: 41 records;
+- EXT: 3 records.
+
+Accordingly, the count of 55 detailed sections is not, by itself, evidence that 48 approved requirements were accidentally omitted. It is the documented boundary of the partial approved/conditional baseline. The 48 records must not be silently promoted into it. The source-origin tags and BASE/COND/OWNER/PROPOSED/EXT readiness classification remain separate dimensions.
+
+### 9.4 Domain taxonomy and crosswalk gap
+
+Two different domain taxonomies are present:
+- Product vision: 24 broad company domains.
+- V4.6 functional baseline: 31 coded domains (DOM-01 through DOM-31), with function/subfunction counts and 14 cross-domain operating journeys.
+
+These are not proven to be contradictory: the vision taxonomy is broad and descriptive, while V4.6 is a coded functional taxonomy. However, a complete, approved 24-to-31 crosswalk has not yet been evidenced. It must map every vision domain to the relevant DOMs, functions, REQs, ACs, tests and cross-domain journeys, while identifying shared coverage, intentionally adaptive/inactive domains and genuine omissions. No mapping should be invented from numbering similarity.
+
+The vision records owner selections for several domains, including option letters whose original option wording still needs recovery. Those selections must be preserved without guessing what the missing option wording meant. The vision also records owner delegation for choosing remaining domain options in the earlier discovery process; this does not authorize inventing missing historical option text or overriding explicit later constraints.
+
+### 9.5 Cross-domain journeys
+
+V4.6 enumerates 14 end-to-end journeys: P2P, O2C, investment, tenders, import/customs, safety/incident, employee lifecycle, legal dispute, late-document correction, service outage, insurance claim, intercompany transactions, returns/warranty, and periodic/tax close.
+
+Their presence is verified in the extracted source. A complete final crosswalk still needs to show, for each journey, the participating DOM/function/REQ/AC/TST IDs, authority boundaries, evidence inputs, exception states and unresolved policy dependencies. In particular:
+- intercompany processing remains conditional; CTL-01/CTL-02 are not to be silently treated as a fully approved control pair;
+- customs and government-submission support must preserve the owner-submission boundary;
+- OPEN-01 and OPEN-02 dependencies remain open and must not be converted into approved numeric or timing rules.
+
+### 9.6 Owner decisions now directly evidenced in repository
+
+The latest owner clarification record confirms:
+- OPEN-04: Morocco is the first launch country; the full launch scope is still open.
+- OPEN-03: the owner remains responsible for company accounts and legal affairs and may engage an accountant/legal specialist in-app or externally; qualification, scope, delegation and authority boundaries remain to be specified.
+- OPEN-01: detect potentially related transactions, present them to the owner, and use a staged approach; indicators, thresholds, windows, aggregation dimensions, exceptions and hold point remain open.
+- OPEN-02: the earlier response is not an informed final decision; the source's fixed safeguards remain, while notification, investigation, timing and correction rules remain open.
+
+The separate universal-human-review decision is also present. It requires review before consequential approval/signature/filing/external use and separates technical completion, review, approval and external execution. It does not waive non-waivable legal responsibilities of VADA/operator/professionals.
+
+### 9.7 Financial commitment model — bounded finding
+
+Candidate 02 contains a unified analytical financial commitment model and 55 case identifiers (C01–C55), including event/time semantics, separate lifecycle tracks, typed allocations, balance equations, inventory, exception controls, authority, concurrency/idempotency and worked simulations. It remains a financial/procurement/inventory/treasury model, not the complete VADA product specification.
+
+C01–C55 remain analytical case designs. They are not 55 executed tests and do not replace the 32 source TST cards. The final product-wide specification still needs explicit mapping from this model to applicable source REQ/AC/TST and to the other domains/journeys. The seven REQ identifiers directly referenced in Candidate 02 do not establish full source traceability for every financial behavior.
+
+### 9.8 Additional approval blockers confirmed by the revalidation
+
+The following are distinct and must remain distinct:
+1. Full product-wide crosswalk: 24 vision domains ↔ 31 coded domains ↔ functions/subfunctions ↔ 103 REQ classification ↔ 37 AC ↔ 32 TST ↔ 14 journeys ↔ the 58 pre-implementation axes.
+2. AC semantic verification: the existence of 37 IDs and a linkage inventory does not establish that each criterion has a sufficiently precise definition, pass/fail boundary and evidence requirement.
+3. TST-26 descriptive gap and the separate 26/27 editorial discrepancy.
+4. OPEN-01 detailed policy; OPEN-02 informed decision; OPEN-03 professional/delegation controls; OPEN-04 launch scope; REQ-05-05.
+5. AP-PRO professional boundary and qualification verification; CTL-01/02 source comparison; FX/tax/accounting policy parameters.
+6. Morocco-specific legal, tax, accounting, privacy and professional verification mapped to the actual selected launch activities. Prior research and legal correction notes are useful evidence, but are not a signed opinion by a qualified Moroccan professional and do not establish all current implementation conditions.
+7. The 58-axis journey review is explicitly a continuity/recovery record, not evidence that every axis has already been fully reconciled and closed.
+
+### 9.9 Revalidated conclusion
+
+The repository now provides direct, readable copies of the six recovered source texts and the key working/audit records listed above. The earlier broad concern that these files had not been made available in GitHub is no longer accurate for the files listed in 9.1.
+
+Nevertheless, **the project is still NOT READY FOR FINAL OWNER APPROVAL**. The principal remaining issue is not missing REQ/AC/TST identifiers: those sets match. It is semantic and cross-product closure — a verified product-wide mapping, complete acceptance/test semantics, the unresolved owner choices, bounded Morocco professional/legal validation, and an independent integrated consistency pass.
+
+No owner decision, OPEN status, source baseline, AC/TST status, or execution status is changed by this addendum. Execution remains 0/0/0.
+
+## 10. Integrated 58-axis coverage matrix — round 2 repository review
+
+This matrix is a coverage classification, not a reopening of previously closed discussions and not a declaration that all axes must be implemented in the first release. “Partial” means that relevant principles or fragments exist but the complete product-wide specification/crosswalk is not yet evidenced. “Later gate” means the axis concerns implementation or operation and is being specified for readiness only, not executed now.
+
+| # | Axis | Evidence found in the repository | Current coverage judgment |
+|---:|---|---|---|
+| 1 | Vision, purpose, identity and core value | Product vision §§1–2 | Partially consolidated; final identity/value wording still needs a single approved product specification |
+| 2 | Problem solved and outcome | Product vision §§1, 12 | Partial; measurable customer outcomes are not yet baselined |
+| 3 | Users, customers and target segments | Product vision §§3, 8, 15 | Open; segment definitions and validation are not complete |
+| 4 | Companies, sectors, countries and legal environments | Adaptive-company principle; Morocco selected as first country | Morocco is decided; launch segments, sectors, legal forms and operational boundaries remain open |
+| 5 | End-to-end use cases and realistic scenarios | 14 V4.6 journeys; C01–C55 financial cases | Partial; 14 journeys exist, but C01–C55 cover one cross-domain financial model, not all product domains |
+| 6 | Product scope and exclusions | V4.6 seven controls; vision; legal merge | Core exclusions are evidenced; first-release inclusion/exclusion matrix is not complete |
+| 7 | Functions and company domains | 24 vision domains; 31 V4.6 DOMs | Present as two taxonomies; approved 24↔31 crosswalk remains outstanding |
+| 8 | Operating model and company understanding | Vision §5; V4.6 branch lifecycle; financial event model | Partial; whole-company operating loop is not yet fully specified |
+| 9 | Owner, employees, accountants, specialists and external actors | Universal human-review decision; professional research | Principle present; complete actor/role/authority matrix remains outstanding |
+| 10 | AI autonomy and owner approval | Universal human-review decision; V4.6 approval boundaries | Core human-review rule decided; detailed action-by-action authority matrix remains to be mapped |
+| 11 | Commercial value, pricing, profitability and customers | Vision §§11–15 | Open; no validated pricing, unit economics or customer evidence recorded |
+| 12 | Priorities, first release and future growth | Morocco first-country decision; scope register | Open; no final first-release scope is evidenced |
+| 13 | Complete functional map | 31 DOMs and function/subfunction counts; 24 vision domains | Partial; crosswalk and completeness proof absent |
+| 14 | Inputs, processing, outputs, states and exceptions for every function | 55 BASE/COND REQ sections; 103-ID source baseline; R1 cards | Partial by design; 48 OWNER/PROPOSED/EXT records remain outside the approved/conditional 55-record detailed baseline |
+| 15 | Lifecycle from creation to closure/correction | 14 journeys; financial commitment lifecycle and temporal model | Partial; financial lifecycle is detailed, product-wide lifecycle remains to be unified |
+| 16 | Cross-domain relationships and dependencies | 14 V4.6 journeys; typed M:N financial model | Partial; no complete product-wide dependency graph and traceability crosswalk yet |
+| 17 | User experience, workflows and permissions | Product vision §8; universal review; functional approval patterns | Partial; complete approved UX/workflow specifications are not in the current repository evidence set |
+| 18 | Web and Android experience | Vision and discovery records refer to both | Not specified to final screen/flow/behavior level in the current evidence set |
+| 19 | Full technical architecture and services | Analytical architecture assumptions only | Not approved or specified; remains a later design gate |
+| 20 | Data structures, models, relations and company identity | Financial model canonical objects and relationships | Partial and domain-specific; not a whole-product data architecture |
+| 21 | Documents, invoices, contracts, statements and evidence | V4.6 controls; financial SourceDocument/Evidence model; extraction records | Partial; enterprise-wide document taxonomy, lifecycle and evidence policy need consolidation |
+| 22 | AI extraction, reasoning, memory, learning and evaluation | Vision §6; financial ModelRun metadata | Partial; no complete AI safety/evaluation/quality specification |
+| 23 | Continuity of context, decisions and knowledge over time | Master Continuity Register; repository governance; bitemporal financial views | Strong governance intent; product-level memory/continuity behavior and measurable guarantees remain unspecified |
+| 24 | Source of truth, traceability and change history | Continuity register; append-only and evidence rules; GitHub source of truth | Principle present; whole-product provenance schema and complete source-to-feature map remain to be unified |
+| 25 | Accounting, finance, tax, HR, inventory and other operating rules | V4.6; financial model; professional research | Partial; Moroccan professional/legal/tax/accounting validation is not complete for a frozen launch scope |
+| 26 | Laws, obligations, licenses and professional boundaries | Legal corrective review; professional research; AP-PRO register | Partial; several laws/services require current official verification and qualified Moroccan professional review |
+| 27 | External integrations and boundaries | No direct bank link; no VADA government filing; PortNet/BADR/SIMPL/e-BDS caveats | Boundaries partly decided; per-service technical/legal eligibility and actual integration requirements remain open |
+| 28 | Security, privacy, encryption and backup | Law 09-08/CNDP research and recommendations | Partial; no approved end-to-end security/privacy architecture or verified hosting/data-flow assessment |
+| 29 | Permissions, delegation, approvals and accountability | Universal human review; role separation recommendations; financial authority model | Partial; final role/permission matrix and delegation lifecycle are not approved |
+| 30 | Errors, conflicts, missing evidence, suspicion and outages | Financial exception model; OPEN-01/02; 14 journeys | Partial; financial exception coverage exists; OPEN-01/02 and whole-product failure policies remain open |
+| 31 | Performance, scalability, availability, recovery and device compatibility | Vision and journey review identify the topics | Not specified with measurable non-functional requirements |
+| 32 | Acceptance criteria and functional/integration/security tests | 37 AC IDs; 32 R1 test cards; 0/0/0 execution | Source test inventory exists; AC semantic completeness and several test details require review; none executed |
+| 33 | Realistic, exceptional and multi-year scenarios | 14 journeys; C01–C55; temporal replay model | Partial; broad cross-domain and multi-year coverage not established for all 31 domains |
+| 34 | Infrastructure, AI consumption and operating cost | Vision identifies the topic | Open; no cost model or budget envelope is evidenced |
+| 35 | Implementation sequencing, dependencies and execution risks | Discovery/review records only | Not approved as an implementation plan; no build authorization implied |
+| 36 | Readiness criteria for complete, implementable specifications | Approval-readiness audit §§6–7 | Criteria are defined at audit level; they are not yet all satisfied |
+| 37 | Development environment and foundations | No application source or CI implementation in repository tree | Later gate; not started/evidenced |
+| 38 | Backend and database implementation | No backend/schema/migrations in repository tree | Later gate; not started/evidenced |
+| 39 | Implementation of functions/domains | No product source implementation in repository tree | Later gate; not started/evidenced |
+| 40 | AI and memory implementation | No product implementation in repository tree | Later gate; not started/evidenced |
+| 41 | Web and Android implementation | No web/mobile application source in repository tree | Later gate; not started/evidenced |
+| 42 | Authorized integrations implementation | No integration implementation in repository tree | Later gate; not started/evidenced |
+| 43 | Continuous and conformance testing | No executable product test suite/CI workflow in repository tree | Later gate; not started/evidenced |
+| 44 | Correction of implementation deviations | Governance rules exist; no implementation to correct | Later gate; not started/evidenced |
+| 45 | Performance/security/recovery verification | No executable product implementation or evidence | Later gate; not started/evidenced |
+| 46 | Evidence-based completion of each function | Evidence principles exist; no implementation evidence set | Later gate; not started/evidenced |
+| 47 | Whole-system integration verification | 14 journeys and analytical scenarios only | Later gate; not started/evidenced |
+| 48 | Production environment | Not specified/implemented | Later gate |
+| 49 | Data migration and integrity | Not specified/implemented | Later gate |
+| 50 | Company/user accounts and permissions onboarding | Vision and requirements contain fragments | Partial planning only; not implemented |
+| 51 | Web deployment, APK and distribution | No deployment/release evidence | Later gate |
+| 52 | Monitoring of operation, errors, performance and costs | Vision identifies the need | Later gate; operational model not specified |
+| 53 | Support, maintenance and updates | Vision identifies the need | Later gate; service/support model not specified |
+| 54 | Incidents, rollback and recovery | Financial model and journey concepts only | Partial conceptual coverage; operational runbooks and tests absent |
+| 55 | AI quality and ongoing performance | Vision identifies AI capability and evaluation | Later gate; no metrics, monitoring or evaluation protocol approved |
+| 56 | Updating legal and operational rules | Continuity/governance records and external validation register | Governance intent present; product update mechanism and ownership not specified |
+| 57 | Future development without regressions | Append-only history and change-control principles | Governance principle present; release/version compatibility policy remains to be specified |
+| 58 | Ongoing governance, documentation and evidence preservation | Master Continuity Register and GitHub source-of-truth governance | Strong project-level rule; product operation and evidence automation not implemented |
+
+### 10.1 What this matrix establishes — and what it does not
+
+- It establishes that the 58 axes have been individually classified against currently readable repository evidence.
+- It does not claim that every axis has a complete approved specification.
+- It does not reopen any earlier closed decision. It identifies the evidence location and remaining specification level only.
+- It does not treat implementation and operational axes 37–58 as work to execute before the product specification is approved; they remain readiness/planning topics until their later gates.
+- It does not authorize architecture, coding, integrations, APK release or production operation.
+- It does not resolve launch scope, OPEN-01..04, REQ-05-05, AP-PRO, CTL-01/02, TST-26 or the 26/27 editorial discrepancy.
+
+
+## 11. Morocco legal-source verification — round 2
+
+A separate legal-source update has been appended to `docs/reviews/2027-01-01/VADA_UNIFIED_CORRECTIVE_REVIEW_LEGAL_MERGE.md`. It records primary-source checks against the SGG, Ministry of Justice, Ministry of Economy and Finance and CNDP.
+
+Verified at source level:
+- Law 66.23 on the legal profession was promulgated by Dahir 1.26.75 and published in Official Bulletin 7536 on 20 August 2026. The Ministry of Justice states commencement from publication, except Article 12, Article 39 and Article 121(11), which await their implementing texts.
+- Law 53.19 expressly amends Articles 21, 40, 43(1), 44, 60(1) and 62 of Law 127.12; it does not list Article 1 among the amended provisions.
+- The current published Article 1 text of Law 127.12 contains the accounting activity definition, the requirement for enterprises without an employed accountant to use an expert-comptable or comptable agréé for bookkeeping, and the conditional possible exception for small/very small companies benefiting from approved accounting-management centres.
+- Law 15-89's official text identifies regulated expert-comptable activities and title/practice registration boundaries.
+- CNDP's official pages confirm the Law 09-08 processing principles and that F-118 is the foreign-transfer request form, subject to the underlying processing formalities and an applicable Article 44 basis.
+
+This narrows several source questions but is not a full Moroccan-law compliance opinion. It does not settle the actual legal classification of every VADA feature, current implementation of all deferred Law 66.23 provisions, the tax/accounting treatment of every workflow, or the real CNDP treatment of VADA's hosting, backups, support and AI-provider data flows. No qualified Moroccan professional opinion has been obtained.
+
+The Morocco legal gate therefore remains **PARTIALLY VERIFIED / PROFESSIONAL REVIEW REQUIRED**, not closed. See the linked legal merge record for primary URLs, the specific findings and limitations. No feature is approved for professional/legal execution by this update.
+
+
+
+
+---
+
+# الملحق المصدري: المراجعة التصحيحية والمصادر القانونية المغربية
+
+**المسار:** `docs/reviews/2027-01-01/VADA_UNIFIED_CORRECTIVE_REVIEW_LEGAL_MERGE.md`  
+**Blob SHA:** `f5da5860276f9ff368848c4495b5f4b6f9156229`  
+**الحجم:** 19178 محرف
+
+# VADA — المراجعة التصحيحية الموحّدة بعد دمج التصحيحات القانونية الثلاثة
+
+**التاريخ:** 2027-01-01  
+**النوع:** مراجعة تحليلية تصحيحية موحّدة  
+**الحالة:** مقبولة تحليلياً من المالك؛ ليست اعتماداً نهائياً لمواصفات أو قرارات تنفيذية  
+**النطاق:** دمج التصحيحات القانونية الثلاثة في المراجعة التصحيحية السابقة، مع الحفاظ على جميع الأصول والحالات المفتوحة.
+
+## 0. حدود الحوكمة وحالة التنفيذ
+
+- لا تعديل على الأصلين V4.6 أو R1، ولا استبدال أو حذف لأي إصدار سابق.
+- لا إغلاق لأي من OPEN-01..04 أو REQ-05-05 أو AP-PRO أو فجوة TST-26.
+- لا يتحول أي استنتاج تحليلي أو مقترح إلى قرار مالك بمجرد إدراجه هنا.
+- حالة التنفيذ الفعلية تظل **0 منفذ / 0 ناجح / 0 فاشل (0/0/0)**.
+- هذه الوثيقة إضافة مستقلة مؤرخة، وليست تعديلاً رجعياً على وثيقة أصلية.
+- لا تدّعي هذه الوثيقة اكتمال القراءة المباشرة للأصول المستقلة التالية: V5.10-B، V5.10-B_V2_CORRECTED، V5.10-B_V4_COMPLETE_TRACE، VADA_APPENDIX_B_GEMINI_REVIEW_REFERENCE_GUIDE.docx، VADA_MASTER_CONTINUITY_REGISTER_V1، وملف مراجعة OPEN-01. تبقى فجوة الإتاحة/القراءة المباشرة قائمة.
+
+## 1. الثابت المرجعي وحدود الإثبات
+
+وفق المواد المستعادة والملخصات المرجعية المتاحة في سياق المراجعة:
+- 31 مجالاً، و103 سجلات متطلبات؛ 102 معتمدة وواحد معلق هو REQ-05-05.
+- 32 سجلاً اختبارياً في R1، مصنفة H=8 وW=21 وP=3 وR=0.
+- مصفوفة تتبع أمامية وعكسية في القسم 5 بحسب وصف R1.
+- حالة التنفيذ 0/0/0.
+- لا تُعامل هذه الأرقام أو أوصاف المصفوفة كإثبات على تنفيذ أو نجاح اختبارات.
+
+### الضوابط السبعة الثابتة المنقولة عن V4.6، الصفحة 1
+
+1. حظر الربط المباشر بالحسابات البنكية.
+2. حظر الإيداع الحكومي أو تقديم التصاريح نيابة عن المالك.
+3. حظر الإدخال أو التسجيل الصوتي.
+4. حظر إدارة IT والأمن الرقمي.
+5. الواجهة بالعربية والفرنسية.
+6. الإدارة بموافقة المالك ووفق الصلاحيات.
+7. حفظ الأصول مع التصحيحات الإلحاقية المؤرخة.
+
+هذه الضوابط لا تُعدّل بهذه المراجعة.
+
+## 2. التصحيحات المنهجية المقبولة تحليلياً
+
+- يُستبدل عنوان «حسم المسائل المفتوحة الأربع» بـ **«تحليل المسائل المفتوحة وحدود ما يمكن تثبيته»**؛ فالتحليل لا يغلق أياً منها.
+- الفصل بين Claim وEvaluation وDecision.
+- الفصل بين صلاحية المعلومة وقت الواقعة وصلاحيتها الحالية (As-Of مقابل Current).
+- عدم اعتبار Unknown_Interrupted نجاحاً أو فشلاً، وعدم إعادة تنفيذ أثر مجهول الحالة قبل إثبات ما نُفّذ وما بقي والتحقق من صلاحية القرار.
+- إبقاء Effect_ID هوية منطقية واحدة، وعدم تضخيم المعرّفات.
+- عدم الخلط بين OPEN-04 وAP-PRO.
+- التمييز بين وجود AC-ID أو رابط تتبع وبين اكتمال تعريف القبول وشروط النجاح والفشل والأدلة.
+- معالجة التناقض التحريري 26/27 مستقلاً عن فجوة الوصف في TST-26.
+- اعتبار معيار AC الخماسي (AC-ID، AC-Linkage، AC-Definition، AC-Pass/Fail، AC-Evidence) أداة تدقيق تحليلية مقترحة فقط، لا وصفاً مثبتاً لبنية أصلية في R1 أو V5.10-B.
+- اعتبار Living Company Model والمكدس PostgreSQL + سجل تدقيق إلحاقي + مخزن وثائق + فهارس مشتقة فرضيات تصميمية للفحص، لا معمارية معتمدة أو مختبرة.
+
+## 3. المسائل المفتوحة وحدود ما يمكن تثبيته
+
+| المسألة | ما هو مثبت أو مقيد حالياً | ما يبقى مفتوحاً |
+|---|---|---|
+| OPEN-01 — REQ-01-06 / AC-01-01 / TST-01 وREQ-17-02 / AC-17-01 / TST-17 | بقاء العتبات معلقة؛ وجود مفاهيم العدّ التراكمي والتجميد والتصعيد إلى AP-OWN ومنع التمرير المتكرر والمراجعة المجمعة ضمن سياق الاختبارات المتاح | قيم العتبات، نافذة التراكم، قاعدة ربط الطلبات المتقاربة، والتحقق من نص بدائل «ج/د» في الأصل. خيارا «أ/ب» اللذان ظهرا في المراجعة اقتراحان تحليليان جديدان، لا إعادة صياغة موثقة لـ«ج/د» ولا قرار مالك. TST-16 وTST-23 تقاطعات مفاهيمية محتملة وليسا إحالة مباشرة مثبتة |
+| OPEN-02 — REQ-05-02 / AC-05-02 / TST-05B | المطابقة الثلاثية ووسم الاشتباه «قيد التحقيق» ومنع العكس الآلي في سياق الاشتباه أو التحقيق | مدد الإشعار والتحقيق وشروط التصحيح اللاحق ومسار إثبات التنفيذ الجزئي. لا يُعمم منع العكس الاستثنائي على العكس المحاسبي العادي دون سند. REQ-05-05 معلق ومنفصل وخارج المتطلبات المعتمدة |
+| OPEN-03 — REQ-26-01..03 / AC-26-01 / TST-26 | وجود فجوة وصفية في بطاقة TST-26؛ لا يجوز اختلاق مدخلات أو خطوات أو نتائج أو أدلة | إعداد ملحق مستقل مستقبلاً وفق مصدر معتمد، وتحديد أثر الفجوة على المتطلبات. الإفصاح عن غياب مدقق مستقل عند انطباقه لا يعني افتراض غياب المدقق عن كل شركة صغيرة أو اشتراطه لكل تصدير |
+| OPEN-04 وAP-PRO | REQ-09-02 إحالة شرطية عند وجود اشتراط فعلي لمختص مرخص؛ وREQ-31-01 متعلق بتفعيل ESG حسب السوق أو العميل أو التنظيم | بلد الإطلاق، ونوع الخدمة ومكان تقديمها، ومصفوفة الحدود المهنية، وشروط AP-PRO. يظلان ملفين منفصلين ولا يُدمجان |
+
+## 4. التصحيحات القانونية والتشغيلية المدمجة
+
+### 4.1 القانون 127.12 — المادة الأولى والاستثناء المشروط
+
+**المثبت وفق النص الرسمي الذي جرى التحقق منه في المراجعة القانونية السابقة:**
+- تتضمن المادة الأولى تعريف أعمال المحاسب المعتمد، بما يشمل أعمالاً محاسبية مهنية مثل مسك المحاسبات وتجميعها وفتحها وحصرها وتتبعها وتصحيحها.
+- تقرر المادة مقتضى استعانة المقاولات التي لا تتوفر على محاسب أجير بخبير محاسب أو محاسب معتمد لمسك محاسبتها.
+- الاستثناء ليس إعفاءً عاماً لكل المقاولات الصغيرة؛ الصياغة جوازية/مشروطة: «يمكن استثناء» الشركات الصغيرة والصغيرة جداً المستفيدة من خدمات مراكز تدبير المحاسبة المعتمدة.
+
+**الأثر التحليلي على VADA:**
+- لا يكفي وصف المنتج بأنه SaaS لإخراجه تلقائياً من نطاق المقتضيات المهنية.
+- يجب التمييز بين: (1) برنامج ينظم المستندات والبيانات ويعرض المطابقات؛ (2) خدمة تتولى فعلياً مسك أو تجميع أو تصحيح المحاسبة؛ (3) ممارسة مهنية أو اعتماد محجوز قانوناً.
+- لا يُستنتج أن كل وظيفة برمجية محاسبية ممنوعة، كما لا يُفترض أن أتمتة فعل مهني محجوز تصبح مباحة بمجرد تقديمها في صورة برنامج.
+- يجب أن يحدد تحليل كل وظيفة: طبيعة الفعل، من ينفذه، لحساب من، ومستوى اعتماد المخرجات أو تقديمها للغير.
+
+**قيد التحقق:** أرقام المواد والفقرات الأخرى والنصوص التطبيقية التفصيلية يجب أن تُراجع من النسخ الرسمية الكاملة قبل أي صياغة قانونية نهائية أو قرار إطلاق.
+
+### 4.2 تعديل القانون 53.19 — نطاق المواد المعدلة
+
+**التصحيح المدمج:** التعديل بالقانون 53.19 طال مواد محددة من القانون 127.12، ومن بينها المواد 21 و40 و43 و44 و60 و62 وفق نطاق التعديل الذي جرى التحقق منه في المراجعة السابقة. لا يُنسب إلى هذا التعديل إعادة صياغة المادة الأولى أو تعريف النشاط المهني ومقتضى الاستعانة الواردين فيها.
+
+**القيد:** لا يُستنتج من مجرد ذكر بعض المواد أن هذه قائمة حصرية ما لم تتم مطابقتها مع النص الرسمي الكامل للقانون المعدل. ويجب حفظ النصين الأصلي والمعدل مع جدول مقارنة مادة بمادة قبل اعتماد تفسير قانوني نهائي.
+
+### 4.3 PortNet وBADR — الفصل بين حظر VADA وتفويض طرف مؤهل
+
+**المثبت في المراجعة القانونية/التشغيلية السابقة:**
+- توجد آليات اشتراك وتفويض ضمن PortNet.
+- يجب التمييز بين تفويض المنصة وبين تفويض جمركي لمخلص جمركي مؤهل للتصرف باسم المستورد في إجراءات محددة مرتبطة بـBADR، ومنها التصريح الجمركي وفق شروط التفويض.
+
+**الأثر على نموذج VADA:**
+1. يبقى حظر قيام VADA نفسه بالإيداع أو التصريح نيابة عن المالك ثابتاً وفق الضوابط السبعة.
+2. يمكن من حيث المبدأ أن يُسند الإجراء إلى طرف آخر مؤهل، إذا كان ذلك الطرف يملك الصفة والتفويض المستقلين اللازمين.
+3. لا ينشأ من وجود تفويض لطرف ثالث أي تفويض تلقائي لـVADA، ولا يثبت به جواز تكامل آلي أو تنفيذ نيابي من داخل VADA.
+4. لا يجوز دمج أتمتة الإيداع أو التصريح داخل VADA استناداً إلى تفويض يخص المخلص الجمركي أو طرفاً آخر.
+5. أي وظيفة مستقبلية تقتصر على حفظ مستندات التفويض، وتسجيل هوية الطرف المؤهل ونطاق التفويض ومدته وحالته، وعرض حالة الإجراء أو مستنده، يجب أن تخضع لمراجعة مستقلة حتى لا تتحول عملياً إلى تنفيذ للإجراء المحظور.
+
+**القيد:** لم يُثبت في هذه المراجعة نطاق كل عملية إلزامية أو جميع الشروط التعاقدية والتقنية لكل واجهة أو خدمة. وجود بوابة أو آلية تفويض لا يساوي إذناً عاماً بالتكامل.
+
+### 4.4 القانون 66.23 وF118 وRemote Access
+
+- تاريخ الظهير الشريف رقم 1.26.75 بتاريخ 18 غشت 2026 والنشر في الجريدة الرسمية عدد 7536 بتاريخ 20 غشت 2026 مثبت وفق التحقق السابق.
+- لا يكفي وجود القانون لاستنتاج أن كل وظيفة برمجية تمثل ممارسة للمحاماة.
+- يجب فحص الفعل المحدد، وصفة المنفذ، والجهة التي يعمل لحسابها، وطبيعة التمثيل أو الاستشارة أو الإجراء.
+- لم تُثبت بعد المواد التفصيلية ذات الصلة بالممارسة المحجوزة، ولا النص الرسمي لمسار F118 أو شروط Remote Access. تبقى هذه المسائل مفتوحة.
+
+### 4.5 SIMPL وe-BDS
+
+لم تُتحقق هنا الشروط الرسمية الكاملة، ونطاق الإلزام، والتفويض، وشروط الاستعمال والتكامل. لا يُدّعى وجود تكامل أو صلاحية تنفيذ آلي. يجب تقييم كل خدمة وعملية على حدة.
+
+### 4.6 تكييف VADA كـSaaS
+
+التكييف التحليلي الحالي هو أداة توثيق وتحليل ومطابقة تدعم قرار المالك والصلاحيات. لا يحسم الاسم التجاري أو الوصف التسويقي المسؤولية أو حدود الممارسة المهنية. تظل صياغة المسؤوليات التعاقدية وإخلاء الطرف والحدود المهنية خاضعة للنصوص النافذة والولاية القضائية الفعلية.
+
+## 5. النموذج التشغيلي والتقني — فرضيات لا قرارات
+
+- الأصل/المستند/الدليل لا يساوي الحقيقة/الادعاء/المصدر.
+- التعارض/الاشتباه/الحدث لا يساوي الالتزام/القرار/الصلاحية.
+- الأثر لا يساوي التنفيذ، وحالة التنفيذ يجب أن تكون مستقلة ومثبتة.
+- Entity_Anchor يهدف إلى استمرارية هوية الكيان مع تسجيل التحولات القانونية المؤرخة.
+- Actor_Authority_As_Of يهدف إلى تقييم صلاحية الفاعل وقت اتخاذ القرار.
+- Unknown_Interrupted لا يثبت نجاحاً ولا فشلاً، ولا يعاد تنفيذه دون تحديد ما وقع فعلاً.
+- يمنع تكرار الأثر المالي، بما في ذلك تخفيض الفاتورة مرتين، مع الاحتفاظ بهوية أثر منطقية واحدة والتحقق من الحالة والصلاحية.
+- PostgreSQL مع سجل تدقيق إلحاقي ومخزن وثائق وفهارس مشتقة فرضية مناسبة للفحص، وليست قراراً معمارياً نهائياً.
+- اختبارات End-to-End والتكامل والانقطاع والتنفيذ الجزئي لم تُنفذ؛ الحالة 0/0/0.
+
+## 6. سجل الحالة المرجعي بعد الدمج
+
+| المحور | الحالة | القيد |
+|---|---|---|
+| التصحيحات المنهجية | مقبولة تحليلياً | ليست اعتماداً نهائياً أو إغلاقاً |
+| OPEN-01..04 | مفتوحة | لا تغيير في الحالة |
+| REQ-05-05 | معلق | خارج المتطلبات المعتمدة بانتظار قرار المالك |
+| AP-PRO | مفتوح وشرطي | منفصل عن OPEN-04 |
+| TST-26 | فجوة وصفية قائمة | لا اختلاق لمحتوى البطاقة |
+| القانون 127.12، المادة 1 | تم التحقق من النص الرسمي في المراجعة السابقة | الاستثناء مشروط وجوازي؛ لا تعميم |
+| القانون 53.19 | تم التحقق من نطاق مواد معدلة محددة | لا يُنسب إليه تعديل المادة الأولى |
+| PortNet/BADR | ثبت وجود آليات اشتراك وتفويض في التحقق السابق | لا يثبت تفويض VADA أو جواز تكامله |
+| القانون 66.23 | تاريخ الظهير والنشر مثبت وفق التحقق السابق | تحليل الحدود المهنية وF118/Remote Access مفتوح |
+| SIMPL/e-BDS | غير مكتمل التحقق | لا ادعاء بتكامل أو تفويض |
+| الأصول المستقلة غير المقروءة بالكامل | فجوة مرجعية قائمة | لا ادعاء باكتمال القراءة |
+| التنفيذ | **0/0/0** | لا نجاح أو فشل مثبت |
+
+## 7. ما يلزم قبل أي اعتماد نهائي
+
+1. استعادة وقراءة الأصول المستقلة كاملة، مع حفظ الأصل وإثبات النسخة وتاريخها وبصمتها.
+2. مطابقة النص الكامل للقانون 127.12 وتعديل 53.19 والنصوص التطبيقية في جدول مادة بمادة.
+3. استكمال تحليل القانون 66.23 وحدود الممارسة المهنية وF118 وRemote Access من مصادر رسمية.
+4. التحقق من شروط PortNet وBADR وSIMPL وe-BDS لكل عملية، مع فصل تفويض الطرف المؤهل عن صلاحيات VADA.
+5. استكمال مواصفات OPEN-01..04 وREQ-05-05 وAP-PRO وTST-26 بقرارات المالك أو أدلة المصدر حيث يلزم.
+6. تنفيذ الاختبارات المطلوبة وتوثيق الأدلة قبل أي ادعاء بالجاهزية.
+
+## 8. سجل التغيير
+
+- أُنشئت هذه الوثيقة كإضافة مستقلة بتاريخ 2027-01-01 لدمج التصحيحات القانونية الثلاثة التي وافق عليها المالك: (أ) المادة الأولى من القانون 127.12 والاستثناء المشروط؛ (ب) نطاق المواد المعدلة بالقانون 53.19 وعدم نسبة تعديل المادة الأولى إليه؛ (ج) الفصل بين حظر قيام VADA بالإيداع وبين التفويض المستقل لطرف مؤهل في PortNet/BADR.
+- لم تُعدّل V4.6 أو R1، ولم تُغلق أي مسألة مفتوحة، ولم تتغير حالة التنفيذ 0/0/0.
+
+
+---
+
+## 9. Official-source verification update — 2027-01-01
+
+This update adds official-source checks performed after the original corrective review. It is a research record, not a Moroccan legal opinion, and does not approve any product feature, professional service, or owner decision.
+
+### 9.1 Law 66.23 on the legal profession — promulgation and commencement confirmed
+
+The Ministry of Justice legal portal now lists the full Law 66.23 text under the legal-profession section and identifies Dahir 1.26.75 dated 18 August 2026 and Official Bulletin No. 7536 dated 20 August 2026. The Ministry's 20 August 2026 notice states that Article 146 brings the law into force from publication in the Official Bulletin, except Article 12, Article 39 and Article 121(11), whose entry into force is deferred until the necessary implementing texts are published.
+
+Primary official references:
+- Ministry of Justice legal portal, Law 66.23 and promulgation details: https://adala.justice.gov.ma/resources/907
+- Full official law PDF hosted by the Ministry of Justice: https://adala.justice.gov.ma/api/uploads/2026/09/22/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.26.75%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2066.23%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%AA%D9%86%D8%B8%D9%8A%D9%85%20%D9%85%D9%87%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9-1790070416475.pdf
+- Ministry of Justice commencement notice (20 August 2026): https://justice.gov.ma/2026/08/20/%D8%B5%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85-%D9%84%D9%85%D9%87%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9/
+
+The official text's Article 2 states that, subject to Articles 34 and 35, practice of the legal profession and its functions is restricted to lawyers registered with a Moroccan bar or trainee lawyers registered on the relevant trainee list. Article 14 also lists incompatibilities between legal practice and specified activities/professions. This is relevant to the product's distinction between general legal information/document organization and activities that could amount to reserved professional practice, legal representation or a professional legal opinion. It does not by itself decide the classification of every VADA workflow. Each workflow must be described by its actual acts, operator, recipient, purpose and authority.
+
+The Ministry notice is also explicit that the three deferred provisions named above do not commence until their implementing texts are published. The current review did not establish that all such implementing texts have since been published; this must be checked against the current Official Bulletin and confirmed by Moroccan counsel before any affected feature is activated.
+
+### 9.2 Law 127.12 and amendment Law 53.19 — primary texts confirmed
+
+The official 2015 text of Law 127.12 is available through the Ministry of Economy and Finance and the Official Bulletin. Article 1 describes the habitual professional activity of the comptable agréé, including keeping, centralizing, opening, closing, following and correcting accounts; it also sets out related system-organization/advisory activities, the rule for enterprises without an employed accountant to use an expert-comptable or comptable agréé for bookkeeping, and a conditional possible exception for small and very small companies benefiting from approved accounting-management centres affiliated with chambers of commerce, industry and services.
+
+Official references:
+- Ministry of Economy and Finance official PDF, Law 127.12: https://www.finances.gov.ma/Publication/depp/2017/loi%20127_12.pdf
+- Official Bulletin / SGG, Law 127.12: https://www.sgg.gov.ma/Portals/0/lois/Loi_127.12_Fr.pdf?ver=2019-02-01-175055-407
+
+The Official Bulletin No. 6966 dated 4 March 2021 confirms Law 53.19 and states in its Article 1 that the provisions amended in Law 127.12 are Articles 21, 40, 43 (first paragraph), 44, 60 (first paragraph) and 62. This confirms that the amendment's enumerated scope does not include Article 1. This preserves the earlier correction: do not attribute an amendment to Article 1 to Law 53.19.
+
+Official reference:
+- SGG Official Bulletin No. 6966, Law 53.19: https://www.sgg.gov.ma/BO/bo_ar/2021/BO_6966_Ar.pdf
+
+### 9.3 Law 15-89 on chartered accountants — primary text confirmed
+
+The SGG-hosted Official Bulletin text confirms:
+- Article 1 defines the expert-comptable by habitual professional review, assessment and organization of accounts, reserves specified attestations and statutory audit work to that profession, and also lists accounting-system organization, opening/keeping/correcting/centralizing/following/closing accounts and related advisory work.
+- Article 3 restricts practice/title to persons registered with the Ordre, subject to the text's stated diploma-title exception.
+
+Official reference:
+- SGG Official Bulletin No. 4188, Law 15-89: https://www.sgg.gov.ma/Portals/0/lois/Loi_15-89_Fr.pdf
+
+Product implication is limited: VADA must not label itself or unqualified providers as a regulated accountant/auditor, and must not imply that AI output is a professional attestation, audit opinion or professional sign-off. The exact boundary between software assistance, bookkeeping service, accounting organization, accounting practice and professional opinion requires a function-by-function assessment by a qualified Moroccan professional.
+
+### 9.4 Law 09-08 / CNDP — processing and international transfer requirements confirmed at regulator level
+
+The CNDP's official pages state that personal-data processing must have a specific legitimate purpose, be proportionate, accurate and secure; the controller must implement suitable physical/logical safeguards and oversee processors/third parties through contracts and audits. The CNDP distinguishes prior declaration, prior authorization in specified cases, and a foreign-transfer request where personal data will be hosted or transmitted abroad.
+
+The CNDP's official transfer procedure identifies F-118 as the foreign-transfer form and explains that transfer to a country outside the CNDP's adequate-protection list requires an applicable Article 44 basis, such as express consent, a listed necessity, an international agreement, or express CNDP authorization. It also states that the underlying processing must first have an approved declaration/authorization before a foreign-transfer authorization is granted.
+
+Official references:
+- CNDP legal and compliance conditions: https://www.cndp.ma/conditions/
+- CNDP notification and transfer procedures: https://www.cndp.ma/procedures-de-notification-process/
+- CNDP transfer request page: https://www.cndp.ma/notifier-une-demande-de-transfert-a-letranger/
+- Law 09-08 text hosted by CNDP: https://www.cndp.ma/wp-content/uploads/2023/11/Loi-09-08-Fr.pdf
+
+This confirms the prior correction that F-118 belongs to the Law 09-08/CNDP foreign-transfer process, not to Law 66.23 or the legal profession. Whether VADA triggers a foreign transfer depends on actual processing/hosting/support/backup/model-provider flows, not merely the nominal cloud region. A full data-flow map and CNDP classification for the real deployment remain necessary.
+
+### 9.5 Scope and limitations of this update
+
+- These checks confirm selected primary texts and official regulator/Ministry explanations; they do not constitute a complete consolidated-law review.
+- No current tax, labor, commercial, accounting-standard, customs, e-invoicing, CNSS or DGI workflow has been certified end-to-end by this update.
+- No opinion has been obtained from a qualified Moroccan lawyer, expert-comptable or comptable agréé.
+- The legal/professional activation matrix must be built against the final owner-approved Morocco launch scope. Features whose legal/professional status cannot be established should remain excluded or disabled pending review; this update does not itself choose which product features are in the first release.
+- The update does not close OPEN-01..04, REQ-05-05, AP-PRO, CTL-01/02 or TST-26 and does not change the execution status 0/0/0.
+
+
+
+
+---
+
+# الملحق المصدري: رحلة ما قبل التنفيذ — المحاور الـ58
+
+**المسار:** `docs/02-pre-implementation-journey/2027-01-01/VADA_PRE_IMPLEMENTATION_COMPREHENSIVE_REVIEW_01.md`  
+**Blob SHA:** `75291e9522426736b057cccf14bba24b9d084bc0`  
+**الحجم:** 15536 محرف
+
+# VADA — رحلة ما قبل التنفيذ: سجل النقاش الشامل الأول
+**التاريخ:** 2027-01-01  
+**الحالة:** مراجعة استمرارية أولية من ChatGPT؛ بانتظار مراجعة Gemini؛ ليست اعتماداً نهائياً ولا إغلاقاً لأي مسألة مفتوحة.  
+**النطاق:** جميع محاور رحلة ما قبل التنفيذ الـ58 بوصفها نقاشاً واحداً مترابطاً ضمن 3 أو 4 نقاشات شاملة كحد أقصى، مع إبقاء كل قرار سابق مغلق/محسوم ضمن خط الأساس وعدم إعادة فتحه.
+
+## 1. قاعدة الرحلة التي قررها المالك
+1. محاور الرحلة الـ58 ليست 58 مهمة أو نقاشاً منفصلاً؛ إنها نطاق نقاش شامل واحد يعالج عبر 3 أو 4 جولات متكاملة بين ChatGPT وGemini.
+2. كل ما حُسم في النقاشات السابقة وأُغلق يبقى محسومًا ويدخل في خط الأساس، ولا يعاد فتحه لمجرد إعادة التنظيم أو ظهور خريطة أشمل.
+3. لا يُعاد فتح المحسوم إلا عند ظهور دليل مصدرّي جديد أو تعارض جوهري موثق، مع بيان سبب الاستثناء قبل أي تغيير.
+4. المقترح لا يصبح قراراً، والتحليل لا يصبح اعتماداً، ووجود النص لا يثبت تنفيذه.
+5. المالك وحده صاحب الاعتماد النهائي. لا يبدأ التنفيذ قبل اكتمال المراجعة الشاملة واعتماد الجاهزية.
+6. تُحفظ الأصول والإصدارات السابقة؛ أي تصحيح أو مراجعة أو دمج جديد يكون إضافة مستقلة مؤرخة وقابلة للتتبع.
+7. التعاون الموضوعي الحالي هو ChatGPT وGemini فقط. لا تُرسل إلى Gemini تعليمات إدارة ChatGPT أو سجلات GitHub؛ تتم مراجعة Gemini للمصادر التي يتيحها له المالك في مجلد «مرجع».
+8. لا يُدّعى إرسال تكليف إلى Gemini أو استلام رده ما لم يحدث ذلك فعلياً. لا توجد في بيئة ChatGPT الحالية قناة مباشرة لإرسال الرسائل إلى Gemini؛ لذلك يلزم نقل التكليف والرد يدوياً من المالك.
+9. لا يُستخدم TinyFish في هذه الرحلة.
+
+## 2. المحاور الـ58 — نطاق واحد لا يتجزأ
+### المحطة الأولى: فهم المنتج وتحديد هويته
+1. الرؤية والغاية والهوية والقيمة الأساسية.
+2. المشكلة والنتيجة التي يقدمها VADA.
+3. المستخدمون والعملاء والفئات المستهدفة.
+4. الشركات والقطاعات والبلدان والبيئات القانونية المستهدفة.
+5. حالات الاستخدام والسيناريوهات الواقعية من البداية إلى النهاية.
+6. نطاق المنتج وما يشمله وما لا يشمله.
+7. الوظائف والمسؤوليات والمجالات التي يديرها.
+8. نموذج التشغيل وكيف يفهم الشركة ويتابعها ويتدخل عند الحاجة.
+9. دور المالك والموظفين والمحاسبين والمختصين والأطراف الخارجية.
+10. حدود استقلالية الذكاء الاصطناعي وما يتطلب موافقة المالك.
+11. نموذج القيمة التجارية والتسعير والربحية والعملاء.
+12. الأولويات والنسخة الأولى والنمو المستقبلي دون تشويه الرؤية.
+
+### المحطة الثانية: التصميم والمواصفات الكاملة
+13. الخريطة الوظيفية الشاملة وجميع الوحدات والمجالات.
+14. تفصيل كل وظيفة: المدخلات والمعالجة والمخرجات والحالات والاستثناءات.
+15. دورة حياة كل عملية من إنشائها إلى إغلاقها وتصحيحها.
+16. العلاقات بين الوظائف والمجالات والتبعيات المتبادلة.
+17. تجربة المستخدم ومسارات العمل والصلاحيات.
+18. تجربة الويب وتطبيق Android وتوحيد التجربة بينهما.
+19. البنية التقنية الكاملة للنظام والخدمات والخلفية المشتركة.
+20. بنية البيانات والنماذج والعلاقات والهوية الموحدة للشركة.
+21. إدارة المستندات والفواتير والعقود والكشوف والأدلة.
+22. الذكاء الاصطناعي: الاستخراج والفهم والاستدلال والذاكرة والتعلم والتقييم.
+23. استمرارية السياق والقرارات والمعرفة عبر الزمن دون تناقض أو فقدان.
+24. مصدر الحقيقة لكل معلومة والتوثيق والتتبع وتاريخ التغييرات.
+25. قواعد المحاسبة والمالية والضرائب والموارد البشرية والمخزون وغيرها.
+26. القوانين والالتزامات والتراخيص والاختصاصات المهنية لكل سوق.
+27. التكاملات الخارجية: DGI وCNSS والبنوك والمنصات وغيرها وحدود كل تكامل.
+28. الأمن والخصوصية وحماية البيانات والتشفير والنسخ الاحتياطي.
+29. الصلاحيات والتفويض والموافقات وسجل التدقيق والمساءلة.
+30. معالجة الأخطاء والتعارضات ونقص الإثبات والاشتباه والانقطاعات.
+31. الأداء والتوسع والتوافر والاستعادة والتوافق مع الأجهزة.
+32. معايير القبول والاختبارات الوظيفية والتكاملية والأمنية.
+33. اختبار السيناريوهات الواقعية والاستثنائية والمتعددة السنوات.
+34. التكلفة والبنية التحتية واستهلاك الذكاء الاصطناعي والتشغيل.
+35. خطة التنفيذ وترتيب الاعتماديات ومخاطر التنفيذ.
+36. معايير الجاهزية التي تثبت أن المواصفات مكتملة وقابلة للتنفيذ.
+
+### المحطة الثالثة: التنفيذ والتحقق — تخطيطها قبل التنفيذ لا تنفيذها الآن
+37. إعداد بيئة التطوير والبنية الأساسية.
+38. تنفيذ الخلفية وقاعدة البيانات والصلاحيات.
+39. تنفيذ الوظائف ومجالات العمل وفق المواصفات.
+40. تنفيذ الذكاء الاصطناعي والذاكرة واستمرارية السياق.
+41. تنفيذ واجهة الويب وتطبيق Android.
+42. تنفيذ التكاملات المصرح بها.
+43. الاختبارات المستمرة ومقارنة التنفيذ بالمواصفات.
+44. معالجة الانحرافات والأخطاء دون إخفاء آثارها.
+45. التحقق من الأداء والأمن واستعادة البيانات.
+46. إثبات اكتمال كل وظيفة بالأدلة ومعايير القبول.
+47. التحقق من تكامل النظام كله، لا مجرد نجاح وظائف منفردة.
+
+### المحطة الرابعة: الإطلاق والتشغيل والاستمرارية — تخطيطها قبل التنفيذ لا تنفيذها الآن
+48. تجهيز بيئة الإنتاج والإعدادات النهائية.
+49. ترحيل البيانات والتحقق من سلامتها.
+50. إعداد الحسابات والشركات والمستخدمين والصلاحيات.
+51. النشر على الويب وإعداد APK والتوزيع.
+52. مراقبة التشغيل والأخطاء والأداء والتكاليف.
+53. الدعم والصيانة والتحديثات وإدارة الإصدارات.
+54. إدارة الحوادث والتراجع والاستعادة.
+55. مراقبة جودة الذكاء الاصطناعي واستمرارية أدائه.
+56. تحديث القواعد القانونية والتشغيلية عند تغيرها.
+57. إدارة التطوير المستقبلي دون إفساد الوظائف القائمة.
+58. الحوكمة المستمرة والتوثيق وحفظ القرارات والأدلة.
+
+المحطتان الثالثة والرابعة تُدرسان الآن من زاوية المتطلبات والجاهزية والحوكمة والمخاطر؛ لا تعنيان بدء التنفيذ أو الإطلاق.
+
+## 3. ما استعيد وتحقق منه في المستودع حتى الآن
+المستودع المرجعي: `groundtruth-channel/vada`.  
+الفرع الوحيد الظاهر في القراءة الحالية: `main`.  
+آخر commit ظاهر: `e1f83abc1a9a28f25a5259eacf5afe7cfbb06ad0` بتاريخ 2027-01-01 17:03 UTC.  
+الشجرة الحالية تحتوي وثائق حوكمة واكتشاف منتج ومراجعات واستعادات نصية؛ لم يظهر ضمن الشجرة المفحوصة كود تطبيق أو ملفات تنفيذ.
+
+### وثائق الحوكمة والاستمرارية
+- `docs/00-governance/GITHUB_CONTINUITY_SOURCE_OF_TRUTH_2027-01-01.md` — تعليمات المالك بأن المستودع مرجع استمرارية ChatGPT، مع حفظ الأصول والفصل بين القرار والحقيقة والتحليل والمقترح والمفتوح.
+- `docs/00-governance/INITIAL_SOURCE_INVENTORY.md` — جرد أولي مؤرخ 2026-12-29، يذكر مصادر تاريخية تحت أسماء RAKIZ/Fiduma، ومواد مرحلة 1 ومرحلة 2 وتقارير مرحلة 9، ويصرح بأنه جرد بيانات وصفية أولي وليس جرداً كاملاً لمجلد Drive.
+- `docs/00-governance/PRODUCT_DISCOVERY_PROGRESS.md` — سجل اكتشاف المنتج، ويثبت أن النقاش السابق تناول نموذج الإدارة، والتفويض، والموضوعات المعلقة، وحالة الانتباه الخافت، والاعتراض على التصنيف، والتمييز بين الحسم الواقعي ووقف البحث والتصرف التشغيلي. كثير من هذه النقاط تحليلات غير معتمدة وتحتاج إدراجها في الرحلة الشاملة دون ترقيتها إلى قرارات.
+- `docs/00-governance/AI_COLLABORATION_PROTOCOL.md` — وثيقة حوكمة تاريخية مؤرخة 2026-12-30، وتحتوي أسماء/ترتيبات تعاون قديمة لا تطابق ترتيب التعاون الحالي الذي حدده المالك. يجب عدم تطبيق الأجزاء المتقادمة منها أو نقلها إلى تعليمات Gemini.
+
+### وثائق الرؤية والمواصفات
+- `VADA_COMPREHENSIVE_PRODUCT_VISION.md` — رؤية v0.1، تغطي 24 مجالاً إدارياً وتشغيلياً، وتقرر الإدارة الشاملة بموافقة المالك، وتفصل قدرات الذكاء الاصطناعي وذاكرة الشركة والتكاملات والأمن والحدود المهنية.
+- سجل الرؤية يثبت قرارات نطاقية صريحة، منها الإدارة الشاملة؛ خيارات B للمخزون والإنتاج، A للنقل واللوجستيات، D للتسويق، A لخدمة العملاء، A للإدارة العامة، A للمخاطر والرقابة؛ وإدارة IT والأنظمة لا هندسة البرمجيات. بعض نصوص الخيارات الأصلية لم تستعد بعد، لذلك لا يجوز اختلاق معناها التفصيلي.
+- الرؤية نفسها تنص على أنها v0.1 وليست مواصفة نهائية أو دليلاً على اكتمال استعادة المصادر أو إذناً بالبرمجة.
+- `VADA_UNIFIED_FUNCTIONAL_SPECIFICATION_PARTIAL_BASELINE_SOURCE_CONSOLIDATION_2026-12-31.md` — مسودة مستقلة لخط أساس جزئي من 55 سجلاً: 33 BASE و22 COND. ليست اعتماداً نهائياً من المالك.
+- مراجعات المواصفات الوظيفية من النسخ المتعاقبة حتى المراجعة التصحيحية الثانية والثامنة محفوظة كملفات مستقلة. المراجعة الثامنة تحسنت لكنها غير معتمدة، وبقيت ملاحظات جوهرية حول إثبات التبعيات المانعة، وصياغة نتائج REQ-05-02، وعدم السماح للاستثناء بتجاوز مانع إغلاق المغادرة، ونطاق أدلة AP-OWN.
+- `VADA_REMAINING_OWNER_DECISIONS_AND_EXTERNAL_VALIDATION_2026-12-31.md` يسجل قرارات المالك المتبقية والتحقق الخارجي وفجوات العدّ.
+
+### الأصول المستعادة وحدودها
+- V4.6: استعادة نصية مشتقة من DOCX، 37,394 حرفاً في سجل الاستعادة؛ ليست الملف الأصلي الثنائي.
+- V5.10-B_V4_COMPLETE_TRACE: استعادة نصية مشتقة، 89,018 حرفاً؛ ليست ملف المصدر الأصلي.
+- Appendix B: استعادة نصية مشتقة، 5,015 حرفاً؛ ليست DOCX الأصلي.
+- R1: المتاح نسخة PDF استخراجية/تجميعية من 35 صفحة، وليست أصل Google Doc ولا تثبت اكتمال الأصل.
+- سجل الاستعادة يصرح بأن أصول V5.10-B وV2 وV3 وR1 وسجل الاستمرارية الرئيسي وملف OPEN-01 لم تُستعد جميعها كاملة بصيغتها الأصلية. لذلك تبقى فجوة مصدرية قائمة.
+- لا يُساوى بين أسماء الملفات الستة التي ظهرت في مشاركة OneDrive التي أرسلها المالك وبين قائمة أقدم لمجلد Google Drive «مرجع»؛ يجب التحقق مما إذا كانا مصدرين مختلفين أو نسختين/مجلدين، ولا يجوز دمجهما بالتخمين.
+
+## 4. خط الأساس المحسوم الذي يجب الحفاظ عليه
+1. VADA نظام إدارة ذكي شامل للشركة، وليس مجرد ERP أو إدخال فواتير؛ يعمل عبر فهم السياق وربط الوقائع والمستندات والالتزامات ودعم القرار والمتابعة.
+2. الإدارة الشاملة تكون بموافقة المالك والصلاحيات المناسبة؛ التوصية ليست موافقة، والسكوت ليس موافقة، والموافقة على إجراء محدد ليست تفويضاً مفتوحاً.
+3. لا ربط مباشر بالحسابات البنكية وفق القرار الحالي.
+4. لا يودع VADA التصاريح الحكومية ولا يقدمها نيابة عن المالك؛ يجهزها ويسلمها للمالك ليقدمها بنفسه.
+5. لا إدخال أو تسجيل صوتي ضمن النطاق الحالي.
+6. VADA ليس منصة لبناء التطبيقات أو خدمة هندسة برمجيات؛ إدارة IT والأنظمة لا تعني بناء البرامج.
+7. الواجهة العربية والفرنسية.
+8. حفظ الأصول والسجلات الأصلية والتصحيحات الإلحاقية المؤرخة.
+9. الاستيراد والتصدير والدعم الجمركي داخل نطاق الشركة، مع بقاء الإجراءات الخاصة بالبلد والتحقق القانوني مفتوحة.
+10. المخزون لا يزيد بمجرد الفاتورة؛ الكمية تتطلب إثبات الاستلام الفعلي والفحص/القبول المناسب.
+11. لا يساوى اعتماد المصروف أو حجز الميزانية أو إعداد تعليمات الدفع بتنفيذ الدفع أو التحويل؛ لا ينفذ VADA التحويلات.
+12. لا تُنسب إلى AP-PRO صلاحية مهنية أو توقيع/تمثيل محسوم قبل تعريف حدود الاختصاص والتحقق منها.
+13. لا تُخترع عتبات أو آجال أو صلاحيات أو معايير قبول أو قواعد قانونية غير مثبتة.
+14. حالة التنفيذ والاختبارات المرجعية لا تزال 0 منفذ / 0 ناجح / 0 فاشل (0/0/0).
+
+هذه القائمة تلخص قيوداً موثقة؛ لا تستبدل الرجوع إلى النصوص الأصلية عند التحقق من صياغة كل قرار.
+
+## 5. المسائل المفتوحة التي لا يجوز إغلاقها أثناء هذه الجولة
+- OPEN-01: حدود التفويض والقياس التراكمي ومقاومة التجزئة والتصعيد.
+- OPEN-02: الإشعار والتحقيق والتصحيح اللاحق والموافقات في شبهة التزوير؛ مع بقاء المطابقة الثلاثية وحفظ الأصل والتجميد ومنع العكس الآلي كجوهر ثابت منفصل.
+- OPEN-03: المسار البديل للشركات الصغيرة عند غياب مدقق مستقل.
+- OPEN-04: بلد الإطلاق الأول والتحقق القانوني/الضريبي/العمالي/الجمركي والتنظيمي الخاص به.
+- REQ-05-05: قرار إدراج إدارة الاحتياطيات والإقفال المالي/الفترة وشروطه.
+- AP-PRO: حدود المراجعة المهنية، شروط الإحالة، المؤهلات، الإثبات، ومنع تمثيل VADA أو توقيعه نيابة عن المختص.
+- CTL-01/CTL-02: تعارض معرف ضابط السلسلة 12، مع بقاء CTL-02 خارج خط الأساس حتى حسم المصدر وقرار المالك.
+- 41 سجلاً موسومة [اقتراح جديد] تبقى خارج خط الأساس إلى قرار صريح.
+- فجوة TST-26، وتعارض عنوان 26 اختباراً مقابل 27 وصفاً في القسم 2.2، كل منهما فجوة مستقلة.
+- عدم ثبوت تعريفات AC المستقلة وشروط النجاح/الفشل والأدلة كطبقات منفصلة لجميع المعايير.
+- عدم تسوية العدّ النهائي للوظائف (الإشارة إلى 63) والفروع (الإشارة إلى 25) مع المعرفات الفعلية.
+- نصوص الخيارات الأصلية التي اعتمدها المالك لبعض المجالات لم تستعد كاملة.
+- الرؤية التجارية والسوق والمنافسون والعملاء والتسعير والربحية لم تُحسم بالكامل.
+- مسائل استمرارية المعرفة والذاكرة والاعتراض وتصنيف الموضوعات الخافتة وإغلاق الموضوعات المعلقة ما زالت تحليلات ومقترحات وليست سياسة نهائية.
+
+## 6. تصحيحات قانونية وتحليلية يجب حملها ضمن الصورة الكاملة
+- التصحيحات المدمجة سابقاً بشأن القانون 127.12 والمادة الأولى والاستثناء المشروط، والقانون 53.19 وعدم نسبة تعديل المادة الأولى إليه، والفصل بين تفويض PortNet والتفويض الجمركي المستقل في BADR، محفوظة في مراجعة مستقلة ولا تعدل الأصول.
+- تصحيح تصنيف F118: هو نموذج CNDP متعلق بطلب نقل المعطيات الشخصية إلى الخارج في سياق القانون 09-08، وليس نموذجاً تابعاً للقانون 66.23 أو مهنة المحاماة. يلزم تحليل تدفق البيانات ومواقع التخزين والنسخ الاحتياطي والدعم والوصول الإداري والخدمات الخارجية قبل تقرير ما إذا كانت الحالة تشكل نقلاً للخارج.
+- يجب فحص القانون 66.23 بحسب الفعل الفعلي الذي يؤديه المنتج، والتمييز بين المعلومات العامة وإعداد الوثيقة والاستشارة المخصصة والتمثيل والإجراء النيابي؛ لا يكفي اسم الوظيفة للحكم.
+- PortNet وBADR وSIMPL وe-BDS يجب أن تبقى تكاملات/إجراءات منفصلة بحسب الجهة والعملية والتفويض والشروط الفعلية؛ لا ادعاء بتكامل أو صلاحية لم تثبت.
+- لا يُستنتج من وجود وصول عن بعد وحده حكم قانوني نهائي بشأن نقل البيانات؛ يجب رسم تدفق البيانات وتحديد الأشخاص/الجهات والمواقع والغرض والإتاحة.
+
+## 7. حصيلة الجولة الأولى حتى هذه اللحظة
+هذه ليست مراجعة كاملة للـ58 محوراً بعد؛ إنها إعادة تأسيس للصورة ومنع إسقاط ما سبق. أبرز النتائج:
+1. يوجد بالفعل أساس رؤية واسع (24 مجالاً) ومواصفات وظيفية جزئية وتاريخ مراجعات متعدد؛ لذلك لا نبدأ من الصفر ولا نعيد تدقيق كل ما سبق حسمه.
+2. لا يوجد حتى الآن دليل أن VADA جاهز للتنفيذ: الرؤية v0.1، وخط الأساس الوظيفي جزئي وغير معتمد نهائياً، ومراجعة النسخة الثامنة غير معتمدة، والمصادر الأصلية الأساسية غير مستعادة جميعها، والمسائل المفتوحة قائمة، والتنفيذ 0/0/0.
+3. أكبر فجوة استمرارية هي أن سجل الحوكمة والاستعادة لا يجمع بعد كل قرارات الرحلة السابقة ومخرجاتها في خريطة تغطية واحدة؛ كما أن سجل التعاون القديم لا يطابق آلية ChatGPT/Gemini الحالية.
+4. أكبر فجوة مصدرية هي عدم استعادة الأصول الأصلية الكاملة لـR1 وV5.10-B وV2/V3 وسجل الاستمرارية الرئيسي وملف OPEN-01، مع وجود التباس بين مجلد OneDrive ومجلد Drive «مرجع».
+5. هناك حاجة لمطابقة 58 محوراً مع كل وثيقة/قرار/مخرج سابق، لا لإنشاء 58 نقاشاً جديداً.
+6. لم تُرسل مراجعة إلى Gemini بعد، ولم يُستلم رد منه في هذه الجولة؛ يجب ألا يسجل ذلك على أنه تم.
+
+## 8. التكليف الأول المقترح لـGemini — مراجعة واحدة متكاملة
+على المالك تمرير هذا التكليف إلى Gemini مع ملفات المصدر المتاحة في مجلد «مرجع» وأي وثيقة رؤية/سجل قرارات يريد إتاحتها له:
+
+«أجرِ مراجعة شاملة ومترابطة لمشروع VADA قبل التنفيذ، ولا تقسّمها إلى مراجعات وحدات أو مهام منفصلة. اعتبر جميع محاور الرحلة الـ58 نطاقاً واحداً. لا تعِد فتح قرار سابق مغلق أو محسوم؛ إذا وجدت تعارضاً مصدرّياً جوهرياً فاعرض الدليل والتعارض ولا تحسمه بنفسك. راجع جميع الملفات المتاحة لك فعلياً، واذكر لكل ملف هل قرأت محتواه كاملاً أم جزئياً، ولا تعتبر اسم الملف أو المعاينة دليلاً على القراءة. ابدأ بمطابقة الرؤية والقرارات السابقة والمواصفات الوظيفية والمراجعات والتصحيحات القانونية، ثم اختبر اكتمال المجالات والوظائف والعلاقات والسيناريوهات والحوكمة والصلاحيات والبيانات والذكاء الاصطناعي والذاكرة والأمن والخصوصية والتكاملات والاختبارات والتكلفة والتشغيل والإطلاق. ميّز بدقة بين قرار المالك، والنص المصدرّي، والتحليل، والمقترح، والتعارض، والمسألة المفتوحة، والفجوة المصدرية. لا تخترع نصاً أو عدداً أو عتبة أو موعداً أو سلطة قانونية أو معيار قبول. لا تغلق OPEN-01..04 أو REQ-05-05 أو AP-PRO أو CTL-01/CTL-02 أو فجوة TST-26، ولا ترفع المقترحات الـ41 إلى خط الأساس. لا تعدّل المصادر. أخرج تقريراً واحداً مترابطاً يتضمن: (أ) خريطة تغطية المحاور الـ58 بالمصادر والقرارات السابقة؛ (ب) ما هو محسوم ويجب الحفاظ عليه؛ (ج) ما لم يثبت أو لم يُقرأ؛ (د) التناقضات والفجوات والتبعيات المتقاطعة؛ (هـ) المخاطر القانونية والمهنية والتقنية والتشغيلية والتجارية؛ (و) ما يحتاج قرار المالك وما يحتاج تحققاً خارجياً؛ (ز) حكمك على جاهزية VADA قبل التنفيذ مع الأدلة والأسباب. لا تقدم خطة مهام متفرقة ولا تبدأ التصميم التقني أو البرمجة.»
+
+## 9. حدود هذه الوثيقة
+- هذه إضافة استمرارية وتحليل أولي، وليست قراراً جديداً بشأن مواصفات المنتج.
+- لا تعدل V4.6 أو R1 أو أي مصدر أصلي.
+- لا تغلق أي مسألة مفتوحة ولا تعتمد خط الأساس الوظيفي.
+- لا تضيف أي من المقترحات الـ41 إلى خط الأساس.
+- لا تمنح أي تكامل أو صلاحية مهنية أو قانونية جديدة.
+- لا تمنح إذناً بالمعمارية النهائية أو البرمجة أو الإطلاق.
+- لا تدعي أن Gemini راجع أو وافق على شيء في هذه الجولة.
+- حالة التنفيذ تظل 0/0/0.
+
+## 10. سجل التغيير
+- 2027-01-01: إنشاء سجل الجولة الأولى لرحلة ما قبل التنفيذ، وإعادة جمع نطاق الـ58 محوراً، والقرارات والقيود والمصادر المتاحة والفجوات المفتوحة، دون تعديل أي أصل أو إغلاق أي مسألة.
+
+
+
+
+---
+
+# الملحق المصدري: حوكمة GitHub كمصدر الاستمرارية
+
+**المسار:** `docs/00-governance/GITHUB_CONTINUITY_SOURCE_OF_TRUTH_2027-01-01.md`  
+**Blob SHA:** `740d7e268a30c24027dfb1a1dfec5af0021d33d4`  
+**الحجم:** 2423 محرف
+
+# VADA — GitHub as the Sole Continuity Reference for ChatGPT
+
+**Date:** 2027-01-01  
+**Status:** Owner instruction  
+**Scope:** ChatGPT's work, continuity, evidence tracking, and documentation for VADA.
+
+## Owner instruction
+
+The repository `groundtruth-channel/vada` is the sole canonical reference that ChatGPT must use to continue VADA work. ChatGPT must not make continued work dependent on Google Drive or require the owner to repeatedly locate, reconnect, or resupply project material held elsewhere.
+
+## Operating requirements
+
+1. At the start of resumed work, inspect the repository's current contents, relevant history, and existing continuity records.
+2. Keep approved decisions, source documents, analytical findings, open questions, evidence, and status records in the repository.
+3. Preserve original source files and historical versions. Never overwrite, delete, or silently replace an original.
+4. Add corrections, reviews, reconciliations, and continuity updates as separately named, dated, traceable files or commits.
+5. Distinguish owner-approved decisions, source-backed facts, analytical conclusions, proposals, conflicts, and unresolved matters.
+6. Do not treat a file inventory, filename, size, or cross-reference as proof that its contents were reviewed.
+7. Do not claim that an original source or its full contents are present in the repository unless their presence and readability have been verified.
+8. If an essential original is not yet present in GitHub, record that as a repository completeness gap. Continue using verified repository material and preserved conversation context; do not silently substitute an external location as the working reference.
+9. Do not close open issues, approve proposals, alter protected originals, or claim implementation/test completion without the required owner decision and evidence.
+10. Report repository writes only after the write has succeeded and the resulting path and commit have been verified.
+
+## Authority boundary
+
+This is a continuity and documentation instruction only. It does not approve product requirements, architecture, implementation, legal/accounting interpretations, owner decisions, or closure of any open issue.
+
+## Change history
+
+- **2027-01-01:** Recorded the owner's instruction that GitHub must be ChatGPT's sole canonical continuity reference for VADA, to prevent repeated and burdensome dependence on external file locations.
+
