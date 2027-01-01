@@ -224,3 +224,78 @@ The repository now provides direct, readable copies of the six recovered source 
 Nevertheless, **the project is still NOT READY FOR FINAL OWNER APPROVAL**. The principal remaining issue is not missing REQ/AC/TST identifiers: those sets match. It is semantic and cross-product closure — a verified product-wide mapping, complete acceptance/test semantics, the unresolved owner choices, bounded Morocco professional/legal validation, and an independent integrated consistency pass.
 
 No owner decision, OPEN status, source baseline, AC/TST status, or execution status is changed by this addendum. Execution remains 0/0/0.
+
+## 10. Integrated 58-axis coverage matrix — round 2 repository review
+
+This matrix is a coverage classification, not a reopening of previously closed discussions and not a declaration that all axes must be implemented in the first release. “Partial” means that relevant principles or fragments exist but the complete product-wide specification/crosswalk is not yet evidenced. “Later gate” means the axis concerns implementation or operation and is being specified for readiness only, not executed now.
+
+| # | Axis | Evidence found in the repository | Current coverage judgment |
+|---:|---|---|---|
+| 1 | Vision, purpose, identity and core value | Product vision §§1–2 | Partially consolidated; final identity/value wording still needs a single approved product specification |
+| 2 | Problem solved and outcome | Product vision §§1, 12 | Partial; measurable customer outcomes are not yet baselined |
+| 3 | Users, customers and target segments | Product vision §§3, 8, 15 | Open; segment definitions and validation are not complete |
+| 4 | Companies, sectors, countries and legal environments | Adaptive-company principle; Morocco selected as first country | Morocco is decided; launch segments, sectors, legal forms and operational boundaries remain open |
+| 5 | End-to-end use cases and realistic scenarios | 14 V4.6 journeys; C01–C55 financial cases | Partial; 14 journeys exist, but C01–C55 cover one cross-domain financial model, not all product domains |
+| 6 | Product scope and exclusions | V4.6 seven controls; vision; legal merge | Core exclusions are evidenced; first-release inclusion/exclusion matrix is not complete |
+| 7 | Functions and company domains | 24 vision domains; 31 V4.6 DOMs | Present as two taxonomies; approved 24↔31 crosswalk remains outstanding |
+| 8 | Operating model and company understanding | Vision §5; V4.6 branch lifecycle; financial event model | Partial; whole-company operating loop is not yet fully specified |
+| 9 | Owner, employees, accountants, specialists and external actors | Universal human-review decision; professional research | Principle present; complete actor/role/authority matrix remains outstanding |
+| 10 | AI autonomy and owner approval | Universal human-review decision; V4.6 approval boundaries | Core human-review rule decided; detailed action-by-action authority matrix remains to be mapped |
+| 11 | Commercial value, pricing, profitability and customers | Vision §§11–15 | Open; no validated pricing, unit economics or customer evidence recorded |
+| 12 | Priorities, first release and future growth | Morocco first-country decision; scope register | Open; no final first-release scope is evidenced |
+| 13 | Complete functional map | 31 DOMs and function/subfunction counts; 24 vision domains | Partial; crosswalk and completeness proof absent |
+| 14 | Inputs, processing, outputs, states and exceptions for every function | 55 BASE/COND REQ sections; 103-ID source baseline; R1 cards | Partial by design; 48 OWNER/PROPOSED/EXT records remain outside the approved/conditional 55-record detailed baseline |
+| 15 | Lifecycle from creation to closure/correction | 14 journeys; financial commitment lifecycle and temporal model | Partial; financial lifecycle is detailed, product-wide lifecycle remains to be unified |
+| 16 | Cross-domain relationships and dependencies | 14 V4.6 journeys; typed M:N financial model | Partial; no complete product-wide dependency graph and traceability crosswalk yet |
+| 17 | User experience, workflows and permissions | Product vision §8; universal review; functional approval patterns | Partial; complete approved UX/workflow specifications are not in the current repository evidence set |
+| 18 | Web and Android experience | Vision and discovery records refer to both | Not specified to final screen/flow/behavior level in the current evidence set |
+| 19 | Full technical architecture and services | Analytical architecture assumptions only | Not approved or specified; remains a later design gate |
+| 20 | Data structures, models, relations and company identity | Financial model canonical objects and relationships | Partial and domain-specific; not a whole-product data architecture |
+| 21 | Documents, invoices, contracts, statements and evidence | V4.6 controls; financial SourceDocument/Evidence model; extraction records | Partial; enterprise-wide document taxonomy, lifecycle and evidence policy need consolidation |
+| 22 | AI extraction, reasoning, memory, learning and evaluation | Vision §6; financial ModelRun metadata | Partial; no complete AI safety/evaluation/quality specification |
+| 23 | Continuity of context, decisions and knowledge over time | Master Continuity Register; repository governance; bitemporal financial views | Strong governance intent; product-level memory/continuity behavior and measurable guarantees remain unspecified |
+| 24 | Source of truth, traceability and change history | Continuity register; append-only and evidence rules; GitHub source of truth | Principle present; whole-product provenance schema and complete source-to-feature map remain to be unified |
+| 25 | Accounting, finance, tax, HR, inventory and other operating rules | V4.6; financial model; professional research | Partial; Moroccan professional/legal/tax/accounting validation is not complete for a frozen launch scope |
+| 26 | Laws, obligations, licenses and professional boundaries | Legal corrective review; professional research; AP-PRO register | Partial; several laws/services require current official verification and qualified Moroccan professional review |
+| 27 | External integrations and boundaries | No direct bank link; no VADA government filing; PortNet/BADR/SIMPL/e-BDS caveats | Boundaries partly decided; per-service technical/legal eligibility and actual integration requirements remain open |
+| 28 | Security, privacy, encryption and backup | Law 09-08/CNDP research and recommendations | Partial; no approved end-to-end security/privacy architecture or verified hosting/data-flow assessment |
+| 29 | Permissions, delegation, approvals and accountability | Universal human review; role separation recommendations; financial authority model | Partial; final role/permission matrix and delegation lifecycle are not approved |
+| 30 | Errors, conflicts, missing evidence, suspicion and outages | Financial exception model; OPEN-01/02; 14 journeys | Partial; financial exception coverage exists; OPEN-01/02 and whole-product failure policies remain open |
+| 31 | Performance, scalability, availability, recovery and device compatibility | Vision and journey review identify the topics | Not specified with measurable non-functional requirements |
+| 32 | Acceptance criteria and functional/integration/security tests | 37 AC IDs; 32 R1 test cards; 0/0/0 execution | Source test inventory exists; AC semantic completeness and several test details require review; none executed |
+| 33 | Realistic, exceptional and multi-year scenarios | 14 journeys; C01–C55; temporal replay model | Partial; broad cross-domain and multi-year coverage not established for all 31 domains |
+| 34 | Infrastructure, AI consumption and operating cost | Vision identifies the topic | Open; no cost model or budget envelope is evidenced |
+| 35 | Implementation sequencing, dependencies and execution risks | Discovery/review records only | Not approved as an implementation plan; no build authorization implied |
+| 36 | Readiness criteria for complete, implementable specifications | Approval-readiness audit §§6–7 | Criteria are defined at audit level; they are not yet all satisfied |
+| 37 | Development environment and foundations | No application source or CI implementation in repository tree | Later gate; not started/evidenced |
+| 38 | Backend and database implementation | No backend/schema/migrations in repository tree | Later gate; not started/evidenced |
+| 39 | Implementation of functions/domains | No product source implementation in repository tree | Later gate; not started/evidenced |
+| 40 | AI and memory implementation | No product implementation in repository tree | Later gate; not started/evidenced |
+| 41 | Web and Android implementation | No web/mobile application source in repository tree | Later gate; not started/evidenced |
+| 42 | Authorized integrations implementation | No integration implementation in repository tree | Later gate; not started/evidenced |
+| 43 | Continuous and conformance testing | No executable product test suite/CI workflow in repository tree | Later gate; not started/evidenced |
+| 44 | Correction of implementation deviations | Governance rules exist; no implementation to correct | Later gate; not started/evidenced |
+| 45 | Performance/security/recovery verification | No executable product implementation or evidence | Later gate; not started/evidenced |
+| 46 | Evidence-based completion of each function | Evidence principles exist; no implementation evidence set | Later gate; not started/evidenced |
+| 47 | Whole-system integration verification | 14 journeys and analytical scenarios only | Later gate; not started/evidenced |
+| 48 | Production environment | Not specified/implemented | Later gate |
+| 49 | Data migration and integrity | Not specified/implemented | Later gate |
+| 50 | Company/user accounts and permissions onboarding | Vision and requirements contain fragments | Partial planning only; not implemented |
+| 51 | Web deployment, APK and distribution | No deployment/release evidence | Later gate |
+| 52 | Monitoring of operation, errors, performance and costs | Vision identifies the need | Later gate; operational model not specified |
+| 53 | Support, maintenance and updates | Vision identifies the need | Later gate; service/support model not specified |
+| 54 | Incidents, rollback and recovery | Financial model and journey concepts only | Partial conceptual coverage; operational runbooks and tests absent |
+| 55 | AI quality and ongoing performance | Vision identifies AI capability and evaluation | Later gate; no metrics, monitoring or evaluation protocol approved |
+| 56 | Updating legal and operational rules | Continuity/governance records and external validation register | Governance intent present; product update mechanism and ownership not specified |
+| 57 | Future development without regressions | Append-only history and change-control principles | Governance principle present; release/version compatibility policy remains to be specified |
+| 58 | Ongoing governance, documentation and evidence preservation | Master Continuity Register and GitHub source-of-truth governance | Strong project-level rule; product operation and evidence automation not implemented |
+
+### 10.1 What this matrix establishes — and what it does not
+
+- It establishes that the 58 axes have been individually classified against currently readable repository evidence.
+- It does not claim that every axis has a complete approved specification.
+- It does not reopen any earlier closed decision. It identifies the evidence location and remaining specification level only.
+- It does not treat implementation and operational axes 37–58 as work to execute before the product specification is approved; they remain readiness/planning topics until their later gates.
+- It does not authorize architecture, coding, integrations, APK release or production operation.
+- It does not resolve launch scope, OPEN-01..04, REQ-05-05, AP-PRO, CTL-01/02, TST-26 or the 26/27 editorial discrepancy.
+
