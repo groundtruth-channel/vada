@@ -115,3 +115,27 @@ This audit does not approve new functionality, activate conditional modules, cha
 ## 10. Change log
 
 - 2027-01-01: Created a 14-journey traceability audit; retained source-explicit DOM sequences and marked REQ/AC/TST links as derived candidates where no source-native journey mapping exists.
+
+
+
+## 11. Current-decision overlay and journey control invariants — 2027-01-01
+
+This addendum reconciles the provisional journey matrix with the current master-specification decisions. It does not turn candidate links into source-native mappings.
+
+### 11.1 Owner-decision overlays
+
+- **OPEN-01:** where journeys 1, 3, 4, 5 or 9 encounter potentially related requests/operations, use the decided rolling 90-day detection window and relationship-based aggregation dimensions. The system must not invent a general monetary threshold, infer wrongdoing, or apply default financial delegation. A suspected pattern routes the affected portion for owner review under the decided control.
+- **OPEN-02:** where journey 8 or 9 encounters suspected document alteration/falsification, preserve the original and evidence, create the investigation case, scope the hold to the affected record/actions, notify authorized actors, prohibit automatic reversal and avoid a definitive fraud conclusion.
+- **REQ-05-05:** journey 14 may prepare draft/provision/period-close support only within the design-level boundary recorded in the master specification; final close and sensitive entries require the specified professional review/owner approval path. No silent post-close alteration or automatic journal posting is implied.
+- **AP-PRO:** professional review/referral remains conditional by output and applicable qualification; the product must not imply that a profile alone establishes qualification.
+- **CTL-02:** journey 12 remains conditional. CTL-02 is the operational identifier; CTL-01 is retained historically. No intercompany activation or netting follows from the identifier alone.
+- **External actions:** journeys 4, 5 and 14 prepare and hand over government/customs/tax materials to the owner; they do not submit on the owner's behalf. Journeys involving payments reconcile externally evidenced bank events and do not initiate bank transfers.
+
+### 11.2 Traceability integrity
+
+The current journey matrix's REQ/AC/TST links remain derived candidates unless the original source explicitly links them. No full per-journey normative matrix has been found. A future complete trace must separately label source-explicit, derived candidate, conditional, and unmapped links, and must not infer that a domain test proves the whole journey.
+
+### 11.3 Journey-card closure status
+
+All 14 source journey names and DOM sequences are inventoried. None is yet a complete executable journey card: trigger/entry conditions, actor/entity, state transitions, handoffs, normal and exception paths, authority, retries/idempotency/concurrency, evidence retention, completion/reconciliation, AC/TST fixtures and sector applicability remain to be specified and verified. This is a specification gap, not an execution failure. No journey is claimed executed.
+
