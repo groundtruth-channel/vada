@@ -327,3 +327,13 @@ The audit now records that the six F slots and eleven per-DOM SUB count gaps are
 **Determination: NOT READY FOR IMPLEMENTATION.** No APK, application code, database migration or production integration is authorized by this status. The remaining items are not all "more review"; several require source recovery, specification completion, owner decisions or qualified external validation. The gate may only change when each applicable item has its required evidence and the owner approves the integrated final version.
 
 **Governance:** no new owner decision is inferred in this section; no historical source is overwritten; proposals remain proposals; Gemini's review is not misrepresented as approval; no fifth pre-implementation review round is created.
+
+
+## 14. Progress update — recovered 103-row REQ trace consolidated (2027-01-01)
+
+A repository-level recovered extraction, `V5.10-B_V4_COMPLETE_TRACE.recovered.md`, was re-inspected. Its Section 4 contains 103 individual REQ rows and its Section 5 contains the two-way trace matrix. A new consolidated derived register now exposes the row-level REQ→DOM/F/SUB/TST/AC links:
+`docs/02-pre-implementation-journey/2027-01-01/VADA_REQ_TO_DOM_F_SUB_AC_TST_TRACE_RECONCILIATION_01.md`.
+
+This corrects the earlier closure summary: row-level trace data does exist in the repository and has now been consolidated. It does not resolve the aggregate function/branch catalogue gap: the original V4.6 DOCX declares 111 functions/114 branches, while the REQ-linked rows expose 105 distinct F identifiers/103 SUB identifiers. The recovered trace does not supply independent names/descriptions for the six and eleven differences. It also does not turn combined F ranges into independently specified functions.
+
+**Gate effect:** the REQ-row cross-reference availability is improved and documented; complete F/SUB inventory, semantic AC cards, executable TST cards, 14 full journey cards, C01–C55 trace/fixtures, 58-axis evidence, professional/external verification and owner approval remain open. No baseline or decision is changed. The gate remains **NOT READY FOR IMPLEMENTATION**, and execution remains 0/0/0.
