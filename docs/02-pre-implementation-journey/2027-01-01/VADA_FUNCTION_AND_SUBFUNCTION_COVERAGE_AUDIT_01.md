@@ -200,3 +200,27 @@ Accordingly, the six function and eleven branch inventory differences remain unr
 - REQ/AC/TST→14 complete journey cards and C01–C55: still incomplete.
 
 This addendum does not change owner decisions, baseline classifications, implementation status, or readiness. Execution remains 0/0/0.
+
+
+## 13. Gemini search result for the original 111/114 catalogue — 2027-01-01
+
+The user supplied Gemini's targeted search report covering its available Drive context (including the «مرجع» folder), prior Gemini conversations, Gmail, Calendar, and the current conversation context.
+
+### 13.1 Evidence returned
+
+- Drive/context search returned only structural summaries (31 DOMs, 111 functions, 114 branches) and examples; no complete named/described catalogue and no direct file/page/table locator.
+- Prior Gemini conversation context returned a summary stating 111 functions and **115** branches, attributed vaguely to a previous V4.6-related correction involving 55 linked function identifiers. It did not provide the raw table, exact IDs, descriptions, conversation identifier, or source file.
+- Gmail and Calendar returned no relevant records.
+- Gemini explicitly did not recover the six missing function descriptions or eleven missing branch records, and could not resolve the 114/115 discrepancy from source evidence.
+
+### 13.2 Controlled interpretation
+
+The 115 figure is a **secondary, unverified contextual report**, not a source-native inventory. The source-backed baseline remains 111 functions / 114 branches as declared in the V4.6 original DOCX and the current master specification. The 115 figure is retained as a discrepancy to investigate; it must not overwrite 114, be averaged with it, or be treated as a new approved count.
+
+The search outcome narrows the claim: Gemini did not find the catalogue in the sources accessible to that search. It does not prove that no such catalogue exists elsewhere in Drive or in an inaccessible/unindexed attachment or conversation.
+
+### 13.3 Next evidence rule
+
+No user re-upload or manual reconstruction is requested at this point. The current record preserves the exact search outcome. If an actual source-native catalogue becomes accessible later, compare its file identity/version, per-DOM counts, all 111 F entries and all branch entries against V4.6 before changing the baseline. Until then, the six F slots and eleven branch-count differences remain unrecovered by name/description, and the 114/115 discrepancy remains unresolved.
+
+Gemini's search report is recorded as a limited search result, not an independent approval of the current specification. No function or branch has been invented and no readiness status changes.
