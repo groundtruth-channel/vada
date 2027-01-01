@@ -174,3 +174,14 @@ The discrepancy between the Section 2.2 heading count (26) and the 27 displayed 
 ### 13.4 Execution and readiness boundary
 
 The 32 historical identifiers remain the baseline. TST-CTL02-COND remains outside it. No fixture execution evidence has been produced by this addendum. The status remains 0 implemented / 0 passed / 0 failed. A complete test plan still requires source-backed test cards, fixture data, authority, expected state transitions, evidence artifacts, and a reproducible run record.
+
+
+
+## 14. تحديث حالة بطاقات الاختبار في ضوء اكتمال مواصفات AC — 2027-01-01
+
+اكتمل الآن تعريف شروط القبول الدلالية للمعايير الـ37 في وثيقة AC audit، القسم 13. هذا يعالج نقص تعريف معيار القبول المستقل ولا يعالج فجوات بطاقات الاختبار نفسها.
+
+- يظل TST-26 وصفاً مكملاً مقترحاً لا نصاً أصلياً مستعاداً؛ ينبغي أن يطابق تنفيذ الاختبار بطاقة AC-26-01 دون ادعاء أن مصدر V4.6 كان كاملاً.
+- يظل التناقض التحريري 26/27 مستقلاً عن اكتمال معايير القبول.
+- لا توجد بيانات fixtures أو بيئة تشغيل أو نتائج اختبار أو أدلة تنفيذ فعلية هنا.
+- حالة الاختبارات 0 منفذ / 0 ناجح / 0 فاشل.
