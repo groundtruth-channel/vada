@@ -234,3 +234,20 @@
 تُضاف مراجعة Gemini كمدخل نقدي مستقل مع التحفظات أعلاه. لا تغيّر حالة البوابة: تظل غير مجتازة. ولا ترفع أي مقترح إلى خط الأساس، ولا تعيد فتح القرارات المفوضة، ولا تعتبر أعداد المعرفات أو وجود بطاقات الاختبار دليلاً على اكتمال التتبع أو تنفيذ الاختبارات.
 
 **سجل التغيير:** أضيف هذا القسم لتسجيل نص مراجعة Gemini المنقول وتقييمه مقابل المواصفة الرئيسية والسجل الحاكم. لم تُعدّل الأصول V4.6 أو R1 أو V5.10-B، ولم تتغير قرارات القسم 32 أو حالة التنفيذ 0/0/0.
+
+
+## 11. Progress update — AC semantic audit reconciliation (2027-01-01)
+
+The AC audit has been extended with a controlled current-decision overlay in:
+`docs/02-pre-implementation-journey/2027-01-01/VADA_ACCEPTANCE_CRITERIA_SEMANTIC_COMPLETENESS_AUDIT_01.md`.
+
+The update:
+- corrects stale derived wording for AC-01-01 / AC-17-01 against the settled OPEN-01 policy;
+- separates the two distinct REQ-05-03 outcome dimensions across AC-05-01 and AC-05-03, and applies the current design-level decision for REQ-05-05 rather than its superseded historical status;
+- preserves the three fixed AC-05-02 / TST-05B controls;
+- keeps AC-13-02 independent;
+- preserves the TST-26 source gap under AC-26-01;
+- preserves conditional applicability for AC-31-01;
+- reiterates that the Section 43 matrix is derived, not source-native, and that evidence placeholders are not execution evidence.
+
+**Remaining AC work:** this is a targeted semantic correction, not completion of 37 standalone normative AC cards. Each card still needs a controlled source-backed definition of applicability, preconditions, expected state, prohibited behavior, pass/fail/blocked conditions, evidence, authority, exceptions, and reproducible test fixture. No AC/TST has been executed. Execution remains 0/0/0. No owner decision was changed and no source original was modified.
