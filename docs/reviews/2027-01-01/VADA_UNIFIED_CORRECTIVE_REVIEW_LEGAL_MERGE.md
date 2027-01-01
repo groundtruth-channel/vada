@@ -152,3 +152,69 @@
 
 - أُنشئت هذه الوثيقة كإضافة مستقلة بتاريخ 2027-01-01 لدمج التصحيحات القانونية الثلاثة التي وافق عليها المالك: (أ) المادة الأولى من القانون 127.12 والاستثناء المشروط؛ (ب) نطاق المواد المعدلة بالقانون 53.19 وعدم نسبة تعديل المادة الأولى إليه؛ (ج) الفصل بين حظر قيام VADA بالإيداع وبين التفويض المستقل لطرف مؤهل في PortNet/BADR.
 - لم تُعدّل V4.6 أو R1، ولم تُغلق أي مسألة مفتوحة، ولم تتغير حالة التنفيذ 0/0/0.
+
+
+---
+
+## 9. Official-source verification update — 2027-01-01
+
+This update adds official-source checks performed after the original corrective review. It is a research record, not a Moroccan legal opinion, and does not approve any product feature, professional service, or owner decision.
+
+### 9.1 Law 66.23 on the legal profession — promulgation and commencement confirmed
+
+The Ministry of Justice legal portal now lists the full Law 66.23 text under the legal-profession section and identifies Dahir 1.26.75 dated 18 August 2026 and Official Bulletin No. 7536 dated 20 August 2026. The Ministry's 20 August 2026 notice states that Article 146 brings the law into force from publication in the Official Bulletin, except Article 12, Article 39 and Article 121(11), whose entry into force is deferred until the necessary implementing texts are published.
+
+Primary official references:
+- Ministry of Justice legal portal, Law 66.23 and promulgation details: https://adala.justice.gov.ma/resources/907
+- Full official law PDF hosted by the Ministry of Justice: https://adala.justice.gov.ma/api/uploads/2026/09/22/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.26.75%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2066.23%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%AA%D9%86%D8%B8%D9%8A%D9%85%20%D9%85%D9%87%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9-1790070416475.pdf
+- Ministry of Justice commencement notice (20 August 2026): https://justice.gov.ma/2026/08/20/%D8%B5%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85-%D9%84%D9%85%D9%87%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9/
+
+The official text's Article 2 states that, subject to Articles 34 and 35, practice of the legal profession and its functions is restricted to lawyers registered with a Moroccan bar or trainee lawyers registered on the relevant trainee list. Article 14 also lists incompatibilities between legal practice and specified activities/professions. This is relevant to the product's distinction between general legal information/document organization and activities that could amount to reserved professional practice, legal representation or a professional legal opinion. It does not by itself decide the classification of every VADA workflow. Each workflow must be described by its actual acts, operator, recipient, purpose and authority.
+
+The Ministry notice is also explicit that the three deferred provisions named above do not commence until their implementing texts are published. The current review did not establish that all such implementing texts have since been published; this must be checked against the current Official Bulletin and confirmed by Moroccan counsel before any affected feature is activated.
+
+### 9.2 Law 127.12 and amendment Law 53.19 — primary texts confirmed
+
+The official 2015 text of Law 127.12 is available through the Ministry of Economy and Finance and the Official Bulletin. Article 1 describes the habitual professional activity of the comptable agréé, including keeping, centralizing, opening, closing, following and correcting accounts; it also sets out related system-organization/advisory activities, the rule for enterprises without an employed accountant to use an expert-comptable or comptable agréé for bookkeeping, and a conditional possible exception for small and very small companies benefiting from approved accounting-management centres affiliated with chambers of commerce, industry and services.
+
+Official references:
+- Ministry of Economy and Finance official PDF, Law 127.12: https://www.finances.gov.ma/Publication/depp/2017/loi%20127_12.pdf
+- Official Bulletin / SGG, Law 127.12: https://www.sgg.gov.ma/Portals/0/lois/Loi_127.12_Fr.pdf?ver=2019-02-01-175055-407
+
+The Official Bulletin No. 6966 dated 4 March 2021 confirms Law 53.19 and states in its Article 1 that the provisions amended in Law 127.12 are Articles 21, 40, 43 (first paragraph), 44, 60 (first paragraph) and 62. This confirms that the amendment's enumerated scope does not include Article 1. This preserves the earlier correction: do not attribute an amendment to Article 1 to Law 53.19.
+
+Official reference:
+- SGG Official Bulletin No. 6966, Law 53.19: https://www.sgg.gov.ma/BO/bo_ar/2021/BO_6966_Ar.pdf
+
+### 9.3 Law 15-89 on chartered accountants — primary text confirmed
+
+The SGG-hosted Official Bulletin text confirms:
+- Article 1 defines the expert-comptable by habitual professional review, assessment and organization of accounts, reserves specified attestations and statutory audit work to that profession, and also lists accounting-system organization, opening/keeping/correcting/centralizing/following/closing accounts and related advisory work.
+- Article 3 restricts practice/title to persons registered with the Ordre, subject to the text's stated diploma-title exception.
+
+Official reference:
+- SGG Official Bulletin No. 4188, Law 15-89: https://www.sgg.gov.ma/Portals/0/lois/Loi_15-89_Fr.pdf
+
+Product implication is limited: VADA must not label itself or unqualified providers as a regulated accountant/auditor, and must not imply that AI output is a professional attestation, audit opinion or professional sign-off. The exact boundary between software assistance, bookkeeping service, accounting organization, accounting practice and professional opinion requires a function-by-function assessment by a qualified Moroccan professional.
+
+### 9.4 Law 09-08 / CNDP — processing and international transfer requirements confirmed at regulator level
+
+The CNDP's official pages state that personal-data processing must have a specific legitimate purpose, be proportionate, accurate and secure; the controller must implement suitable physical/logical safeguards and oversee processors/third parties through contracts and audits. The CNDP distinguishes prior declaration, prior authorization in specified cases, and a foreign-transfer request where personal data will be hosted or transmitted abroad.
+
+The CNDP's official transfer procedure identifies F-118 as the foreign-transfer form and explains that transfer to a country outside the CNDP's adequate-protection list requires an applicable Article 44 basis, such as express consent, a listed necessity, an international agreement, or express CNDP authorization. It also states that the underlying processing must first have an approved declaration/authorization before a foreign-transfer authorization is granted.
+
+Official references:
+- CNDP legal and compliance conditions: https://www.cndp.ma/conditions/
+- CNDP notification and transfer procedures: https://www.cndp.ma/procedures-de-notification-process/
+- CNDP transfer request page: https://www.cndp.ma/notifier-une-demande-de-transfert-a-letranger/
+- Law 09-08 text hosted by CNDP: https://www.cndp.ma/wp-content/uploads/2023/11/Loi-09-08-Fr.pdf
+
+This confirms the prior correction that F-118 belongs to the Law 09-08/CNDP foreign-transfer process, not to Law 66.23 or the legal profession. Whether VADA triggers a foreign transfer depends on actual processing/hosting/support/backup/model-provider flows, not merely the nominal cloud region. A full data-flow map and CNDP classification for the real deployment remain necessary.
+
+### 9.5 Scope and limitations of this update
+
+- These checks confirm selected primary texts and official regulator/Ministry explanations; they do not constitute a complete consolidated-law review.
+- No current tax, labor, commercial, accounting-standard, customs, e-invoicing, CNSS or DGI workflow has been certified end-to-end by this update.
+- No opinion has been obtained from a qualified Moroccan lawyer, expert-comptable or comptable agréé.
+- The legal/professional activation matrix must be built against the final owner-approved Morocco launch scope. Features whose legal/professional status cannot be established should remain excluded or disabled pending review; this update does not itself choose which product features are in the first release.
+- The update does not close OPEN-01..04, REQ-05-05, AP-PRO, CTL-01/02 or TST-26 and does not change the execution status 0/0/0.
