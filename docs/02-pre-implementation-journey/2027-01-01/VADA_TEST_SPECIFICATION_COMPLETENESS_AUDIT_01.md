@@ -152,3 +152,25 @@ It reports the following distribution across the 32 historical test identifiers:
 
 Accordingly, this audit preserves the H/W/P/R distribution as a reference classification only. It does not interpret the letters, change any TST status, or infer readiness. TST-26 remains a descriptive gap despite appearing in the H category.
 
+
+
+
+## 13. Current-decision overlay and source verification — 2027-01-01
+
+This addendum applies the latest product decisions in the master specification and preserves the historical test baseline.
+
+### 13.1 TST-05B — OPEN-02 current product behavior
+
+The test-design interpretation must cover the decided product controls: create a suspicion/investigation case when a qualifying signal is reported; preserve the original document and evidence; place a scoped hold on the affected record/actions; notify authorized actors; avoid definitive fraud language; prohibit automatic accounting reversal; and require a linked, reviewed correction under the applicable owner/professional authority path. This is a product-level behavior specification, not a legal determination of mandatory reporting or a universal investigation deadline.
+
+### 13.2 TST-26 — no inferred repair of source
+
+TST-26 remains a source-native descriptive gap. The separate proposed completion artifact may inform a future owner-controlled baseline revision but cannot be copied into the historical source card and represented as original wording or approved test specification. Until an authoritative source or explicit baseline decision supplies the missing fixture, steps, expected result and evidence, TST-26 is not executable.
+
+### 13.3 26/27 — editorial discrepancy
+
+The discrepancy between the Section 2.2 heading count (26) and the 27 displayed descriptions remains a distinct editorial defect. It does not change the 32 distinct TST identifier inventory and does not explain the TST-26 content gap. The source PDF's relevant page was visually inspected; the discrepancy is visible in the source itself. Preserve both facts; do not silently renumber tests.
+
+### 13.4 Execution and readiness boundary
+
+The 32 historical identifiers remain the baseline. TST-CTL02-COND remains outside it. No fixture execution evidence has been produced by this addendum. The status remains 0 implemented / 0 passed / 0 failed. A complete test plan still requires source-backed test cards, fixture data, authority, expected state transitions, evidence artifacts, and a reproducible run record.
