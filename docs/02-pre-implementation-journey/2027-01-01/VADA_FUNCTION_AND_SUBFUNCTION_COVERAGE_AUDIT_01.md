@@ -1,0 +1,141 @@
+# VADA — Function and Subfunction Coverage Audit 01
+
+**Date:** 2027-01-01  
+**Status:** Text-extraction-based structural audit; source-native visual verification remains required.  
+**Purpose:** Reconcile the declared 111 functions / 114 branches against the 103 REQ records and identify exact ID-level gaps without inventing missing function or branch names.
+
+## 1. Sources and method
+
+Sources read directly from the repository:
+- `docs/reference-recovery/2027-01-01/extracted/VADA_V4.6_EXTRACTED.md`, especially Section 3 (declared function and branch counts per DOM) and Section 1 (103 REQ records).
+- `docs/reference-recovery/2027-01-01/V5.10-B_V4_COMPLETE_TRACE.recovered.md`, REQ table rows 1–103, which contain the primary DOM, function/branch cell, and trace identifiers.
+- `docs/reference-recovery/2027-01-01/extracted/V5.10-B_V5_FINAL_CONSOLIDATED_R1_EXTRACTED.md`, Section 4 (REQ inventory) and Section 5 (traceability).
+
+Method:
+1. Read the primary DOM column for each REQ row; do not count cross-domain references in the description as the primary domain.
+2. Extract F identifiers only from the function/branch cell.
+3. Extract SUB identifiers only from that same cell.
+4. Normalize the REQ-05-05 label suffix `[معلّق بقرار مالك]` for identifier counting; it remains the same REQ-05-05 record.
+5. Compare observed unique IDs with the per-DOM counts declared in V4.6.
+6. Do not invent missing function names, SUB identifiers, or branch descriptions from numbering patterns.
+
+## 2. Aggregate result
+
+| Measure | Declared in V4.6 | Observed in 103 REQ rows | Difference |
+|---|---:|---:|---:|
+| Functional domains (DOM) | 31 | 31 | 0 |
+| Functions (F identifiers) | 111 | 105 | 6 |
+| Subfunctions/branches (SUB identifiers) | 114 | 103 | 11 |
+| REQ records | 103 | 103 | 0 |
+
+The REQ table therefore exposes 105 unique function identifiers and 103 unique SUB identifiers. It does not expose a standalone REQ-linked record for six declared functions and eleven declared branches.
+
+## 3. Exact function identifiers not present in the REQ function/branch cells
+
+The six missing function identifiers, derived from the declared sequential function count for each DOM and the observed F identifiers, are:
+
+1. `DOM-06.F3`
+2. `DOM-07.F1`
+3. `DOM-08.F1`
+4. `DOM-11.F1`
+5. `DOM-12.F1`
+6. `DOM-17.F1`
+
+**Important:** these are missing identifier slots, not recovered function names. The source text does not provide a reliable description for them. Do not invent their names or requirements.
+
+## 4. Branch-count gaps by DOM
+
+The following eleven DOMs each declare one more branch than the number of unique SUB identifiers appearing in the REQ function/branch cells:
+
+| DOM | Declared branches | Observed SUB IDs | Count gap | Observed SUB IDs |
+|---|---:|---:|---:|---|
+| DOM-03 | 4 | 3 | 1 | SUB-03.1.1, SUB-03.2.1, SUB-03.3.1 |
+| DOM-04 | 4 | 3 | 1 | SUB-04.1.1, SUB-04.2.1, SUB-04.4.1 |
+| DOM-06 | 4 | 3 | 1 | SUB-06.1.1, SUB-06.2.1, SUB-06.4.1 |
+| DOM-07 | 4 | 3 | 1 | SUB-07.2.1, SUB-07.3.1, SUB-07.4.1 |
+| DOM-09 | 4 | 3 | 1 | SUB-09.1.1, SUB-09.2.1, SUB-09.4.1 |
+| DOM-11 | 4 | 3 | 1 | SUB-11.2.1, SUB-11.3.1, SUB-11.4.1 |
+| DOM-12 | 4 | 3 | 1 | SUB-12.2.1, SUB-12.3.1, SUB-12.4.1 |
+| DOM-14 | 4 | 3 | 1 | SUB-14.1.1, SUB-14.2.1, SUB-14.4.1 |
+| DOM-16 | 4 | 3 | 1 | SUB-16.1.1, SUB-16.3.1, SUB-16.4.1 |
+| DOM-17 | 4 | 3 | 1 | SUB-17.2.1, SUB-17.3.1, SUB-17.4.1 |
+| DOM-26 | 4 | 3 | 1 | SUB-26.1.1, SUB-26.2.1, SUB-26.3.1 |
+
+The source does not identify the missing branch IDs or their names. The absent identifier must not be inferred as, for example, `SUB-03.4.1` merely because the numbering pattern appears likely.
+
+### 4.1 Why six missing functions and eleven missing branches are not interchangeable
+
+Some function IDs are not independently represented while their domain's branch count is fully covered (for example DOM-08 has three observed SUB IDs but is missing F1). Other domains have all declared function IDs represented, but one declared branch is not visible as a unique SUB ID (for example a single SUB may be associated with a function range such as F2–F3). Therefore, the six function gaps and eleven branch gaps are separate findings and must not be added together as seventeen missing functions.
+
+## 5. Per-domain observed function coverage
+
+| DOM | Declared F count | Observed F IDs | Missing F IDs | Declared SUB count | Observed SUB count |
+|---|---:|---|---|---:|---:|
+| DOM-01 | 4 | F1, F2, F3, F4 | — | 7 | 7 |
+| DOM-02 | 4 | F1, F2, F3, F4 | — | 4 | 4 |
+| DOM-03 | 4 | F1, F2, F3, F4 | — | 4 | 3 |
+| DOM-04 | 4 | F1, F2, F3, F4 | — | 4 | 3 |
+| DOM-05 | 5 | F1, F2, F3, F4, F5 | — | 5 | 5 |
+| DOM-06 | 4 | F1, F2, F4 | F3 | 4 | 3 |
+| DOM-07 | 4 | F2, F3, F4 | F1 | 4 | 3 |
+| DOM-08 | 3 | F2, F3 | F1 | 3 | 3 |
+| DOM-09 | 4 | F1, F2, F3, F4 | — | 4 | 3 |
+| DOM-10 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-11 | 4 | F2, F3, F4 | F1 | 4 | 3 |
+| DOM-12 | 4 | F2, F3, F4 | F1 | 4 | 3 |
+| DOM-13 | 5 | F1, F2, F3, F4, F5 | — | 5 | 5 |
+| DOM-14 | 4 | F1, F2, F3, F4 | — | 4 | 3 |
+| DOM-15 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-16 | 4 | F1, F2, F3, F4 | — | 4 | 3 |
+| DOM-17 | 4 | F2, F3, F4 | F1 | 4 | 3 |
+| DOM-18 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-19 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-20 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-21 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-22 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-23 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-24 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-25 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-26 | 4 | F1, F2, F3, F4 | — | 4 | 3 |
+| DOM-27 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-28 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-29 | 4 | F1, F2, F3, F4 | — | 4 | 4 |
+| DOM-30 | 3 | F1, F2, F3 | — | 3 | 3 |
+| DOM-31 | 3 | F1, F2, F3 | — | 3 | 3 |
+
+## 6. REQ-05-05 normalization note
+
+The recovered trace table renders REQ-05-05 with a status suffix `[معلّق بقرار مالك]`. Its function/branch cell is `F5 / SUB-05.5.1`. Counting it as the same REQ identifier yields:
+- 103 REQ records;
+- 105 unique F identifiers;
+- 103 unique SUB identifiers.
+
+The owner decision on REQ-05-05 is recorded separately in the current master specification. The source label remains preserved historically and is not rewritten by this counting normalization.
+
+## 7. Required next actions
+
+1. Compare the declared 111/114 inventory and the six/eleven gaps against the source-native V4.6 and R1 PDF pages visually; extracted text alone is not sufficient to settle table-layout ambiguities.
+2. Recover the original names/descriptions for the six function IDs only if they exist in a source-native table or another verified source.
+3. Recover the eleven missing branch records/names only from source evidence; do not synthesize SUB identifiers.
+4. Determine whether each missing function/branch is (a) intentionally represented through a shared F/SUB, (b) covered by a parent requirement, (c) present in another source not yet reconciled, or (d) a genuine specification gap.
+5. Link every recovered F/SUB to the 24 vision domains, DOM, REQ, AC, TST and cross-domain journeys, preserving explicit/derived/unmapped status.
+6. If a genuine requirement is missing, record it as a new proposal or owner decision candidate; do not silently add it to the historical 103 REQ baseline.
+
+## 8. Limitations
+
+- This is a structural count and identifier audit, not a semantic acceptance review.
+- The six missing F IDs are derivable from declared counts and observed F identifiers, but their names and functions are unknown.
+- The eleven branch gaps are count differences by DOM; the absent SUB identifiers/names are unknown.
+- A branch gap does not prove a missing business capability; it may be a shared branch or extraction/structure issue.
+- The audit does not alter source baselines, REQ classifications, AC/TST status, or owner decisions.
+- No implementation or tests were executed. Execution remains 0/0/0.
+
+## 9. Sources
+
+- V4.6 extracted source: https://github.com/groundtruth-channel/vada/blob/main/docs/reference-recovery/2027-01-01/extracted/VADA_V4.6_EXTRACTED.md
+- Recovered V5.10-B V4 trace: https://github.com/groundtruth-channel/vada/blob/main/docs/reference-recovery/2027-01-01/V5.10-B_V4_COMPLETE_TRACE.recovered.md
+- R1 extracted source: https://github.com/groundtruth-channel/vada/blob/main/docs/reference-recovery/2027-01-01/extracted/V5.10-B_V5_FINAL_CONSOLIDATED_R1_EXTRACTED.md
+
+## 10. Change log
+
+- 2027-01-01: Parsed the 103 REQ rows by their primary DOM and function/branch column. Confirmed 105 F IDs and 103 SUB IDs against the declared 111 functions and 114 branches. Identified six absent F identifier slots and eleven per-DOM branch-count gaps without inventing missing names or SUB identifiers.
