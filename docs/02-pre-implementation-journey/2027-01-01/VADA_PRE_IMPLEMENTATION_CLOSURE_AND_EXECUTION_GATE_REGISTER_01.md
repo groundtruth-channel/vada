@@ -337,3 +337,16 @@ A repository-level recovered extraction, `V5.10-B_V4_COMPLETE_TRACE.recovered.md
 This corrects the earlier closure summary: row-level trace data does exist in the repository and has now been consolidated. It does not resolve the aggregate function/branch catalogue gap: the original V4.6 DOCX declares 111 functions/114 branches, while the REQ-linked rows expose 105 distinct F identifiers/103 SUB identifiers. The recovered trace does not supply independent names/descriptions for the six and eleven differences. It also does not turn combined F ranges into independently specified functions.
 
 **Gate effect:** the REQ-row cross-reference availability is improved and documented; complete F/SUB inventory, semantic AC cards, executable TST cards, 14 full journey cards, C01–C55 trace/fixtures, 58-axis evidence, professional/external verification and owner approval remain open. No baseline or decision is changed. The gate remains **NOT READY FOR IMPLEMENTATION**, and execution remains 0/0/0.
+
+
+## 15. Gemini search result — original function/branch catalogue and 114/115 discrepancy (2027-01-01)
+
+The user supplied Gemini's targeted search report for the full original names/descriptions of the declared 111 functions and 114 branches. Gemini searched available Drive context (including «مرجع»), prior Gemini conversation context, Gmail, Calendar, and this conversation context.
+
+**Result:** no complete source-native catalogue, exact missing F/SUB descriptions, or file/page/table locator was recovered. Drive yielded only structural summaries. Prior conversation context yielded a conflicting summary count of 111 functions / **115** branches, but without the raw source, exact identifiers, descriptions, conversation ID, or version evidence. Gmail and Calendar yielded no relevant records.
+
+**Authority and count handling:** the current source-backed baseline remains 111 functions / 114 branches, as declared in the original V4.6 DOCX and the master specification. The contextual 115 figure is preserved as an unresolved discrepancy only; it is not sufficient evidence to revise the baseline. The six missing F slots and eleven branch-count differences remain unrecovered by name/description. Gemini's search limitation does not prove that no inaccessible or unindexed source exists elsewhere.
+
+**Operational consequence:** no request is made for the user to re-upload or reconstruct the catalogue now. Any later source candidate must be verified by file identity/version and reconciled against per-DOM counts and exact entries before changing the baseline. No F/SUB entries are invented; no owner decision or historical baseline is changed.
+
+**Gate effect:** source search evidence is now recorded; catalogue recovery remains incomplete. Readiness remains **NOT READY FOR IMPLEMENTATION**; execution remains 0/0/0.
