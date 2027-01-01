@@ -68,7 +68,7 @@ No REQ, AC, TST, AP-PRO, baseline status, or OPEN status is changed by this spec
 
 ### 2.3 Relationship vocabulary
 
-At minimum support: `REQUEST_AUTHORIZED_BY`, `REQUEST_CONSOLIDATED_INTO`, `CONTRACT_GOVERNS`, `AMENDMENT_MODIFIES`, `ORDER_CALLS_OFF`, `ORDER_ACCEPTED_BY_COUNTERPARTY`, `RECEIPT_FULFILLS_LINE`, `INSPECTION_DECIDES_RECEIPT`, `SERVICE_MILESTONE_FULFILLS`, `INVOICE_CLAIMS_LINE`, `INVOICE_MATCHES_PERFORMANCE`, `CREDIT_ADJUSTS_INVOICE`, `RETURN_REVERSes_RECEIPT`, `PAYMENT_SETTLES_INVOICE`, `PAYMENT_FUNDS_ADVANCE`, `REFUND_RETURNS_PAYMENT`, `REVERSAL_REVERSES_PAYMENT`, `CORRECTION_CORRECTS_EVENT`, `DUPLICATE_CANDIDATE_OF`, `RISK_ASSOCIATED_WITH`.
+At minimum support: `REQUEST_AUTHORIZED_BY`, `REQUEST_CONSOLIDATED_INTO`, `CONTRACT_GOVERNS`, `AMENDMENT_MODIFIES`, `ORDER_CALLS_OFF`, `ORDER_ACCEPTED_BY_COUNTERPARTY`, `RECEIPT_FULFILLS_LINE`, `INSPECTION_DECIDES_RECEIPT`, `SERVICE_MILESTONE_FULFILLS`, `INVOICE_CLAIMS_LINE`, `INVOICE_MATCHES_PERFORMANCE`, `CREDIT_ADJUSTS_INVOICE`, `RETURN_REVERSES_RECEIPT`, `PAYMENT_SETTLES_INVOICE`, `PAYMENT_FUNDS_ADVANCE`, `REFUND_RETURNS_PAYMENT`, `REVERSAL_REVERSES_PAYMENT`, `CORRECTION_CORRECTS_EVENT`, `DUPLICATE_CANDIDATE_OF`, `RISK_ASSOCIATED_WITH`.
 
 Each relationship has: relationship_id, type, source_id, target_id, direction, allocated_amount, currency, allocated_quantity, unit, allocation_basis, evidence_ids, confidence, recorded_at, effective_from/to, created_by, reviewed_by, approval_id, status and unallocated remainder. A relationship may be proposed/unverified; it becomes an accepted reconciliation link only through the defined authority/review path.
 
@@ -332,9 +332,9 @@ Assumptions solely for arithmetic illustration: one fixed-price line, 100 curren
 | Validate invoice 40; apply advance 20 | 100 | 40 | 40 | 20 | 0 | 60 |
 | Pay remaining 20 with bank proof | 100 | 40 | 40 | 40 | 0 | 60 |
 | Accept further delivery 30 | 100 | 70 | 40 | 40 | 0 | 30 |
-| Return 10 from second delivery; quarantine pending inspection | 100 | 60 net (if return accepted as reversal of accepted qty) | 40 | 40 | 0 | Contract effect unresolved |
+| Return 10 from second delivery; quarantine pending inspection | 100 | 60 net (if return is accepted as reversal of accepted quantity) | 40 | 40 | 0 | Conditional: 40 if the returned 10 restores undelivered scope; otherwise the contractual effect remains unresolved |
 
-At final row the stock state, supplier credit/refund, and contractual effect of the return are separate. The model must not assume that a return reduces the binding amount or creates a credit automatically. If a credit note of 10 is validated and allocated, invoice/payable balances change according to that allocation; if cash refund occurs, it is a separate evidenced event. No amount is recovered twice.
+At final row, if the return reverses accepted performance and the supplier still owes replacement/performance, the simple illustrative unperformed amount becomes 40 (100 − 60), not 30. If the contract instead treats the return as a price reduction, refund, replacement, or other remedy, the resulting exposure differs and must be derived from the reviewed clause and evidence. Stock status, supplier credit/refund, and contractual effect remain separate. The model must not assume that a return reduces the binding amount or creates a credit automatically. If a credit note of 10 is validated and allocated, invoice/payable balances change according to that allocation; if cash refund occurs, it is a separate evidenced event. No amount is recovered twice.
 
 ### Simulation B — late receipt and future amendment across historical cutoffs
 
