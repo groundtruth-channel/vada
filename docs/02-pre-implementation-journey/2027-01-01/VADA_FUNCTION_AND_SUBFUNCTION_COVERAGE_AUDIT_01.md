@@ -224,3 +224,14 @@ The search outcome narrows the claim: Gemini did not find the catalogue in the s
 No user re-upload or manual reconstruction is requested at this point. The current record preserves the exact search outcome. If an actual source-native catalogue becomes accessible later, compare its file identity/version, per-DOM counts, all 111 F entries and all branch entries against V4.6 before changing the baseline. Until then, the six F slots and eleven branch-count differences remain unrecovered by name/description, and the 114/115 discrepancy remains unresolved.
 
 Gemini's search report is recorded as a limited search result, not an independent approval of the current specification. No function or branch has been invented and no readiness status changes.
+
+
+## 14. Root cause established from V4.6 itself — 2027-01-01
+
+The missing item-level F/SUB catalogue is not simply a lost extraction. The V4.6 source explicitly explains that full-length presentation of 103 REQs, 32 tests, 31 branch cycles and 14 journeys exceeded safe response coherence limits. Chapter Three consequently gives per-domain aggregate counts and one generic branch-cycle pattern, while its scope statement discloses limited line-by-line expansion of some subfunctions. Its final verdict explicitly says V4.6 is incomplete and not ready, with the principal remaining gap being independent detailed expansion of every subfunction across the 31 domains without abbreviation. See source extraction `docs/reference-recovery/2027-01-01/extracted/VADA_V4.6_EXTRACTED.md`, lines 12 and 171–199, and source review `docs/reference-recovery/2027-01-01/VADA_V4_6_SOURCE_DOCUMENT_REVIEW_01.md`.
+
+Therefore the source inspected did not contain a full 111-row named function register or 114-row named subfunction register. The 103-row REQ crosswalk cannot recreate records that were never individually written there. Later work failed to elevate the source's explicit incompleteness into a separately controlled deliverable and mistakenly treated aggregate totals as if the catalogue might be recoverable from REQ mappings. The six/eleven deltas are not proven missing business capabilities.
+
+The 115 figure is superseded: commit `bc43122756661dd21c3068830e6e67ce9b1962b7` corrected it to 114 by summing the original 31 domain counts. Preserve 114 as the source baseline unless a source-native later version is produced.
+
+A full root-cause analysis and corrective catalogue specification is now recorded in `VADA_FUNCTION_SUBFUNCTION_DOCUMENTATION_ROOT_CAUSE_AND_CORRECTIVE_ACTION_01.md`. This RCA does not pretend the catalogue is already authored; it defines the controlled repair as a new versioned catalogue, separating source-verbatim, source-derived and newly proposed detail, and requiring bidirectional coverage checks. No original source or owner decision is changed.
