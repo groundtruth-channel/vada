@@ -403,3 +403,21 @@ The six function slots are DOM-06/F3, DOM-07/F1, DOM-08/F1, DOM-11/F1, DOM-12/F1
 The earlier Section 10 unrecovered list is retained as historical R1 state; Section 15 explicitly supersedes it for the working catalogue. The new names/descriptions are derived reconstructions, not claimed recovery of the lost V4.6 wording. Candidate mappings are labelled and do not overstate source-native coverage. No new REQ/AC/TST IDs were created, no historical source was overwritten, and no Section 32 owner decision was reopened.
 
 **Boundary:** this completion closes the catalogue authoring and slot-level mapping task only. It does not claim that AC/TST/journey/C01–C55 workstreams are independently complete, that proposed functionality is owner-approved, or that any test was executed. TST execution remains 0/0/0; overall readiness remains NOT READY FOR IMPLEMENTATION.
+
+
+
+## 19. إغلاق مهمة معايير القبول AC — 2027-01-01
+
+**الحالة: مكتملة دلالياً على مستوى مواصفة القبول.**
+
+تم إنشاء 37 بطاقة تشغيلية مستقلة في:
+`docs/02-pre-implementation-journey/2027-01-01/VADA_ACCEPTANCE_CRITERIA_SEMANTIC_COMPLETENESS_AUDIT_01.md`، القسم 13.
+
+نطاق الإغلاق المتحقق:
+- 37/37 معرف AC، من AC-01-01 إلى AC-31-01؛ لا يوجد معرف AC-37.
+- 104 روابط REQ↔AC محفوظة، مع تفصيل 104 شروط/نتائج فرعية عبر 103 متطلبات فريدة.
+- لكل معيار: الغرض والنطاق، شروط البدء، المدخلات، نتيجة كل REQ، شروط PASS وFAIL وBLOCKED، الأدلة المطلوبة، السلطة والمراجعة، الانطباق والاستثناءات، والاختبار المرجعي.
+- تمت معالجة التداخلات الخاصة: OPEN-01 في AC-01-01 وAC-17-01؛ الاشتباه بالتزوير في AC-05-02؛ فصل إثبات الدفع عن REQ-05-05 في AC-05-03؛ استقلال AC-13-02؛ فجوة مصدر TST-26 مع عدم ادعاء استعادة نصه؛ وانطباق ESG المشروط في AC-31-01.
+- تظل جميع الروابط المشتقة موسومة بوضوح؛ لا يدعي هذا الملحق استعادة نص أصلي غير موجود ولا اعتماد المالك للمقترحات المشروطة.
+
+**حدود الإغلاق:** اكتمل تعريف معايير القبول وشروط نجاحها وفشلها وأدلتها المطلوبة كمواصفة. لم تُنفذ الاختبارات، ولم تُنتج أدلة تشغيل فعلية، ولم تُغلق مهمة TST أو الرحلات أو بوابة الجاهزية. حالة تنفيذ الاختبارات تبقى 0/0/0، والجاهزية العامة تبقى NOT READY FOR IMPLEMENTATION.
