@@ -299,3 +299,18 @@ This matrix is a coverage classification, not a reopening of previously closed d
 - It does not authorize architecture, coding, integrations, APK release or production operation.
 - It does not resolve launch scope, OPEN-01..04, REQ-05-05, AP-PRO, CTL-01/02, TST-26 or the 26/27 editorial discrepancy.
 
+
+## 11. Morocco legal-source verification — round 2
+
+A separate legal-source update has been appended to `docs/reviews/2027-01-01/VADA_UNIFIED_CORRECTIVE_REVIEW_LEGAL_MERGE.md`. It records primary-source checks against the SGG, Ministry of Justice, Ministry of Economy and Finance and CNDP.
+
+Verified at source level:
+- Law 66.23 on the legal profession was promulgated by Dahir 1.26.75 and published in Official Bulletin 7536 on 20 August 2026. The Ministry of Justice states commencement from publication, except Article 12, Article 39 and Article 121(11), which await their implementing texts.
+- Law 53.19 expressly amends Articles 21, 40, 43(1), 44, 60(1) and 62 of Law 127.12; it does not list Article 1 among the amended provisions.
+- The current published Article 1 text of Law 127.12 contains the accounting activity definition, the requirement for enterprises without an employed accountant to use an expert-comptable or comptable agréé for bookkeeping, and the conditional possible exception for small/very small companies benefiting from approved accounting-management centres.
+- Law 15-89's official text identifies regulated expert-comptable activities and title/practice registration boundaries.
+- CNDP's official pages confirm the Law 09-08 processing principles and that F-118 is the foreign-transfer request form, subject to the underlying processing formalities and an applicable Article 44 basis.
+
+This narrows several source questions but is not a full Moroccan-law compliance opinion. It does not settle the actual legal classification of every VADA feature, current implementation of all deferred Law 66.23 provisions, the tax/accounting treatment of every workflow, or the real CNDP treatment of VADA's hosting, backups, support and AI-provider data flows. No qualified Moroccan professional opinion has been obtained.
+
+The Morocco legal gate therefore remains **PARTIALLY VERIFIED / PROFESSIONAL REVIEW REQUIRED**, not closed. See the linked legal merge record for primary URLs, the specific findings and limitations. No feature is approved for professional/legal execution by this update.
