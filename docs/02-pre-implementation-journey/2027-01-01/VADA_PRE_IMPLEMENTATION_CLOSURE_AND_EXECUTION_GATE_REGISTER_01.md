@@ -260,3 +260,70 @@ The original Library source `vada.docx` was directly inspected and compared with
 The audit now records that the six F slots and eleven per-DOM SUB count gaps are present in the original source representation as well as the extracted text. The original DOCX contains aggregate per-DOM counts but no separate complete named register for all 111 functions and 114 branches. No missing function or branch names were invented. These count gaps remain specification/traceability evidence gaps; they do not by themselves prove absent business capabilities.
 
 **Current F/SUB status:** direct original-DOCX count verification complete; missing function/branch descriptions remain unrecovered and require another verified source if one exists. Function-level mapping to 24 vision domains, AC/TST, journeys and the 58-axis register remains incomplete. No source original or owner decision was changed; execution remains 0/0/0.
+
+
+## 13. Consolidated closure determination after Gemini, AC, TST, F/SUB, journeys and C01–C55 reconciliation — 2027-01-01
+
+**Purpose:** establish one current, evidence-based state after the independent Gemini review and the subsequent source/audit reconciliations. This section supersedes interim progress descriptions in this register where they are older, but does not overwrite source originals or owner decisions.
+
+### 13.1 Current controlling sources and hierarchy
+
+1. The original V4.6 and V5.10-B/R1 artifacts remain immutable source evidence.
+2. The current master specification, especially Sections 32 and 45–53, controls the latest recorded product decisions and the current pre-execution status.
+3. The audit documents under `docs/02-pre-implementation-journey/2027-01-01/` provide derived analyses and must not be mistaken for source-native requirements or owner approval.
+4. The Gemini review is an independent critique based on the content available to Gemini. Its access limitation is preserved; claims it could not inspect are not proof that the underlying source is absent.
+5. The Candidate 02 financial model remains analytical. It is not a professional accounting policy, implemented ledger, or executed test suite.
+
+### 13.2 Reconciled work now supported by direct evidence
+
+- **Gemini review:** received as user-supplied text, assessed and recorded. Its useful findings are retained; its stale classification of already-decided OPEN items is not adopted as current status.
+- **R1 source:** original 28-page V5.10-B PDF located and text-extracted; selected sensitive pages 13, 16, 27 and 28 visually inspected. This is not a claim of full visual inspection of all 28 pages.
+- **V4.6 source:** original Library DOCX `vada.docx` directly inspected (40,315 bytes; SHA-256 `ff12071065056e4f1e18f63857959576e6ff8c7a3260475c080bac100c562aed`). The 103 REQ paragraphs and aggregate inventory were checked against the extraction.
+- **AC inventory:** 37 distinct AC identifiers exist; the final criterion is AC-31-01. There is no identifier AC-37. The 104 REQ↔AC links include the documented shared REQ-05-03 relationship. The derived Section 43 matrix is not a source-native set of 37 standalone normative cards.
+- **AC semantic overlay:** stale derived wording has been corrected for OPEN-01, REQ-05-05, AC-05-02/03, AC-13-02, AC-26-01 and AC-31-01. This is a controlled interpretation update, not proof that all criteria are implementation-ready.
+- **TST inventory:** 32 historical identifiers remain; TST-CTL02-COND remains outside the baseline. TST-26's missing source fields and the 26/27 editorial discrepancy are separate defects. The TST audit now applies the latest OPEN-02 behavior to TST-05B without inventing a deadline.
+- **F/SUB inventory:** the original V4.6 DOCX confirms the declared 111 functions/114 branches and the 105 F / 103 SUB identifiers visible in REQ cells. Six function slots and eleven per-DOM branch slots remain unnamed/unrecovered; no names were invented.
+- **24↔31 crosswalk:** all 24 vision domains and 31 DOMs appear in a provisional semantic crosswalk. Its links remain analytical, not source-native or approved function-level mappings.
+- **14 journeys:** the source journey names and DOM sequences are inventoried. A current-decision overlay now applies OPEN-01/02, REQ-05-05, AP-PRO, CTL-02 and external-action boundaries. Candidate REQ/AC/TST links remain derived; no journey is yet a complete executable journey card.
+- **C01–C55:** 55 distinct analytical cases are present and desk arithmetic R1–R6/R8 was recalculated; R7 remains safely held. The Candidate 02 addendum now records the current decision overlay and the remaining bank reversal, inventory grain, invoice allocation, traceability and fixture gaps.
+- **58 axes:** all 58 are classified in the existing revalidation matrix, but classification is not closure of every axis. Axes 37–58 remain later lifecycle gates, not pre-execution work falsely marked complete.
+
+### 13.3 Genuine remaining work that can be performed without a new owner decision
+
+1. Recover the six missing F descriptions and eleven missing SUB descriptions from another verified source if one exists; otherwise document them as unrecovered and preserve the gap.
+2. Complete per-REQ trace links across source page, DOM/F/SUB, AC, TST and journey with explicit/derived/conditional/unmapped labels.
+3. Finish the semantic definition and evidence fields for all 37 AC criteria, using the current decision overlays and without inventing source wording.
+4. Complete the source-backed review of all 32 test cards; keep TST-26 explicitly blocked until a controlled baseline resolution exists. Prepare fixtures only where requirements and expected outcomes are sufficiently grounded.
+5. Complete all 14 journey cards with triggers, actors, entities, states, handoffs, normal/exception paths, authorization, idempotency, concurrency, evidence, completion and linked tests.
+6. Build a C01–C55 trace register with source-explicit/derived/conditional/unmapped status. Do not silently add cases to the historical TST-32 baseline.
+7. Complete the financial model's typed bank movement/reversal, inventory, invoice-component and valuation definitions as proposals for review; do not present them as approved accounting policy.
+8. Complete the crosswalk from all 58 axes to exact evidence, current decisions, responsible authority and gate.
+9. Complete the product-level detail still missing from Section 45.3: launch segment and MVP boundary, full role/delegation matrix, UX/UI screen and journey specifications, canonical data/entity model, AI evaluation and memory policy, measurable non-functional requirements, deployment architecture, operating-cost model and commercial validation.
+10. Perform one integrated contradiction/coverage review after these artifacts exist, then prepare one versioned owner-approval package.
+
+### 13.4 Matters that cannot truthfully be closed by ChatGPT alone
+
+- **Owner decisions/approval:** MVP and launch scope, initial sectors/customer segments, commercial and service model, prioritization of optional/proposed capabilities, and final approval of the integrated specification. The existing Section 32 decisions remain settled and are not part of this list.
+- **Qualified Moroccan professional verification:** the actual VADA operating model against laws 127.12, 15.89 and 66.23; tax/accounting treatment; regulated activities; contracts and liability terms; and any reserved professional acts.
+- **CNDP and data-transfer readiness:** real processing inventory, controller/processor roles, AI providers, hosting/support/backup locations, retention/deletion, cross-border transfers, and applicable declarations/authorizations.
+- **External integrations:** eligibility and current technical/legal requirements for each selected government/customs/banking/identity/tax integration. VADA's current no-government-filing and no-bank-transfer owner boundaries remain in force.
+- **Gemini follow-up:** not currently required. A second review is only warranted if a material unresolved contradiction remains after the source-backed closure work; the user must provide the review text because Gemini has no GitHub access.
+
+### 13.5 Final gate result at this point
+
+| Gate | Current result | Reason |
+|---|---|---|
+| Source inventory and provenance | Partially complete | Main V4.6 and R1 artifacts located and materially inspected; full visual verification and some source recovery remain |
+| REQ / DOM / F / SUB traceability | Not complete | Six F and eleven SUB slots unrecovered; per-record trace incomplete |
+| AC-37 semantic closure | Not complete | 37 identifiers inventoried; complete independent acceptance definitions/evidence not yet established |
+| TST-32 specification | Not complete | TST-26 source gap and fixture/test evidence work remain; 26/27 discrepancy preserved |
+| 14 end-to-end journeys | Not complete | DOM sequence inventory exists; full journey cards and full trace links remain |
+| C01–C55 model | Not complete | Analytical model exists; per-case trace, several typed models and fixtures remain |
+| 58-axis evidence closure | Not complete | All axes classified, but exact evidence and gate completion remain |
+| Legal / CNDP / professional validation | Not complete | Official-source research exists; applied professional review and real data-flow/CNDP work do not |
+| Owner approval | Not granted | Integrated final specification has not been presented and approved |
+| Implementation / tests | 0 / 0 / 0 | No implementation or test-run evidence is recorded |
+
+**Determination: NOT READY FOR IMPLEMENTATION.** No APK, application code, database migration or production integration is authorized by this status. The remaining items are not all "more review"; several require source recovery, specification completion, owner decisions or qualified external validation. The gate may only change when each applicable item has its required evidence and the owner approves the integrated final version.
+
+**Governance:** no new owner decision is inferred in this section; no historical source is overwritten; proposals remain proposals; Gemini's review is not misrepresented as approval; no fifth pre-implementation review round is created.
