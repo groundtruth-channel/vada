@@ -80,8 +80,8 @@ The 14 source descriptions are high-level flows, not complete executable journey
 
 ## 6. Special boundaries
 
-### 6.1 Government and customs submissions
-Journey 4, 5 and 14 may prepare a complete file, check requirements and record proof after the owner submits. Under the current owner decision, VADA does not submit the declaration to the government/customs portal on the owner's behalf.
+### 6.1 External filing and delivery — all journeys
+VADA does not file, submit, send, lodge, upload or deliver any document/package to an external party on behalf of the company. This applies to government, tax, customs, court, commercial-register, bank, insurer, customer, supplier, tender and other external channels. VADA prepares and checks the package, identifies missing evidence and any document-specific signature/certification requirement, then hands the package to the owner or authorized company representative. The owner/authorized representative decides whether and how to file or deliver it and performs that external act personally. VADA may record the resulting receipt/status only from evidence supplied by the owner or an independently verified source. Do not infer that a professional is required merely because the document is accounting-related or because the owner files it; identify a specific applicable rule if a signature, certification, audit report or professional act is required.
 
 ### 6.2 Payment
 P2P and O2C can reconcile externally evidenced cash movements and prepare payment information. VADA does not initiate or execute bank transfers under the current owner boundary.
@@ -129,7 +129,7 @@ This addendum reconciles the provisional journey matrix with the current master-
 - **REQ-05-05:** journey 14 may prepare draft/provision/period-close support only within the design-level boundary recorded in the master specification; final close and sensitive entries require the specified professional review/owner approval path. No silent post-close alteration or automatic journal posting is implied.
 - **AP-PRO:** professional review/referral remains conditional by output and applicable qualification; the product must not imply that a profile alone establishes qualification.
 - **CTL-02:** journey 12 remains conditional. CTL-02 is the operational identifier; CTL-01 is retained historically. No intercompany activation or netting follows from the identifier alone.
-- **External actions:** journeys 4, 5 and 14 prepare and hand over government/customs/tax materials to the owner; they do not submit on the owner's behalf. Journeys involving payments reconcile externally evidenced bank events and do not initiate bank transfers.
+- **External actions:** across all 14 journeys, VADA may prepare, organize, validate and hand over a document or package, but never submits/sends/lodges it to an external party on behalf of the company. The owner or authorized company representative performs the filing/delivery and supplies the receipt/evidence. Payment-related journeys reconcile externally evidenced bank events and do not initiate bank transfers.
 
 ### 11.2 Traceability integrity
 
@@ -217,7 +217,7 @@ These are candidate links derived from shared DOM sequence and requirement seman
 - **المحفز وشروط الدخول:** طلب احتياج داخلي مرتبط بكيان قانوني ومركز تكلفة/مشروع عند انطباقه، مع بيان طالب الطلب والسبب والكمية/الخدمة المطلوبة.
 - **الأدوار:** طالب الاحتياج AP-REQUESTER؛ المشتريات AP-PROC؛ المستلم/الفاحص AP-WH؛ المالية AP-FIN؛ المالك AP-OWN؛ النظام AP-AUTO؛ المورد AP-EXT.
 - **الكيانات/السجلات:** PurchaseRequest, Supplier, QuoteSet, PurchaseOrder, Commitment, Receipt, Inspection, StockMovement, Invoice, Payable, BankMovement, PaymentEvidence, Reconciliation, ExceptionCase.
-- **الملكية والصلاحيات:** منشئ الحدث لا يعتمد التزامه بنفسه حيث يتطلب الفصل؛ AP-AUTO لا يتجاوز الصلاحيات؛ AP-OWN يعتمد الالتزام/الاستثناء؛ AP-PRO يراجع عند انطباق الاختصاص؛ AP-EXT ينفذ الفعل الخارجي ويقدم دليله.
+- **الملكية والصلاحيات:** منشئ الحدث لا يعتمد التزامه بنفسه حيث يتطلب الفصل؛ AP-AUTO لا يتجاوز الصلاحيات؛ AP-OWN يعتمد الإقفال والقرارات التي تخص الشركة ويقوم بنفسه بالإيداع/التسليم الخارجي أو يفوض ممثلها المخول؛ AP-PRO يراجع أو يصادق فقط إذا أوجب حكم محدد منطبق ذلك على المخرج أو الخدمة؛ الجهة الخارجية AP-EXT تستقبل الإيداع/التسليم وتصدر ما يصدر عنها من إثبات. VADA لا ينفذ الإيداع أو الإرسال.
 
 ### ب. المسار الطبيعي
 إنشاء طلب شراء ← التحقق من الحاجة والموازنة/التفويض والمورد ← مقارنة العروض أو توثيق سبب عدم توفرها ← عرض الالتزام على المالك واعتماده ← إصدار أمر/تأكيد خارجي من المالك ← تسجيل الاستلام الفعلي والفحص ← إدخال الفاتورة ومطابقتها مع الطلب/الأمر/الاستلام ← تسجيل الالتزام المستحق ← ربط حركة البنك المثبتة خارجياً ← مطابقة وتسوية السجل بعد وجود دليل الدفع.
@@ -995,20 +995,20 @@ reported→eligibility-check→authorization-pending→authorized→return-in-tr
 
 ### أ. البدء والنطاق والأطراف
 - **المحفز وشروط الدخول:** بدء فترة مالية/ضريبية محددة بكيان وتقويم ونسخة قواعد ومصادر معروفة؛ لا يفترض أن الفترة قابلة للإقفال قبل التحقق من جميع المطابقات.
-- **الأدوار:** المالية/المحاسبة AP-FIN؛ مسؤول الضرائب AP-TAX؛ المراجع/المحاسب المؤهل AP-PRO؛ المالك AP-OWN؛ الجهة الحكومية AP-EXT.
+- **الأدوار:** المالية/المحاسبة AP-FIN؛ مسؤول الضرائب AP-TAX؛ المراجع/المحاسب المؤهل AP-PRO عند وجود شرط مهني محدد منطبق على العمل أو المخرج؛ المالك/ممثل الشركة المخول AP-OWN؛ الجهة المستلمة خارج النظام AP-EXT (لا يتصرف VADA نيابة عنها أو عن الشركة).
 - **الكيانات/السجلات:** AccountingPeriod, LedgerSnapshot, BankStatement, Reconciliation, Invoice, AccrualDraft, TaxRuleVersion, TaxReturnDraft, Review, OwnerHandover, FilingReceipt, CloseRecord.
 - **الملكية والصلاحيات:** منشئ الحدث لا يعتمد التزامه بنفسه حيث يتطلب الفصل؛ AP-AUTO لا يتجاوز الصلاحيات؛ AP-OWN يعتمد الالتزام/الاستثناء؛ AP-PRO يراجع عند انطباق الاختصاص؛ AP-EXT ينفذ الفعل الخارجي ويقدم دليله.
 
 ### ب. المسار الطبيعي
-تحديد الفترة والنسخة المرجعية للقواعد ← جمع الفواتير والأدلة ← مطابقة البنك والذمم والمخزون/الأصول حسب النطاق ← تحديد الفروق والقيود المقترحة ← إعداد المسودات/المخصصات ← مراجعة المختص حيث يلزم ← موافقة المالك على الإقفال/القيد الحساس ← تثبيت نسخة الإقفال الداخلية ← تسليم ملف الإقرار للمالك ← تسجيل إيصال الإيداع الذي يقدمه المالك ← ربط الإيصال بالفترة.
+تحديد الفترة والنسخة المرجعية للقواعد ← جمع الفواتير والأدلة ← مطابقة البنك والذمم والمخزون/الأصول حسب النطاق ← تحديد الفروق والقيود المقترحة ← إعداد المسودات/المخصصات والقوائم/البيانات المطلوبة ← إجراء مراجعة مهنية فقط إذا كان العمل أو المخرج خاضعاً لشرط مهني محدد ← اعتماد المالك للإقفال الداخلي والقيود الحساسة وفق الصلاحيات ← تثبيت نسخة الإقفال الداخلية ← تجهيز حزمة الإقرار/القوائم وتسليمها للمالك ← يقرر المالك أو ممثله المخول إن كان سيودعها، ويقوم بالإيداع بنفسه عبر القناة المختصة ← تسجيل إيصال الإيداع الذي يقدمه المالك وربطه بالفترة. لا يودع VADA ولا يرسل أي ملف خارج النظام.
 
 ### ج. نموذج الحالات
-period:open→pre-close-check→exceptions-pending→review-pending→owner-approval-pending→internally-closed→filing-handover→receipt-pending→filed-on-owner-proof؛ return:draft→reviewed→handed-over→submitted-by-owner-on-proof.
+period:open→pre-close-check→exceptions-pending→conditional-professional-review (only if a specific rule applies)→owner-approval-pending→internally-closed→package-prepared→handed-over-to-owner→owner-filing-pending→filed-on-owner-proof؛ return:draft→conditional-review-if-required→handed-over-to-owner→submitted-by-owner-on-proof. لا توجد حالة filed أو submitted بسبب فعل صادر عن VADA.
 
 كل حالة انتقالية يجب أن تحمل actor/role, authorization, event_time, recorded_at, source_ref, rule_version, evidence_ref, prior_state, new_state. الحالات أدناه أسماء عمل معيارية لا تعني أن النظام الحالي نفذها.
 
 ### د. المسارات البديلة والاستثنائية
-كشف بنك ناقص/قديم؛ مستند متأخر؛ فاتورة بلا إثبات؛ مخزون غير مستلم؛ قاعدة ضريبية غير مؤرخة؛ مخصص غير موثق؛ قيد حساس بلا موافقة؛ تعذر منصة حكومية؛ إيصال غير مطابق.
+كشف بنك ناقص/قديم؛ مستند متأخر؛ فاتورة بلا إثبات؛ مخزون غير مستلم؛ قاعدة ضريبية غير مؤرخة؛ مخصص غير موثق؛ قيد حساس بلا موافقة؛ تعذر منصة خارجية على المالك؛ شرط توقيع/تصديق خاص غير مستوفى؛ إيصال غير مطابق. لا يُعد تعذر الإيداع من داخل VADA فشلاً في VADA، لأن الإيداع ليس وظيفة له.
 
 ### هـ. الفشل ونقاط التوقف
 - **BLOCKED:** مصدر أو مستند أو هوية أو صلاحية أو موافقة أو مراجعة أو إثبات خارجي لازم غير متاح؛ يحدد سبب الحجب والمالك المسؤول والشرط الذي يرفع الحجب.
@@ -1018,22 +1018,22 @@ period:open→pre-close-check→exceptions-pending→review-pending→owner-appr
 - لا يؤدي فشل خطوة إلى حذف الخطوات السابقة أو اعتبار الخطوات اللاحقة مكتملة.
 
 ### و. التعافي وإعادة المحاولة
-حالة BLOCKED للفترة المتأثرة؛ لا إقفال نهائي أو ترحيل حساس بلا موافقة؛ حفظ نسخة as-known؛ إلحاق المستند المتأخر دون إعادة كتابة التاريخ؛ تصحيح القاعدة بإصدار جديد؛ تسليم المسودة للمالك وعدم الإيداع نيابة عنه.
+حالة BLOCKED للفترة أو الجزء المتأثر؛ لا إقفال نهائي أو ترحيل حساس بلا موافقة؛ حفظ نسخة as-known؛ إلحاق المستند المتأخر دون إعادة كتابة التاريخ؛ تصحيح القاعدة بإصدار جديد؛ تسليم الحزمة للمالك. إذا تعذرت المنصة أو رفضت الملف، يسجل المالك الحالة/الإيصال/سبب الرفض ويعيده إلى VADA للتحليل؛ لا يحاول VADA الدخول إلى المنصة أو إعادة الإيداع نيابة عنه.
 - **Idempotency:** لكل أمر إنشاء/ترحيل/استيراد/إشعار مفتاح ثابت ضمن نطاق الكيان والعملية؛ تكرار المفتاح يعيد نتيجة العملية نفسها ولا ينشئ أثراً ثانياً.
 - **Concurrency:** يعتمد الانتقال على version/state expected؛ إذا تغير السجل منذ قراءته، يرفض التحديث المتقادم ويطلب إعادة المراجعة.
 - **Compensation:** التصحيح حدث مقابل/ملحق مرتبط بالأصل؛ لا حذف أو تعديل صامت. الأثر المالي أو المخزني لا يعكس آلياً إلا بمسار مخول وموثق.
 - **Timeout:** انتهاء المهلة ينقل إلى pending/exception/escalated ولا يعني نجاحاً أو فشلاً تلقائياً؛ يجب استعلام الطرف/المصدر قبل إعادة إرسال فعل خارجي.
 
 ### ز. التسليمات والمسؤوليات
-المالية→المراجع؛ المراجع→المالك؛ VADA→المالك بحزمة الإقرار؛ المالك→الجهة الحكومية خارج VADA؛ المالك→VADA بإيصال الإيداع.
+المالية→المراجع عند انطباق شرط مهني محدد؛ المراجع→المالك بنتيجة المراجعة؛ VADA→المالك بحزمة الإقرار/القوائم/الوثائق؛ المالك أو ممثله المخول→الجهة المستلمة خارج VADA بالإيداع بنفسه؛ الجهة→المالك بإيصالها/قرارها؛ المالك→VADA بنسخة الإيصال أو نتيجة الإيداع. لا يكون VADA مرسلاً أو مودعاً أو ممثلاً.
 كل تسليم يسجل sender, recipient, timestamp, payload/document refs, missing items, acknowledgement/status. تبقى المسؤولية على صاحب الإجراء الخارجي؛ VADA يسجل التحضير والتسليم والدليل ولا ينتحل صفة المرسل أو الممثل.
 
 ### ح. الأدلة والسجل
-قائمة الإقفال؛ لقطات الدفاتر؛ كشوف البنك والمطابقات؛ سجل الفواتير والمخزون؛ مذكرات التسويات والمخصصات ومصادرها؛ إصدار القاعدة الضريبية؛ مراجعة المختص وموافقة المالك؛ حزمة التسليم؛ إيصال المالك ورقم/تاريخ الإيداع.
+قائمة الإقفال؛ لقطات الدفاتر؛ كشوف البنك والمطابقات؛ سجل الفواتير والمخزون؛ مذكرات التسويات والمخصصات ومصادرها؛ إصدار القاعدة الضريبية؛ أي مراجعة مهنية لازمة مع سبب انطباقها؛ اعتماد المالك؛ نسخة الحزمة التي سلمها VADA؛ دليل التسليم للمالك؛ إيصال/تأكيد الإيداع الذي استلمه المالك وقدمه، ورقم/تاريخ الإيداع. يجب ألا ينشئ VADA إيصالاً أو يوحي بإيداع لم يقع.
 تضاف لكل evidence: source/issuer, received_at, event_date, entity_id, document_version, checksum/reference, access_classification, uploader, reviewer, linked_event. تحفظ الأدلة السرية/المهنية بصلاحيات مقيدة وسجل وصول.
 
 ### ط. معايير اكتمال الرحلة
-الإقفال الداخلي معتمد ومؤرشف مع الاستثناءات؛ مسودة الضريبة مراجعة ومسلمة؛ حالة الإيداع لا تتغير إلى filed إلا بإثبات المالك؛ كل فروق الفترة إما مسواة أو موثقة ومصرح بها.
+الإقفال الداخلي معتمد ومؤرشف مع الاستثناءات؛ حزمة القوائم/الإقرار جاهزة ومسلمة للمالك؛ لا يُشترط محاسب أو محامٍ لمجرد أن المالك سيودع الوثيقة بنفسه؛ أي شرط مهني أو توقيع/تصديق لا يطلب إلا إذا ثبت حكم محدد منطبق؛ حالة الإيداع لا تتغير إلى filed إلا بإثبات خارجي قدمه المالك أو تحقق مستقل موثوق؛ كل فروق الفترة إما مسواة أو موثقة ومصرح بها. اكتمال VADA في هذه الرحلة هو تجهيز وتسليم الحزمة وتسجيل الدليل لاحقاً، وليس تنفيذ الإيداع.
 - لا إغلاق إذا بقي التزام حساس غير معتمد، أو دليل لازم مفقود، أو فرق غير مصنف، أو تسليم خارجي بلا إثبات.
 - يجوز إغلاق الجزء المستقل فقط إذا فصلت الروابط والأثر الجزئي ولم يخفِ ذلك حالة الجزء الآخر.
 
