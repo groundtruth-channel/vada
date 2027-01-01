@@ -164,3 +164,39 @@ The count discrepancy is not caused solely by the GitHub Markdown extraction: th
 
 This check verifies the original DOCX text structure and its REQ/function/branch strings. It is not a visual page-by-page audit of a source PDF, because the original V4.6 artifact inspected here is DOCX. The limitation is now narrowed: direct original-DOCX verification is complete for the counts and text records; recovery of missing function/branch descriptions still requires another verified source if one exists.
 
+
+
+## 12. Recovered V4 complete-trace reconciliation — 2027-01-01
+
+A further repository source was inspected: `docs/reference-recovery/2027-01-01/V5.10-B_V4_COMPLETE_TRACE.recovered.md`. It contains a 103-row individual REQ table and a two-way trace matrix. This is a recovered text extraction, not the original source bytes; it is useful as a consolidated trace artifact but does not replace the original V4.6 DOCX or R1 PDF.
+
+Direct parsing of the 103-row table confirms:
+- 103 distinct REQ rows;
+- 31 DOM references;
+- 103 SUB references, one per REQ row in this recovered table;
+- 32 distinct TST references;
+- function cells recorded as DOM-qualified labels/ranges, including combined labels such as `F3-F4`;
+- some AC cells contain more than one AC identifier, so raw cell-string counting must not be mistaken for the canonical AC identifier inventory.
+
+The recovered table therefore **does provide a row-level REQ→DOM/F/SUB/TST/AC cross-reference** that was not incorporated into the earlier summary of this audit. A consolidated, inspectable register has now been created:
+`docs/02-pre-implementation-journey/2027-01-01/VADA_REQ_TO_DOM_F_SUB_AC_TST_TRACE_RECONCILIATION_01.md`.
+
+### 12.1 Effect on the previous gap finding
+
+This discovery closes the narrower gap that no consolidated row-level trace source had been accounted for. It does **not** close the separate declared inventory discrepancy:
+- the original V4.6 DOCX declares 111 functions and 114 branches in aggregate;
+- its 103 REQ rows expose 105 distinct function identifiers and 103 distinct subfunction identifiers;
+- the recovered trace extraction repeats the REQ-level mappings but does not provide an independent named register for every declared F/SUB item;
+- combined function ranges are preserved as ranges and are not expanded into invented descriptions.
+
+Accordingly, the six function and eleven branch inventory differences remain unrecovered by name/description. They are not evidence, by themselves, of six or eleven absent business capabilities. No identifier or function description has been synthesized.
+
+### 12.2 Trace status
+
+- REQ→DOM/TST/AC/SUB row-level references: available in the recovered trace, with source-extraction provenance.
+- REQ→F references: available as labels/ranges, not as a complete independently named 111-function catalogue.
+- 24 vision domains→31 DOM: remains a provisional semantic crosswalk, not source-native.
+- DOM/F/SUB→standalone AC semantics and executable TST: still subject to the dedicated AC/TST audits.
+- REQ/AC/TST→14 complete journey cards and C01–C55: still incomplete.
+
+This addendum does not change owner decisions, baseline classifications, implementation status, or readiness. Execution remains 0/0/0.
