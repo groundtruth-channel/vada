@@ -168,3 +168,50 @@ This audit does not change the REQ/AC/TST baseline, approve any new feature, clo
 ## 11. Change log
 
 - 2027-01-01: Extracted all 37 AC identifiers and 104 REQ-to-AC linkage rows; identified semantic-definition and testability gaps, including the stale historical REQ-05-05 status in Section 43 relative to the latest owner decision in Section 45.
+
+
+## 12. Current-decision overlay and controlled corrections — 2027-01-01
+
+This addendum corrects the interpretation of derived AC material against the later owner decisions recorded in Master Specification Sections 32 and 45. It does not alter V4.6/R1 source text, identifiers, or historical labels.
+
+### 12.1 AC-01-01 and AC-17-01 — OPEN-01 is not pending
+
+The earlier Section 43 derived rows refer to REQ-01-06 as if the OPEN-01 threshold/window decision were still pending. That wording is stale. The current product decision is a rolling 90-day detection window, relationship-based aggregation across the defined economic/documentary dimensions, no general monetary threshold, no default financial delegation, and owner review of the affected portion when suspicion arises. AC-01-01 and AC-17-01 must reflect that current behavior. No new numeric threshold or automatic accusation may be inferred.
+
+### 12.2 AC-05-03 — separate payment evidence from period-close preparation
+
+The source linkage remains unchanged: AC-05-01 links REQ-05-01 and REQ-05-03; AC-05-03 links REQ-05-03 and REQ-05-05. The shared REQ-05-03 linkage must be treated as two distinct outcome dimensions, not duplicated as one undifferentiated pass condition:
+- payment status: a record is not marked paid without manually attached external payment evidence;
+- draft/provision/period-close preparation under REQ-05-05: this is a design-level approved conditional capability subject to qualified professional review where required and owner approval for final close/sensitive entries; no silent post-close alteration.
+
+The old Section 43 phrase that REQ-05-05 remains outside approval until a future owner decision is superseded by the later decision register. Preserve its historical source label, but do not use that stale label as current status. This overlay does not claim implementation or professional certification.
+
+### 12.3 AC-05-02 / TST-05B — fixed controls remain narrow
+
+The acceptance interpretation retains the three fixed controls evidenced by the source: freeze the affected record on suspicion, preserve the original, and prohibit automatic accounting reversal. Investigation notification, duration, and subsequent correction are governed by the current product decision and applicable professional/legal requirements; do not broaden the test into an invented universal investigation deadline.
+
+### 12.4 AC-13-02 — independent employee-exit outcome
+
+Keep AC-13-02 separate from AC-13-01. Its outcome concerns departure closure, open custody, access revocation, and visible owner-approved exception handling. It must not be merged into recruitment, attendance, payroll preparation, or training acceptance.
+
+### 12.5 AC-26-01 — source gap remains visible
+
+AC-26-01 remains linked to REQ-26-01..03 and TST-26. The source TST-26 card still lacks defined inputs, steps, expected result, evidence, and pass/fail conditions. The separately authored proposed completion remains a proposal and cannot be substituted for recovered source text or called approved/executed. AC-26-01 is therefore not yet fully testable.
+
+### 12.6 AC-31-01 — conditional applicability
+
+AC-31-01 must preserve conditional applicability: do not activate ESG functions for every company by default. Keep the source status of REQ-31-02 and REQ-31-03 as proposals and require a verified applicability basis before activation.
+
+### 12.7 Global interpretation rule
+
+For all 37 AC identifiers:
+- the identifier and source linkage inventory is complete at the structural level;
+- the Section 43 matrix is derived from REQ/TST records, not a source-native normative AC specification;
+- evidence placeholders such as “specified only” are not actual evidence artifacts;
+- compound criteria require each linked outcome to pass, with distinct subconditions where the linked REQs represent different behaviors;
+- explicit, derived, conditional, and unmapped links must remain distinguishable;
+- no criterion is considered executed, and the implementation/test count remains 0/0/0.
+
+### 12.8 Status after this addendum
+
+This addendum corrects stale interpretations and narrows special-case acceptance semantics. It does not complete all 37 standalone AC cards, does not close TST-26, does not resolve the 26/27 source editorial discrepancy, and does not change the execution-readiness gate.
