@@ -306,3 +306,27 @@ The next analysis must distinguish at least:
 It must test whether “final closure” can mean final for a defined purpose and scope, rather than an assertion that the underlying truth can never be revisited. It must also examine who can authorize each kind of closure, what evidence or external event is required, what residual obligations survive, and what later event reopens the matter.
 
 **Current status:** The distinction between factual resolution, ending active inquiry, and operational disposition is retained as an analytical finding. The legitimate grounds, authority, scope, and reversibility of final closure remain open. No technical design, implementation, or final policy is authorized.
+
+
+## 14. Integrated pre-implementation review — rounds 03 and 04 (2027-01-01)
+
+**Status:** The third-round reconciliation was carried out against the available GitHub evidence; the fourth round was used to reconcile source chronology, requirement taxonomies, AC/TST distinctions, and the pre-build versus post-build approval sequence. The readiness gate remains **NOT READY**.
+
+Primary record:
+`docs/02-pre-implementation-journey/2027-01-01/VADA_PRE_IMPLEMENTATION_ROUND_03_AND_04_RECONCILIATION_01.md`
+
+Verified results:
+- The extracted V4.6 and R1 texts contain matching identifier sets: 103 REQ, 37 AC, and 32 TST. This is identifier equality, not semantic or execution proof.
+- The current REQ-103 table contains 103 rows classified 33 BASE / 22 COND / 4 OWNER / 41 PROPOSED / 3 EXT. This taxonomy is distinct from V4.6's literal source tags and must not be conflated with them.
+- The 58-axis matrix is present and individually classified; this does not mean all 58 axes are closed.
+- The 111-function / 114-branch source counts remain incompletely linked: 105 F identifiers and 103 SUB identifiers appear in REQ rows.
+- AC definitions, TST-26, the 26/27 editorial discrepancy, test fixtures, 14 journey cards, and C01–C55 case-level traceability remain incomplete.
+- Later delegated product decisions in the master specification supersede earlier chronological status tables for OPEN-01..04, REQ-05-05, AP-PRO, and CTL-01/02; their remaining conditions are preserved.
+- A sequencing conflict was reconciled: test execution belongs after an implementation exists; pre-build owner approval requires complete test specifications and readiness to execute, not executed tests on a nonexistent product.
+- Axes 1–36 are the current pre-build specification/readiness scope. Axes 37–58 remain later implementation, release, and operations gates.
+
+Current gate:
+- Final owner approval: not issued.
+- Implementation authorization: not issued.
+- Execution / passed / failed: 0 / 0 / 0.
+- No code, database, APK, or external system was changed by this review.
