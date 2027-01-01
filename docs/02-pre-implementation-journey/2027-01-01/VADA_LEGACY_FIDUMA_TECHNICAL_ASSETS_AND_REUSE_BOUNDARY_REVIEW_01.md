@@ -179,3 +179,39 @@ The binary originals were not modified. The ZIPs and SQL were materialized into 
 ## 12. Change log
 
 - 2027-01-01: Inventoried and classified legacy Fiduma/VADA assets; inspected both starter ZIPs and the standalone department-protection SQL; statically reviewed the auth/schema foundation; recorded the what-runs temporal inconsistency and reuse boundary.
+
+
+---
+
+## 13. Additional traceability and OPEN-01 review assets found during revalidation
+
+Two additional review/extraction assets were examined and must be retained in the source history:
+
+### 13.1 `Document sans titre.pdf` — Library, created 2027-01-01
+
+- 35-page derived extraction, approximately 2,216 extracted text lines.
+- Contains TST→REQ→AC→DOM linkage, 37 AC inventory, reverse 103-REQ matrix and H/W/P/R reference categories.
+- It is a secondary extraction from V4.6/R1/V5.10-B material, not an original source specification and not an owner decision.
+- Its traceability counts corroborate the current audits: 37 AC IDs, 32 TST identifiers, 103 REQ IDs, with a 104-link forward matrix because REQ-05-03 appears under two ACs.
+- It records H=8, W=21, P=3, R=0, while explicitly warning that H/W/P/R are undefined reference categories and do not mean implementation status, completeness or pass/fail.
+
+### 13.2 OPEN-01 comprehensive review PDF and extracted text
+
+Repository assets:
+- Root PDF: `مراجعة شاملة لمسألة OPEN-01.pdf` (filename includes a leading space in the repository path).
+- Extracted text: `docs/reference-recovery/2027-01-01/extracted/VADA_OPEN_01_COMPREHENSIVE_REVIEW_EXTRACTED.md`.
+
+The review contains:
+- cross-version history and source inventory;
+- four related test cards TST-01, TST-17, TST-16 and TST-23;
+- the two literal OPEN-01 source tags REQ-01-06 and REQ-17-02;
+- TST-16 and TST-23 as conditional/adjacent authority dependencies, not literal OPEN-01 tags;
+- 19 additional cross-domain REQs;
+- a 15-dimension operating analysis;
+- four alternative control models and an analytical recommendation;
+- a list of owner decisions and external-validation questions.
+
+The report itself states that its recommendations await owner decision. The user's later explicit delegation to resolve OPEN-01 is reflected in the current master Section 45 and the subsequent scope reconciliation:
+`VADA_OPEN_01_SCOPE_AND_DEPENDENCY_RECONCILIATION_02.md`.
+The original review and its historical request for owner decision remain preserved; they are not rewritten as if the user had made those choices in the original source.
+
