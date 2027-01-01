@@ -131,3 +131,24 @@ This is a card inventory and specification completeness audit. It is not a QA pa
 ## 11. Change log
 
 - 2027-01-01: Counted 32 TST cards, confirmed the 26/27 Section 2.2 discrepancy, isolated the TST-26 source gap, and reviewed the substantive TST-05B controls.
+
+
+---
+
+## 12. Supplementary derived extraction: H/W/P/R reference categories
+
+A 35-page Library file named `Document sans titre.pdf` (created 2027-01-01) contains a supplementary extraction of the V4.6/R1 traceability material. It is a derived extraction, not an original V4.6/R1 source file and not an owner decision.
+
+It reports the following distribution across the 32 historical test identifiers:
+
+| Reference category | Count | TST identifiers |
+|---|---:|---|
+| H | 8 | TST-02, TST-05, TST-05B, TST-09, TST-13, TST-19, TST-26, TST-30 |
+| W | 21 | TST-01, TST-03, TST-04, TST-06, TST-07, TST-08, TST-10, TST-11, TST-12, TST-14, TST-15, TST-16, TST-17, TST-18, TST-22, TST-23, TST-25, TST-27, TST-28, TST-29, TST-31 |
+| P | 3 | TST-20, TST-21, TST-24 |
+| R | 0 | None |
+
+**Source limitation:** the extraction explicitly says the V4.6/R1/V5.10-B materials do not provide an expanded textual definition of H/W/P/R. It warns that these letters do not replace the BASE/COND/OWNER/PROPOSED/EXT requirement classifications and do not describe implementation state, specification completeness, or pass/fail.
+
+Accordingly, this audit preserves the H/W/P/R distribution as a reference classification only. It does not interpret the letters, change any TST status, or infer readiness. TST-26 remains a descriptive gap despite appearing in the H category.
+
