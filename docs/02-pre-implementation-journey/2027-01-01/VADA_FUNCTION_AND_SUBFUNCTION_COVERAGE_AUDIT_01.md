@@ -139,3 +139,28 @@ The owner decision on REQ-05-05 is recorded separately in the current master spe
 ## 10. Change log
 
 - 2027-01-01: Parsed the 103 REQ rows by their primary DOM and function/branch column. Confirmed 105 F IDs and 103 SUB IDs against the declared 111 functions and 114 branches. Identified six absent F identifier slots and eleven per-DOM branch-count gaps without inventing missing names or SUB identifiers.
+
+
+## 11. Direct verification against the original V4.6 DOCX — 2027-01-01
+
+The original Library file `vada.docx` was directly inspected, not only its GitHub text extraction.
+
+- File size: 40,315 bytes.
+- SHA-256: `ff12071065056e4f1e18f63857959576e6ff8c7a3260475c080bac100c562aed`.
+- Structure: 175 non-empty paragraphs; no Word tables.
+- Directly counted: 103 REQ paragraphs and one consolidated textual DOM inventory line covering DOM-01..DOM-31.
+- The consolidated inventory declares 111 functions and 114 branches in total.
+- Re-parsing the function/branch cells in the 103 REQ paragraphs yields 105 distinct F identifiers and 103 distinct SUB identifiers, matching the prior extraction-based count.
+
+### 11.1 What this direct check settles
+
+The count discrepancy is not caused solely by the GitHub Markdown extraction: the same 111/114 declared inventory and the same 103 REQ-linked SUB / 105 REQ-linked F identifiers are present in the original DOCX structure. The original DOCX provides aggregate per-DOM counts but does not provide a separate named, independently described register for all 111 functions and 114 branches. Therefore:
+- the six missing F slots remain unnamed and unrecovered;
+- the eleven per-DOM SUB count gaps remain unnamed and unrecovered;
+- these are confirmed traceability/inventory gaps in the available V4.6 source representation, not proof by themselves that eleven or six business capabilities are absent;
+- no missing F or SUB name/identifier may be synthesized from numbering patterns.
+
+### 11.2 Provenance and remaining limitation
+
+This check verifies the original DOCX text structure and its REQ/function/branch strings. It is not a visual page-by-page audit of a source PDF, because the original V4.6 artifact inspected here is DOCX. The limitation is now narrowed: direct original-DOCX verification is complete for the counts and text records; recovery of missing function/branch descriptions still requires another verified source if one exists.
+
