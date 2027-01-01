@@ -142,3 +142,15 @@ This reconciliation is not a signed legal opinion or a verified professional eng
 The supplied assessment is useful as a professional input, but it is **not adopted verbatim**. Its sound controls are retained; overbroad restrictions are narrowed; and the company-side mandatory-engagement issue under Law 127-12 is explicitly preserved for application to VADA customers.
 
 No test execution or implementation status changes.
+
+## 9. Confirmed provenance correction — 1 January 2027
+
+The user confirmed that the supplied text was **AI-generated**. It was not authored as a verified professional opinion by a Moroccan chartered accountant or registered accounting professional.
+
+Consequences:
+- Classify the text as AI-generated analytical material, not as a documented professional opinion or verified expert input.
+- Do not refer to it in VADA records, product language or decisions as an accountant's professional opinion merely because its supplied heading used that description.
+- Retain only those substantive observations that have been independently checked against applicable legislation and official sources. Agreement with an individual observation does not authenticate the source or confer professional status on it.
+- This provenance correction does not itself alter the legal reconciliation or product decisions already recorded; it corrects only the source classification and evidentiary weight.
+
+**Status:** Source provenance confirmed by the user. No professional name or registration number is required or sought.
