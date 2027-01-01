@@ -139,3 +139,25 @@ The current journey matrix's REQ/AC/TST links remain derived candidates unless t
 
 All 14 source journey names and DOM sequences are inventoried. None is yet a complete executable journey card: trigger/entry conditions, actor/entity, state transitions, handoffs, normal and exception paths, authority, retries/idempotency/concurrency, evidence retention, completion/reconciliation, AC/TST fixtures and sector applicability remain to be specified and verified. This is a specification gap, not an execution failure. No journey is claimed executed.
 
+
+
+
+## 12. Functional catalogue R2 links — formerly missing slots populated
+
+The consolidated functional catalogue now includes all 111 function slots and 114 subfunction slots. The 17 formerly unrecovered slots have derived descriptions and candidate trace links in Section 15 of:
+`VADA_FUNCTIONAL_CATALOGUE_31_DOM_111_FUNCTIONS_114_SUBFUNCTIONS_RECONSTRUCTED_01.md`.
+
+Journey-related additions:
+- J01 P2P: DOM-17/F1 and SUB-17.1.1 request intake; DOM-06/F3 and SUB-06.3.1 bank movement matching.
+- J02 O2C: DOM-08/F1 credit exposure; DOM-16/SUB-16.2.1 customer qualification/offer negotiation.
+- J03 investment: DOM-08/F1, DOM-12/F1 and SUB-12.1.1 only when IP rights are part of the investment; DOM-17/F1 procurement request; DOM-26/SUB-26.4.1 risk remediation.
+- J04 tenders: DOM-04/SUB-04.3.1 submission-proof tracking; DOM-06/F3 and SUB-06.3.1 guarantee/cash movement evidence where relevant; DOM-08/F1 credit/funding exposure; DOM-16/SUB-16.2.1 bid/offer negotiation; DOM-17 procurement request.
+- J05 import: DOM-09/SUB-09.3.1 contract obligations and DOM-17 procurement request where applicable.
+- J06 safety incident and J11 insurance claim: DOM-14/SUB-14.3.1 prevention and corrective actions.
+- J07 employee lifecycle: DOM-09/SUB-09.3.1 only for employment/contract obligations.
+- J08 legal dispute: DOM-11/F1 and SUB-11.1.1 intake; DOM-09/SUB-09.3.1 contract obligations; DOM-12 IP register only if the dispute concerns an IP right.
+- J09 correction/late document: DOM-11/SUB-11.1.1 only if the late evidence opens a dispute; DOM-26/SUB-26.4.1 for remediation follow-up.
+- J12 intercompany: DOM-03/SUB-03.4.1 only where a documented change to partnership structure is involved; not a general intercompany enablement.
+- J14 periodic/tax close: DOM-07/F1 and SUB-07.1.1; DOM-06/F3 and SUB-06.3.1 for supported bank reconciliation.
+
+These are candidate links derived from shared DOM sequence and requirement semantics, not source-native end-to-end maps. J10/J13 have no newly added direct function/subfunction from the 17 slots. All 14 journey cards still require complete triggers, actors, entities, states, handoffs, exceptions, retries/idempotency, authorization, evidence, completion and fixtures. TST links remain domain-level candidates, not proof of journey test coverage.
