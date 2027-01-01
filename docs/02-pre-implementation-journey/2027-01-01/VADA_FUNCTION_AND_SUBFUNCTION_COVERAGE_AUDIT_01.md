@@ -252,3 +252,17 @@ The catalogue does not claim that derived titles are source-native names, does n
 **What this closes:** the previous absence of a single detailed 31/111/114 working catalogue and the omission of row-level F/SUB/REQ/AC/TST trace consolidation from one artefact.
 
 **What remains open:** the six and eleven source-name/description gaps cannot be truthfully recovered from the available sources; full normative standalone AC cards, complete test cards/fixtures, complete journey cards, C01–C55 trace/fixtures, 58-axis evidence, professional/external validation and owner approval remain outstanding. This catalogue is a derived specification proposal, not owner approval and not execution evidence. Test execution remains 0/0/0.
+
+
+
+## 16. Reconciliation after catalogue R2 — 2027-01-01
+
+The six previously unlinked function slots and eleven previously unlinked subfunction slots have now been populated in the consolidated catalogue Section 15 as **DERIVED-PROPOSED** reconstructions. The catalogue now accounts for all 111 function slots and 114 subfunction slots, with an explicit row for each of the 17 formerly unrecovered slots.
+
+Resolved slots:
+- Functions: DOM-06/F3, DOM-07/F1, DOM-08/F1, DOM-11/F1, DOM-12/F1, DOM-17/F1.
+- Subfunctions: DOM-03/SUB-03.4.1, DOM-04/SUB-04.3.1, DOM-06/SUB-06.3.1, DOM-07/SUB-07.1.1, DOM-09/SUB-09.3.1, DOM-11/SUB-11.1.1, DOM-12/SUB-12.1.1, DOM-14/SUB-14.3.1, DOM-16/SUB-16.2.1, DOM-17/SUB-17.1.1, DOM-26/SUB-26.4.1.
+
+Each slot now has a name, purpose, scope, triggers/inputs, validation/processing, outputs, states, permissions, exceptions and trace links to the relevant existing REQ/AC/TST/journeys. Candidate links are labelled as such; they do not falsely imply source-native trace or full test coverage. No new REQ/AC/TST identifiers were created and no owner decisions were reopened.
+
+**Interpretation:** this closes the functional catalogue authoring and slot-level traceability task as a derived working specification. It does not recover the lost historical wording of V4.6, and does not convert proposed reconstructions into owner-approved baseline functionality. The 37 AC semantic audit, 32 TST card completeness (including TST-26), full journey cards, C01–C55 evidence and execution remain in their separate workstreams.
