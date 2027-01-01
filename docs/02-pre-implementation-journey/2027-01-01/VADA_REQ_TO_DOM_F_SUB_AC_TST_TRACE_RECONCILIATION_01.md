@@ -26,7 +26,7 @@ The recovered trace is a derived text extraction, not the original file bytes. I
 | Distinct DOM-qualified function labels/ranges | 99 | 99 labels/ranges; not the declared 111 independently named functions |
 | Distinct SUB identifiers | 103 | Row-level SUB references |
 | Distinct TST identifiers | 32 | Includes TST-26 |
-| Distinct AC strings in this recovered table | 38 | Requires normalization against the canonical 37-AC inventory; do not treat this raw count as the canonical AC count |
+| Distinct AC identifiers after token normalization | 37 | Matches the canonical 37-AC inventory; one table cell contains two AC identifiers |
 
 ### 3.1 Function/subfunction interpretation
 
