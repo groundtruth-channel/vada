@@ -350,3 +350,14 @@ The user supplied Gemini's targeted search report for the full original names/de
 **Operational consequence:** no request is made for the user to re-upload or reconstruct the catalogue now. Any later source candidate must be verified by file identity/version and reconciled against per-DOM counts and exact entries before changing the baseline. No F/SUB entries are invented; no owner decision or historical baseline is changed.
 
 **Gate effect:** source search evidence is now recorded; catalogue recovery remains incomplete. Readiness remains **NOT READY FOR IMPLEMENTATION**; execution remains 0/0/0.
+
+
+## 16. Root-cause finding — why the 111/114 item-level catalogue was never complete in V4.6 (2027-01-01)
+
+The original V4.6 source itself disclosed the limitation. Its scope note says full-length presentation of 103 REQs, 32 tests, 31 branch cycles and 14 journeys exceeded safe text-coherence limits; Chapter Three therefore contains aggregate per-domain function/branch counts and a generic branch-cycle pattern, not an independently described record for every one of the 111 functions and 114 subfunctions. The final V4.6 verdict explicitly states that the document is incomplete and not ready, with the principal remaining gap being the unabridged independent line-by-line expansion of every subfunction across the 31 domains. Evidence: `docs/reference-recovery/2027-01-01/extracted/VADA_V4.6_EXTRACTED.md`, lines 12 and 171–199; `docs/reference-recovery/2027-01-01/VADA_V4_6_SOURCE_DOCUMENT_REVIEW_01.md`.
+
+**Root cause:** a deliberate source-authoring compression/omission was not converted into a separately tracked required deliverable and closure gate. Later reconciliation compounded this by treating the aggregate counts and REQ-level crosswalk as if they could stand in for a complete item-level catalogue. This is a documentation-completeness governance failure, not evidence that 17 named business capabilities were deleted or that a full catalogue existed and was lost.
+
+**Count correction:** 114 is the source-backed branch total. The prior 115 was corrected in commit `bc43122756661dd21c3068830e6e67ce9b1962b7`; Gemini's contextual 115 has no source-native support and must remain superseded.
+
+The controlled repair and preventive controls are specified in `VADA_FUNCTION_SUBFUNCTION_DOCUMENTATION_ROOT_CAUSE_AND_CORRECTIVE_ACTION_01.md`. The item-level catalogue itself is still to be authored; this finding does not falsely mark it complete. Overall readiness remains NOT READY FOR IMPLEMENTATION, execution 0/0/0.
