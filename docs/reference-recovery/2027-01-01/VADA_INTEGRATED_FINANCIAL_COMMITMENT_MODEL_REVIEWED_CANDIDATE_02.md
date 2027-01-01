@@ -637,3 +637,94 @@ This register consolidates the genuine unresolved decisions in one place. It doe
 
 **Approval handling:** a decision may be explicitly deferred only if the affected feature is clearly marked unavailable/disabled or safely bounded at launch, and the deferral does not leave a contradictory or unsafe behavior. A blank parameter must never be treated as zero, unlimited, default, or implicitly approved. Professional questions must be answered by an appropriately qualified Moroccan professional; the owner is not asked to make a professional accounting/legal determination.
 
+
+
+---
+
+## 20. Independent desk-based coherence review and current decision reconciliation — 2027-01-01
+
+**Status:** Analytical review of Candidate 02. It does not convert C01–C55 into executable tests, does not approve accounting policy, and does not claim implementation.
+
+### 20.1 Current owner-decision status takes precedence over the historical Section 19 table
+
+Section 19 is retained as a historical candidate-stage decision register. The latest owner-decision register in the master specification, Section 45, is the current status record for product decisions. Therefore, the earlier wording in Section 19 that OPEN-01..04 and REQ-05-05 remain undecided must not be used as the current status without reading Section 45.
+
+The latest product-level positions are:
+- OPEN-01: product detection/aggregation/review approach decided, including the 90-day rolling detection window and the company-specific delegation configuration boundary.
+- OPEN-02: suspicion case, preservation of original evidence, scoped hold, notification to authorized actors, no definitive accusation, no automatic reversal, and subsequent linked correction under the approved review/approval path decided at product level.
+- OPEN-03: compensating-control path decided; VADA must not claim independent audit where none exists and must not represent compensating controls as a substitute for a legally required professional.
+- OPEN-04: Morocco selected as first launch country; this does not mean every sector, company type, tax, employment, customs or data-processing rule has been validated for launch.
+- REQ-05-05: design-level treatment recorded in the master specification; it does not create professional certification or automatic journal posting.
+- AP-PRO: product boundary decided; professional identities, credentials, service scope and engagement mechanics remain conditional.
+- CTL-02: selected as the operational identifier while CTL-01 remains preserved historically; intercompany activation remains conditional.
+
+The exact current decision wording and limitations are in:
+`docs/FINAL/VADA_MASTER_PRODUCT_SPECIFICATION_OWNER_APPROVAL_EDITION_1.0_2027-01-01.md`, Section 45.
+
+### 20.2 Registry and arithmetic checks
+
+A direct source read confirms that Candidate 02 contains all 55 distinct identifiers C01–C55 in its case registry. The document separates C01–C30, C31–C45 and C46–C55, and separately expands C31–C55 with preconditions, event sequences, expected behavior, evidence and prohibited outcomes.
+
+The eight desk replays in Section 18.2 were recalculated under their stated same-currency/no-tax assumptions:
+
+| Replay | Recalculation | Desk result |
+|---|---|---|
+| R1 | UP = 100 − 0 − 40 = 60; AP = 40 − 0 − 15 = 25; UBI = 40 − 40 = 0 | Arithmetic consistent |
+| R2 | ADV = 20 − 20 = 0; invoice settlement = 20 advance application + 20 direct cash = 40; AP = 40 − 40 = 0; UP = 100 − 40 = 60 | Consistent only if advance application is a non-cash reclassification and is counted once |
+| R3 | UP = 100 − 30 − 20 = 50 | Consistent when cancellation is in X only; counting it again in C would double-subtract |
+| R4 | P_net = 70 − 10 = 60; UP = 100 − 60 = 40 | Consistent under the explicit replacement/performance-restoration assumption |
+| R5 | Price-reduction/refund remedy is not a replacement-performance reversal | Correctly held for clause-specific calculation |
+| R6 | Invoice A AP = 60 − 50 = 10; invoice B AP = 40 − 20 = 20; allocations = 70 | Arithmetic consistent |
+| R7 | Original payment 70 and later reversal 15 remain separate linked events; reversal is not assigned to an invoice by guess | Correctly held as an exception; settlement display semantics need further specification (see 20.3) |
+| R8 | Day-25 binding scope remains 100; accepted performance known by Day 25 remains 20; restated accepted performance using later verified evidence is 35; future-effective +30 amendment does not apply on Day 25 | Temporal distinction is consistent |
+
+These are manual/desk calculations over illustrative values. They are not database, software, concurrency, or accounting execution tests.
+
+### 20.3 Additional specification gaps found
+
+1. **Unallocated bank reversal and settlement status.** The model correctly retains the original payment and does not guess which invoice a later bank reversal affects. It must additionally define the group-level settlement state while a reversal remains unallocated. A payment group with an unresolved reversal should visibly carry a reversal/settlement exception; an invoice must not be presented as unconditionally and finally settled if the only supporting payment is subject to a known unresolved reversal. The exact allocation to invoices remains evidence/authority controlled.
+2. **Gross payment conservation versus net bank movement.** The equation in Section 6 is a gross positive-payment allocation conservation equation. It should be explicitly labelled as such and paired with a separate net bank movement/reconciliation equation that records reversals, chargebacks, fees and other negative/positive bank events as distinct linked movements. Do not force a reversal into the original payment allocation equation.
+3. **Inventory movement grain.** The availability equation is explicitly conceptual. Before implementation it needs a typed movement ledger with legal owner/entity, location, lot/serial where relevant, item, unit, quantity, movement type, quality/inspection state, source evidence, event/record times, reservation/issue identity and approval. Define whether accepted_returns are excluded from accepted_stock before adding them, to prevent double counting.
+4. **Valuation basis of UBI and UP.** UBI and UP are monetary measures only when their inputs share the same approved valuation basis, tax treatment, currency and allocation grain. Quantity-only receipts or variable-price services must not be converted to money by an invented price.
+5. **Invoice component conservation.** The invoice equation needs explicit typed components for gross/net, VAT, withholding, freight, discount, retention, fees and rounding. Each component must have a documented allocation basis and cannot be allocated twice.
+6. **Bank settlement status and payment reversal.** Distinguish bank cash movement, payment allocation to invoice, application of advance, reversal/chargeback, refund, and invoice settlement status. These are separate events and views.
+7. **Period-close dependency.** C45 and late documents must not automatically post a journal or rewrite a closed period. The current REQ-05-05 design decision and any accounting policy must be applied through a versioned, reviewed, owner-authorized workflow.
+8. **Per-case traceability.** No complete explicit C01–C55 to REQ/AC/TST source matrix has been found. Each relationship must be tagged as (a) explicit source link, (b) analytically derived candidate link, or (c) unmapped. Candidate links must not be represented as approved baseline traceability.
+9. **Test fixtures.** Every case needs fixed fixture data, actor/role/authority, rule and FX/tax version, before/after state vector, allocation graph, evidence IDs, concurrency/idempotency assertions where relevant, and reproducible pass/fail criteria before it can become an executable test.
+10. **Coverage boundary.** C01–C55 focus on procurement, contractual commitment, performance, inventory, invoices, treasury and corrections. They do not prove complete coverage of all 24 vision domains, all 31 DOMs, or all 14 end-to-end journeys.
+
+### 20.4 Coherence findings
+
+The following design controls are internally coherent at specification level:
+- separate internal authorization, binding commitment, performance, inventory, invoice claim, validated payable and bank settlement;
+- preserve original documents/events and append corrections rather than destructively overwrite;
+- separate event time, recorded time, effective time, document date, acceptance date and settlement date;
+- use typed allocations with explicit remainders and conservation checks;
+- do not count request, PO, receipt, invoice, credit and payment as additive commitments;
+- do not treat an invoice as receipt or payment;
+- do not treat an advance as performance or a second cash receipt when applied to an invoice;
+- preserve legal-entity boundaries and prohibit implicit cross-entity netting;
+- block incompatible currencies/units/valuation bases until an approved conversion or basis exists;
+- preserve as-known and restated historical views separately;
+- treat similarity as a duplicate candidate, not an accepted match;
+- scope holds to the affected unsafe record/action rather than freezing unrelated activity without a rule;
+- distinguish a suspected anomaly from a finding of fraud.
+
+These are specification-level findings only. They do not establish that the database or application implements them.
+
+### 20.5 Required next closure work for the financial model
+
+1. Add the separate net bank movement/reversal vector and define group-level settlement display while reversals are unresolved.
+2. Define inventory movement/availability at item-location-lot/unit and ownership grain.
+3. Define invoice component allocation and valuation bases, including tax/retention/fees/rounding.
+4. Build the per-case C01–C55 traceability register with explicit/derived/unmapped status.
+5. Build executable test fixtures and expected state/balance deltas for each case without adding them to the historical 32-test baseline by implication.
+6. Map the financial model to the 14 journeys and all relevant DOM/F/SUB/REQ/AC/TST records.
+7. Apply the latest owner decisions in Master Specification Section 45 and the Morocco legal perimeter review in Master Specification Section 46; do not use older candidate wording as the latest decision status.
+
+### 20.6 Current judgment
+
+**Candidate 02 is a materially coherent analytical model with 55 distinct case designs and consistent illustrative arithmetic for R1–R6 and R8. R7 is safely held but its unresolved-reversal settlement display requires explicit completion.** The model is not yet a complete case-by-case traceable or executable test specification, and it is not a verified accounting implementation or professional accounting policy.
+
+No source REQ/AC/TST baseline is changed by this review. C01–C55 remain analytical cases; the historical 32 TST baseline remains separate. Execution remains 0 implemented / 0 passed / 0 failed.
+
