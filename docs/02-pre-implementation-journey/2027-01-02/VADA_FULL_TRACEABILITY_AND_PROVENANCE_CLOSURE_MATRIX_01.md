@@ -695,3 +695,269 @@ J12 تبقى رحلة مشروطة: لا توجد لها حزمة REQ/AC كام�
 - لكل خانة F/SUB حالة C: رابط مرشح إلى حالة واحدة أو أكثر، أو N/A موضح بنطاق المصفوفة في §15. 91 خانة لها روابط C مرشحة؛ 134 خانة لا تدخل في نطاق الحالات الحالية.
 - كل 103 REQ لها DOM/F/SUB/AC/TST ومصدر سطر؛ كل 37 AC و32 TST و14 J و55 C و58 محوراً لها سجل مستقل في الملفات المتخصصة.
 - هذا يثبت اكتمال **جرد التتبع مع dispositions**، ولا يثبت أن جميع الروابط مصدرية أو معتمدة، ولا أن كل الوظائف تحتاج رحلة أو حالة C.
+
+
+## 17. مصفوفة قرار MVP التفصيلية — 225 وظيفة/فرع
+
+**الحالة:** DERIVED-DELEGATED PROPOSAL — أعدت هذه المصفوفة لتطبيق قرار OWN-01 والحسم التشغيلي §74 على كل خانة من الخانات الـ225. ليست اعتماد مالك نهائياً، ولا ترفع الوظائف المشتقة R2 إلى مصدرية. وهي أساس حزمة OWN-06، لا مبرر لتوسيع النطاق أثناء البرمجة.
+
+**قواعد القراءة:**
+- **INCLUDE:** تدخل في MVP وفق حدود الوظيفة الأصلية والضوابط المعتمدة.
+- **CONDITIONAL:** تدخل فقط بالنطاق المقيد المذكور أدناه، وتظل غير مفعلة حتى تحقق شرطها الوظيفي/المهني الخاص.
+- **DEFER:** لا تدخل في MVP؛ تحفظ معرفاتها وروابطها لتطوير لاحق.
+- تنطبق الحالة على F/SUB المحددة؛ لا يعني إدراج وظيفة أن كل مخرجها أو إجراء خارجي تابع لها مسموح.
+
+### 17.1 ملخص العدد
+
+| الحالة | عدد خانات F/SUB |
+|---|---:|
+| INCLUDE | 89 |
+| CONDITIONAL | 8 |
+| DEFER | 128 |
+| **المجموع** | **225** |
+
+### 17.2 حدود الحالات المشروطة
+
+1. **DOM-01/F1 وفروعها:** لا تدخل إدارة استراتيجية وموازنات تفصيلية؛ يقتصر MVP على تسجيل الأهداف/المبادرات والربط بالمهام والتقارير عند الحاجة.
+2. **DOM-05/F5 وفرعها:** يقتصر على إعداد المخصصات والمسودات وسجل الفترة؛ لا إقفال محاسبي مهني أو ترحيل نهائي أو شهادة.
+3. **DOM-07 بكامل وظائفه وفروعه:** تجميع المستندات والبيانات وإعداد مسودات ومراجعة الاكتمال وتجهيز ملف وتسليمه للمالك فقط؛ لا تقديم/إيداع/إرسال حكومي ولا رأي ضريبي مهني.
+4. **DOM-13/F3 وفرعها:** مسودة أجور داخلية مبنية على مدخلات موثقة فقط؛ لا اعتماد أجور نهائي ولا تحويل/صرف ولا إيداع اجتماعي/ضريبي. DOM-13/F4 وفروع التدريب وتقييم الأداء مؤجلة.
+5. **DOM-26/F3–F4 وفروعها:** ضوابط تعويضية وسجل اعتماد مالك مباشر؛ لا ادعاء وجود تدقيق مستقل إذا لم يوجد مدقق مستقل فعلاً، ولا شهادة تدقيق خارجي.
+
+### 17.3 القائمة التفصيلية لكل خانة
+
+| DOM | النوع | المعرف | MVP disposition |
+|---|---|---|---|
+| DOM-01 | F | F1 | INCLUDE |
+| DOM-01 | F | F2 | INCLUDE |
+| DOM-01 | F | F3 | INCLUDE |
+| DOM-01 | F | F4 | INCLUDE |
+| DOM-01 | SUB | SUB-01.1.1 | INCLUDE |
+| DOM-01 | SUB | SUB-01.1.2 | INCLUDE |
+| DOM-01 | SUB | SUB-01.2.1 | INCLUDE |
+| DOM-01 | SUB | SUB-01.2.2 | INCLUDE |
+| DOM-01 | SUB | SUB-01.3.1 | INCLUDE |
+| DOM-01 | SUB | SUB-01.3.2 | INCLUDE |
+| DOM-01 | SUB | SUB-01.4.1 | INCLUDE |
+| DOM-02 | F | F1 | DEFER |
+| DOM-02 | F | F2 | DEFER |
+| DOM-02 | F | F3 | DEFER |
+| DOM-02 | F | F4 | DEFER |
+| DOM-02 | SUB | SUB-02.1.1 | DEFER |
+| DOM-02 | SUB | SUB-02.2.1 | DEFER |
+| DOM-02 | SUB | SUB-02.3.1 | DEFER |
+| DOM-02 | SUB | SUB-02.4.1 | DEFER |
+| DOM-03 | F | F1 | DEFER |
+| DOM-03 | F | F2 | DEFER |
+| DOM-03 | F | F3 | DEFER |
+| DOM-03 | F | F4 | DEFER |
+| DOM-03 | SUB | SUB-03.1.1 | DEFER |
+| DOM-03 | SUB | SUB-03.2.1 | DEFER |
+| DOM-03 | SUB | SUB-03.3.1 | DEFER |
+| DOM-04 | F | F1 | DEFER |
+| DOM-04 | F | F2 | DEFER |
+| DOM-04 | F | F3 | DEFER |
+| DOM-04 | F | F4 | DEFER |
+| DOM-04 | SUB | SUB-04.1.1 | DEFER |
+| DOM-04 | SUB | SUB-04.2.1 | DEFER |
+| DOM-04 | SUB | SUB-04.4.1 | DEFER |
+| DOM-05 | F | F1 | INCLUDE |
+| DOM-05 | F | F2 | INCLUDE |
+| DOM-05 | F | F3 | INCLUDE |
+| DOM-05 | F | F4 | INCLUDE |
+| DOM-05 | F | F5 | INCLUDE |
+| DOM-05 | SUB | SUB-05.1.1 | INCLUDE |
+| DOM-05 | SUB | SUB-05.2.1 | INCLUDE |
+| DOM-05 | SUB | SUB-05.3.1 | INCLUDE |
+| DOM-05 | SUB | SUB-05.4.1 | INCLUDE |
+| DOM-05 | SUB | SUB-05.5.1 | INCLUDE |
+| DOM-06 | F | F1 | INCLUDE |
+| DOM-06 | F | F2 | INCLUDE |
+| DOM-06 | F | F4 | INCLUDE |
+| DOM-06 | SUB | SUB-06.1.1 | INCLUDE |
+| DOM-06 | SUB | SUB-06.2.1 | INCLUDE |
+| DOM-06 | SUB | SUB-06.4.1 | INCLUDE |
+| DOM-07 | F | F2 | CONDITIONAL |
+| DOM-07 | F | F3 | CONDITIONAL |
+| DOM-07 | F | F4 | CONDITIONAL |
+| DOM-07 | SUB | SUB-07.2.1 | CONDITIONAL |
+| DOM-07 | SUB | SUB-07.3.1 | CONDITIONAL |
+| DOM-07 | SUB | SUB-07.4.1 | CONDITIONAL |
+| DOM-08 | F | F2 | DEFER |
+| DOM-08 | F | F3 | DEFER |
+| DOM-08 | SUB | SUB-08.2.1 | DEFER |
+| DOM-08 | SUB | SUB-08.2.2 | DEFER |
+| DOM-08 | SUB | SUB-08.3.1 | DEFER |
+| DOM-09 | F | F1 | INCLUDE |
+| DOM-09 | F | F2 | INCLUDE |
+| DOM-09 | F | F3 | INCLUDE |
+| DOM-09 | F | F4 | INCLUDE |
+| DOM-09 | SUB | SUB-09.1.1 | INCLUDE |
+| DOM-09 | SUB | SUB-09.2.1 | INCLUDE |
+| DOM-09 | SUB | SUB-09.4.1 | INCLUDE |
+| DOM-10 | F | F1 | DEFER |
+| DOM-10 | F | F2 | DEFER |
+| DOM-10 | F | F3 | DEFER |
+| DOM-10 | SUB | SUB-10.1.1 | DEFER |
+| DOM-10 | SUB | SUB-10.2.1 | DEFER |
+| DOM-10 | SUB | SUB-10.3.1 | DEFER |
+| DOM-11 | F | F2 | DEFER |
+| DOM-11 | F | F3 | DEFER |
+| DOM-11 | F | F4 | DEFER |
+| DOM-11 | SUB | SUB-11.2.1 | DEFER |
+| DOM-11 | SUB | SUB-11.3.1 | DEFER |
+| DOM-11 | SUB | SUB-11.4.1 | DEFER |
+| DOM-12 | F | F2 | DEFER |
+| DOM-12 | F | F3 | DEFER |
+| DOM-12 | F | F4 | DEFER |
+| DOM-12 | SUB | SUB-12.2.1 | DEFER |
+| DOM-12 | SUB | SUB-12.3.1 | DEFER |
+| DOM-12 | SUB | SUB-12.4.1 | DEFER |
+| DOM-13 | F | F1 | INCLUDE |
+| DOM-13 | F | F2 | INCLUDE |
+| DOM-13 | F | F3 | INCLUDE |
+| DOM-13 | F | F4 | INCLUDE |
+| DOM-13 | F | F5 | INCLUDE |
+| DOM-13 | SUB | SUB-13.1.1 | INCLUDE |
+| DOM-13 | SUB | SUB-13.2.1 | INCLUDE |
+| DOM-13 | SUB | SUB-13.3.1 | INCLUDE |
+| DOM-13 | SUB | SUB-13.4.1 | INCLUDE |
+| DOM-13 | SUB | SUB-13.5.1 | INCLUDE |
+| DOM-14 | F | F1 | DEFER |
+| DOM-14 | F | F2 | DEFER |
+| DOM-14 | F | F3 | DEFER |
+| DOM-14 | F | F4 | DEFER |
+| DOM-14 | SUB | SUB-14.1.1 | DEFER |
+| DOM-14 | SUB | SUB-14.2.1 | DEFER |
+| DOM-14 | SUB | SUB-14.4.1 | DEFER |
+| DOM-15 | F | F1 | DEFER |
+| DOM-15 | F | F2 | DEFER |
+| DOM-15 | F | F3 | DEFER |
+| DOM-15 | SUB | SUB-15.1.1 | DEFER |
+| DOM-15 | SUB | SUB-15.2.1 | DEFER |
+| DOM-15 | SUB | SUB-15.3.1 | DEFER |
+| DOM-16 | F | F1 | INCLUDE |
+| DOM-16 | F | F2 | INCLUDE |
+| DOM-16 | F | F3 | INCLUDE |
+| DOM-16 | F | F4 | INCLUDE |
+| DOM-16 | SUB | SUB-16.1.1 | INCLUDE |
+| DOM-16 | SUB | SUB-16.3.1 | INCLUDE |
+| DOM-16 | SUB | SUB-16.4.1 | INCLUDE |
+| DOM-17 | F | F2 | INCLUDE |
+| DOM-17 | F | F3 | INCLUDE |
+| DOM-17 | F | F4 | INCLUDE |
+| DOM-17 | SUB | SUB-17.2.1 | INCLUDE |
+| DOM-17 | SUB | SUB-17.3.1 | INCLUDE |
+| DOM-17 | SUB | SUB-17.4.1 | INCLUDE |
+| DOM-18 | F | F1 | INCLUDE |
+| DOM-18 | F | F2 | INCLUDE |
+| DOM-18 | F | F3 | INCLUDE |
+| DOM-18 | SUB | SUB-18.1.1 | INCLUDE |
+| DOM-18 | SUB | SUB-18.2.1 | INCLUDE |
+| DOM-18 | SUB | SUB-18.3.1 | INCLUDE |
+| DOM-19 | F | F1 | DEFER |
+| DOM-19 | F | F2 | DEFER |
+| DOM-19 | F | F3 | DEFER |
+| DOM-19 | SUB | SUB-19.1.1 | DEFER |
+| DOM-19 | SUB | SUB-19.2.1 | DEFER |
+| DOM-19 | SUB | SUB-19.3.1 | DEFER |
+| DOM-20 | F | F1 | DEFER |
+| DOM-20 | F | F2 | DEFER |
+| DOM-20 | F | F3 | DEFER |
+| DOM-20 | SUB | SUB-20.1.1 | DEFER |
+| DOM-20 | SUB | SUB-20.2.1 | DEFER |
+| DOM-20 | SUB | SUB-20.3.1 | DEFER |
+| DOM-21 | F | F1 | DEFER |
+| DOM-21 | F | F2 | DEFER |
+| DOM-21 | F | F3 | DEFER |
+| DOM-21 | SUB | SUB-21.1.1 | DEFER |
+| DOM-21 | SUB | SUB-21.2.1 | DEFER |
+| DOM-21 | SUB | SUB-21.3.1 | DEFER |
+| DOM-22 | F | F1 | DEFER |
+| DOM-22 | F | F2 | DEFER |
+| DOM-22 | F | F3 | DEFER |
+| DOM-22 | SUB | SUB-22.1.1 | DEFER |
+| DOM-22 | SUB | SUB-22.2.1 | DEFER |
+| DOM-22 | SUB | SUB-22.3.1 | DEFER |
+| DOM-23 | F | F1 | DEFER |
+| DOM-23 | F | F2 | DEFER |
+| DOM-23 | F | F3 | DEFER |
+| DOM-23 | SUB | SUB-23.1.1 | DEFER |
+| DOM-23 | SUB | SUB-23.2.1 | DEFER |
+| DOM-23 | SUB | SUB-23.3.1 | DEFER |
+| DOM-24 | F | F1 | DEFER |
+| DOM-24 | F | F2 | DEFER |
+| DOM-24 | F | F3 | DEFER |
+| DOM-24 | SUB | SUB-24.1.1 | DEFER |
+| DOM-24 | SUB | SUB-24.2.1 | DEFER |
+| DOM-24 | SUB | SUB-24.3.1 | DEFER |
+| DOM-25 | F | F1 | INCLUDE |
+| DOM-25 | F | F2 | INCLUDE |
+| DOM-25 | F | F3 | INCLUDE |
+| DOM-25 | SUB | SUB-25.1.1 | INCLUDE |
+| DOM-25 | SUB | SUB-25.2.1 | INCLUDE |
+| DOM-25 | SUB | SUB-25.3.1 | INCLUDE |
+| DOM-26 | F | F1 | INCLUDE |
+| DOM-26 | F | F2 | INCLUDE |
+| DOM-26 | F | F3 | INCLUDE |
+| DOM-26 | F | F4 | INCLUDE |
+| DOM-26 | SUB | SUB-26.1.1 | INCLUDE |
+| DOM-26 | SUB | SUB-26.2.1 | INCLUDE |
+| DOM-26 | SUB | SUB-26.3.1 | INCLUDE |
+| DOM-27 | F | F1 | DEFER |
+| DOM-27 | F | F2 | DEFER |
+| DOM-27 | F | F3 | DEFER |
+| DOM-27 | SUB | SUB-27.1.1 | DEFER |
+| DOM-27 | SUB | SUB-27.2.1 | DEFER |
+| DOM-27 | SUB | SUB-27.3.1 | DEFER |
+| DOM-28 | F | F1 | DEFER |
+| DOM-28 | F | F2 | DEFER |
+| DOM-28 | F | F3 | DEFER |
+| DOM-28 | SUB | SUB-28.1.1 | DEFER |
+| DOM-28 | SUB | SUB-28.2.1 | DEFER |
+| DOM-28 | SUB | SUB-28.3.1 | DEFER |
+| DOM-29 | F | F1 | DEFER |
+| DOM-29 | F | F2 | DEFER |
+| DOM-29 | F | F3 | DEFER |
+| DOM-29 | F | F4 | DEFER |
+| DOM-29 | SUB | SUB-29.1.1 | DEFER |
+| DOM-29 | SUB | SUB-29.2.1 | DEFER |
+| DOM-29 | SUB | SUB-29.3.1 | DEFER |
+| DOM-29 | SUB | SUB-29.4.1 | DEFER |
+| DOM-30 | F | F1 | INCLUDE |
+| DOM-30 | F | F2 | INCLUDE |
+| DOM-30 | F | F3 | INCLUDE |
+| DOM-30 | SUB | SUB-30.1.1 | INCLUDE |
+| DOM-30 | SUB | SUB-30.2.1 | INCLUDE |
+| DOM-30 | SUB | SUB-30.3.1 | INCLUDE |
+| DOM-31 | F | F1 | DEFER |
+| DOM-31 | F | F2 | DEFER |
+| DOM-31 | F | F3 | DEFER |
+| DOM-31 | SUB | SUB-31.1.1 | DEFER |
+| DOM-31 | SUB | SUB-31.2.1 | DEFER |
+| DOM-31 | SUB | SUB-31.3.1 | DEFER |
+| DOM-06 | F | F3 | INCLUDE |
+| DOM-07 | F | F1 | CONDITIONAL |
+| DOM-08 | F | F1 | DEFER |
+| DOM-11 | F | F1 | DEFER |
+| DOM-12 | F | F1 | DEFER |
+| DOM-17 | F | F1 | INCLUDE |
+| DOM-03 | SUB | SUB-03.4.1 | DEFER |
+| DOM-04 | SUB | SUB-04.3.1 | DEFER |
+| DOM-06 | SUB | SUB-06.3.1 | INCLUDE |
+| DOM-07 | SUB | SUB-07.1.1 | CONDITIONAL |
+| DOM-09 | SUB | SUB-09.3.1 | INCLUDE |
+| DOM-11 | SUB | SUB-11.1.1 | DEFER |
+| DOM-12 | SUB | SUB-12.1.1 | DEFER |
+| DOM-14 | SUB | SUB-14.3.1 | DEFER |
+| DOM-16 | SUB | SUB-16.2.1 | INCLUDE |
+| DOM-17 | SUB | SUB-17.1.1 | INCLUDE |
+| DOM-26 | SUB | SUB-26.4.1 | INCLUDE |
+
+### 17.4 ضوابط لا تتغير بسبب الإدراج
+
+- كل وظيفة مهنية/قانونية محجوزة أو مشروطة تبقى معطلة حتى تحققها؛ لا تنتحل VADA صفة مختص.
+- لا دفع/تحويل/توقيع/إيداع/إرسال خارجي أو حكومي من VADA.
+- لا بيانات شخصية حقيقية في بيئة التطوير والاختبار.
+- أي وظيفة مشتقة R2 تظل DERIVED-PROPOSED، ولا تُعرض على أنها استعادة حرفية من المصدر.
+- أي تغيير في هذه القائمة بعد اعتماد الحزمة يسجل كتغيير نطاق ولا يمرر بصمت إلى الكود.
