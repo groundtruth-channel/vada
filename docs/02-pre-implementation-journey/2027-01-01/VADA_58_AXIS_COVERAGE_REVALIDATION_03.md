@@ -242,3 +242,19 @@ Axis-by-axis rows in §2 were updated where architecture/security/privacy/AI evi
 - The owner boundary remains: VADA prepares government material for owner handover; it does not file/submit. No direct bank connection or payment execution.
 
 This closes the legal/professional/external research specification, not formal legal advice, CNDP/DGSSI approval, professional registration, API authorization, deployment formalities or compliance testing. Those remain open pending the actual service model and vendor topology.
+
+ 
+## 13. مصالحة التتبعية والمصدرية بعد المصفوفة الشاملة — 2027-01-02
+
+المرجع التكميلي الحاكم:
+`docs/02-pre-implementation-journey/2027-01-02/VADA_FULL_TRACEABILITY_AND_PROVENANCE_CLOSURE_MATRIX_01.md`.
+
+- أعيد التحقق من 58/58 صفاً في مصفوفة المحاور، مع الاحتفاظ بحكم كل محور وحدود دليله. لم تُرفع الحالات Partial/Open/Conditional إلى Closed لمجرد اكتمال وثيقة مجاورة.
+- تم ربط 24 مجال رؤية بـ31 DOM، ثم توريث علاقات الرؤية إلى 111 F و114 SUB. هذه روابط تحليلية مشتقة وليست Source-native.
+- تم تجميع 103 REQ من المستخرج النصي V4.6 مع موضع كل سجل ووسم مصدره التاريخي وDOM/F/SUB/AC/TST.
+- لكل واحدة من 225 خانة F/SUB رابط REQ وAC وTST؛ 6 F و11 SUB من R2 تظل DERIVED-PROPOSED وليست استعادة حرفية.
+- 42 خانة F/SUB لا تملك رحلة مصدرية صريحة؛ أضيفت لها مرشحات/أحكام عدم انطباق معلنة في المصفوفة الشاملة §14، دون إنشاء رحلة جديدة أو ادعاء اعتمادها.
+- 91 خانة F/SUB لها روابط C مرشحة؛ 134 خانة خارج نطاق C01–C55 الحالي، مع أسباب عدم الانطباق بحسب المجال في §15.
+- التتبع أصبح جرداً ذا dispositions صريحة، لا إثباتاً أن كل علاقة مصدرية أو معتمدة. تبقى مراجعة المالك للروابط المشتقة، والتحقق الخارجي، والاختبارات والتنفيذ ضمن بواباتها.
+
+**الحكم الحالي:** تدقيق تغطية المحاور والتتبعية الوثائقية محدث؛ لا تتغير حالات المحاور الموضوعية المفتوحة ولا بوابة **NOT READY FOR IMPLEMENTATION**.
