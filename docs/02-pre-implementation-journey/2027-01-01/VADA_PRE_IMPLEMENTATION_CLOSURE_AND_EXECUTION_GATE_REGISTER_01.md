@@ -847,9 +847,9 @@ docs/FINAL/VADA_MASTER_PRODUCT_SPECIFICATION_OWNER_APPROVAL_EDITION_1.2_2027-01-
 
 ### 38.1 حسم MVP التفصيلي
 أضيف disposition لكل واحدة من 225 خانة F/SUB:
-- INCLUDE: 89.
-- CONDITIONAL: 8.
-- DEFER: 128.
+- INCLUDE: 76.
+- CONDITIONAL: 19.
+- DEFER: 130.
 الحالات المشروطة وحدودها موضحة في المصفوفة §17.2؛ لا تتحول إلى تفعيل غير مشروط. جميع المعرفات والمصدرية التاريخية محفوظة.
 
 ### 38.2 خط الأساس الهندسي
