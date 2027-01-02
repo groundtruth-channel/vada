@@ -9371,3 +9371,65 @@ OWN-01..OWN-06 = **OWNER-APPROVED**. وتتلخص في:
 اختيارات §76 هي baseline هندسي مفوض لإعداد حزمة البناء التجريبي. لا تعني أنها اختيارات مالك نطق بها حرفياً، ولا تتجاوز OWN-06. قبل كتابة الكود، تعرض الحزمة الموحدة بإصدارها وبصمتها على المالك لاعتمادها وإذن البدء الصريح. بعد ذلك يطبق التنفيذ هذه الاختيارات ولا يعيد فتحها دون دليل أو تعارض جوهري.
 
 **المراجع:** المواصفة §75، سجل الحسم المفوض، ومصفوفة التتبع الشاملة §17.
+
+
+### 76.7 مخطط البيانات الأولي لأول شريحة
+
+**النطاق:** نموذج بيانات أولي قابل للتنفيذ لأول شريحة فقط؛ لا يدعي أنه المخطط الكامل لكل مجالات MVP الـ31. يوسع قبل تنفيذ كل شريحة لاحقة، مع migration/versioning واختبارات ترحيل.
+
+| الجدول | الغرض والحقول المحورية |
+|---|---|
+| workspaces | مساحة العمل/حد العزل: id, name, status, created_at |
+| legal_entities | الكيان القانوني داخل مساحة العمل: id, tenant_id, legal_name, trade_name?, legal_form?, country_code, functional_currency, status |
+| users | هوية المستخدم: id, email_normalized, password_hash, status, created_at |
+| memberships | عضوية المستخدم في مساحة العمل: id, tenant_id, user_id, role_id, status |
+| roles | أدوار مساحة العمل: id, tenant_id, role_key, display_name |
+| permissions | مفاتيح الأفعال المسموحة: id, permission_key, resource_type, action |
+| role_permissions | ربط الدور بالأذونات |
+| source_documents | سجل المستند الأصلي: id, tenant_id, legal_entity_id?, uploaded_by, original_filename, mime_type, byte_size, sha256, object_key, received_at, source_date?, language?, status |
+| document_versions | نسخ المستند ومشتقاته: id, tenant_id, source_document_id, version_no, object_key, sha256, derivative_type, created_at |
+| extraction_runs | محاولة الاستخراج: id, tenant_id, source_document_id, provider_key, model_key?, mode, input_hash, output_json, status, started_at, completed_at |
+| extracted_fields | الحقول المستخرجة: id, tenant_id, extraction_run_id, field_key, value_json, confidence?, page_no?, region_json?, verification_status |
+| review_decisions | مراجعة المالك/المستخدم المخول: id, tenant_id, source_document_id, extraction_run_id, reviewer_user_id, decision, comment?, decided_at |
+| tasks | المهمة الداخلية: id, tenant_id, legal_entity_id?, source_document_id?, title, description?, status, due_at?, assigned_to?, created_by, created_at |
+| audit_events | سجل append-only: id, tenant_id, actor_user_id?, event_type, aggregate_type, aggregate_id, payload_json, occurred_at, recorded_at, previous_event_hash?, event_hash |
+
+**قيود التنفيذ:**
+- UUID لمعرفات الكيانات؛ وتواريخ UTC مع فصل occurred_at عن recorded_at.
+- كل جدول مملوك لمساحة عمل يحمل tenant_id؛ لا استعلام tenant-owned بلا سياق مستأجر.
+- مفاتيح خارجية مركبة تشمل tenant_id لمنع ربط سجل من مستأجر بسجل مستأجر آخر.
+- PostgreSQL RLS على كل جدول tenant-owned؛ يضبط backend tenant context داخل transaction بـSET LOCAL، وتتحقق الخدمة من عضوية المستخدم ودوره قبل العملية.
+- منع UPDATE/DELETE على audit_events بصلاحيات قاعدة البيانات، مع تصحيح إلحاقي لا يمحو الأصل.
+- الملفات في MinIO بمفاتيح غير قابلة للتخمين؛ لا bucket عام ولا رابط دائم؛ يتحقق backend من الصلاحية قبل أي تنزيل.
+- يحتفظ source_documents بالأصل وبصمته؛ لا يستبدل الملف الأصلي عند التصحيح، بل تنشأ document_version جديدة.
+- لا تخزن كلمات المرور أو أسرار المزودين أو مفاتيح الوصول داخل سجلات التطبيق أو APK.
+- مساحة العمل منفصلة عن legal_entity؛ إطلاق MVP يهيئ كياناً قانونياً واحداً افتراضياً، دون إلغاء قابلية التوسع لاحقاً.
+
+### 76.8 تدفق الشاشات لأول شريحة
+
+1. **الدخول:** بريد/كلمة مرور تجريبية، استعادة جلسة، ورسالة خطأ واضحة؛ لا تسجيل عام مفتوح.
+2. **إنشاء مساحة العمل:** اسم مساحة اختبار، ثم ملف كيان قانوني تجريبي مع تمييز الاسم القانوني والتجاري والعملة والبلد.
+3. **الرئيسية:** ملخص الأعمال/المهام الحديثة وحالة المستندات التي تنتظر مراجعة؛ لا مؤشرات مالية مختلقة.
+4. **صندوق المستندات:** اختيار ملف اصطناعي، معاينة الاسم والحجم والنوع، ثم رفعه إلى التخزين الخاص.
+5. **تفاصيل المستند:** عرض الأصل، بصمة SHA-256، اللغة، تاريخ الاستلام، وحالة الاستخراج.
+6. **مراجعة الاستخراج:** عرض كل حقل مع مصدره/صفحته وثقته وحالة التحقق؛ تعديل القيمة لا يغير النص المستخرج أو الأصل، بل يسجل قرار مراجعة منفصلاً.
+7. **إنشاء مهمة:** تحويل نتيجة مراجعة إلى مهمة داخلية مرتبطة بالمستند مع مسؤول/موعد اختياريين.
+8. **سجل الأثر:** عرض الأحداث المرتبطة بالمستند والمراجعة والمهمة بترتيب زمني.
+9. **المساعد:** واجهة واحدة مرتبطة بسياق مساحة العمل؛ في وضع النموذج التجريبي تستخدم استجابات fixture معلّمة بوضوح، ولا تدعي أنها استدلال حي من نموذج خارجي.
+
+تدعم جميع الشاشات العربية RTL والفرنسية LTR، وتبايناً مناسباً، وحالات loading/empty/error/offline، وأهداف لمس لا تقل عن 48dp. لا واجهة إنجليزية للمستخدم النهائي في MVP.
+
+### 76.9 اختبارات أول شريحة قبل تسليم APK
+
+| المجموعة | الاختبارات/المعايير | دليل الإغلاق |
+|---|---|---|
+| الوظيفة | AC-30-01 وAC-01-01/02 | نتيجة موثقة لكل معيار مع fixture/build id |
+| اختبارات المواصفة | TST-30 وTST-01 | test run قابل لإعادة الإنتاج وevidence refs |
+| عزل المستأجر | اختبار سلبي مستخدم من tenant A يحاول قراءة/تعديل سجل tenant B | 403/رفض من الخادم + سجل اختبار + إثبات عدم تسرب |
+| سلامة المستند | hash قبل/بعد، رفض نوع/حجم غير مسموح، منع object key العام | سجل بصمة ونتيجة رفع/تنزيل |
+| سلامة المراجعة | تعديل قيمة مستخرجة ينشئ review decision ولا يغير الأصل أو extraction output | مقارنة قبل/بعد + audit event |
+| سجل التدقيق | منع update/delete، وربط event hash وتسلسل الأحداث | محاولة سلبية + تحقق السجل |
+| اللغة | RTL/LTR دون قص/انعكاس خاطئ في الشاشات الأساسية | صور اختبار لكل لغة وحجم شاشة |
+| الأمان الأساسي | لا أسرار في APK، إدارة جلسات، صلاحيات server-side، والتحقق من الملفات | تقرير فحص ثابت/ديناميكي أولي وسجلات اختبارات |
+
+هذه الاختبارات خاصة بأول شريحة، ولا تحل محل بقية TST/J/C أو اختبار أمني مستقل قبل الإنتاج. كل نتيجة تبقى NOT RUN حتى تنفيذها على build حقيقي.
