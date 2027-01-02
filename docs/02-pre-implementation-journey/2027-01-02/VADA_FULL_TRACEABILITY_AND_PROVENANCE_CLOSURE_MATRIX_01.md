@@ -597,7 +597,7 @@ J12 تبقى رحلة مشروطة: لا توجد لها حزمة REQ/AC كام�
 
 ## 13. المصادر الدقيقة
 
-- cat: `docs/02-pre-implementation-journey/2027-01-01/VADA_FUNCTIONAL_CATALOGUE_31_DOM_111_FUNCTIONS_114_SUBFUNCTIONS_RECONSTRUCTED_01.md` — SHA `a6792f664969e307644d608c7f7c61719027a0ad`
+- cat: `docs/02-pre-implementation-journey/2027-01-01/VADA_FUNCTIONAL_CATALOGUE_31_DOM_111_FUNCTIONS_114_SUBFUNCTIONS_RECONSTRUCTED_01.md` — SHA `333fbd09ba54f32e584402bb5b7b0adac7d5a0a1`
 - req: `docs/reference-recovery/2027-01-01/extracted/VADA_V4.6_EXTRACTED.md` — SHA `68ca84fdb0fac7900cb181c90a08c477a316ea05`
 - journey: `docs/02-pre-implementation-journey/2027-01-01/VADA_14_END_TO_END_JOURNEY_TRACEABILITY_AUDIT_01.md` — SHA `0c2272106f91911bb96883ac363351f50d0b0c6b`
 - control: `docs/02-pre-implementation-journey/2027-01-01/VADA_C01_C55_CONTROL_TRACEABILITY_AND_VERIFICATION_MATRIX_01.md` — SHA `1c996433b42f2cffee60019d87171cb950224fa0`
