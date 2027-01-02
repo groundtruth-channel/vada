@@ -597,7 +597,7 @@ J12 تبقى رحلة مشروطة: لا توجد لها حزمة REQ/AC كام�
 
 ## 13. المصادر الدقيقة
 
-- cat: `docs/02-pre-implementation-journey/2027-01-01/VADA_FUNCTIONAL_CATALOGUE_31_DOM_111_FUNCTIONS_114_SUBFUNCTIONS_RECONSTRUCTED_01.md` — SHA `47fa853c75edbdd67491b0ccc67f5203040356ac`
+- cat: `docs/02-pre-implementation-journey/2027-01-01/VADA_FUNCTIONAL_CATALOGUE_31_DOM_111_FUNCTIONS_114_SUBFUNCTIONS_RECONSTRUCTED_01.md` — SHA `a6792f664969e307644d608c7f7c61719027a0ad`
 - req: `docs/reference-recovery/2027-01-01/extracted/VADA_V4.6_EXTRACTED.md` — SHA `68ca84fdb0fac7900cb181c90a08c477a316ea05`
 - journey: `docs/02-pre-implementation-journey/2027-01-01/VADA_14_END_TO_END_JOURNEY_TRACEABILITY_AUDIT_01.md` — SHA `0c2272106f91911bb96883ac363351f50d0b0c6b`
 - control: `docs/02-pre-implementation-journey/2027-01-01/VADA_C01_C55_CONTROL_TRACEABILITY_AND_VERIFICATION_MATRIX_01.md` — SHA `d90a13656da3e3df842aeedced6caba0be1a4a90`
@@ -607,3 +607,91 @@ J12 تبقى رحلة مشروطة: لا توجد لها حزمة REQ/AC كام�
 - tst: `docs/02-pre-implementation-journey/2027-01-01/VADA_TEST_SPECIFICATION_COMPLETENESS_AUDIT_01.md` — SHA `9de6f708f04d5935c4d99f6dc2b922c50daac2c3`
 - المصدر النصي لـV4.6: `docs/reference-recovery/2027-01-01/extracted/VADA_V4.6_EXTRACTED.md`؛ يصرح في مقدمته بأنه استخراج من vada.docx، وليس الأصل الثنائي.
 - سجل المصالحة الحالية: المواصفة الموحدة 1.2، القسم 72؛ وسجل الإغلاق المركزي.
+
+## 14. استكمال disposition للـ42 وظيفة/فرع بلا رحلة مصدرية صريحة
+
+لا يُحوّل غياب رابط J صريح إلى رابط مصدرّي مختلق. الجدول التالي يقدم مرشحات تحليلية إلى الرحلات القائمة فقط، أو يصرح بعدم وجود رحلة مستقلة مناسبة. لا يضيف J15 ولا يغير خط أساس 14 رحلة، ولا يرفع أي مرشح إلى اعتماد مالك.
+
+| الخانة | الوصف | الرحلة المرشحة أو حكم عدم الانطباق | الحالة |
+|---|---|---|---|
+| DOM-03/F1 | فحص أهلية الشريك وربط نتائج الفحص بسجل المخاطر في DOM-26 | J03 (مرشح؛ الاستثمار/الشراكة والتوسع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-03/F2 | تتبع الحصص والالتزامات ومواعيد التجديد مع إحالة العقود لـDOM-09 | J03 (مرشح؛ الاستثمار/الشراكة والتوسع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-03/F3 | ربط أي إخلال بالالتزام بفتح ملف نزاع في DOM-11 دون إنهاء آلي | J03 + J08 (مرشح؛ الشراكة ثم مسار النزاع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-03/F4 | ربط أي إخلال بالالتزام بفتح ملف نزاع في DOM-11 دون إنهاء آلي | J03 + J08 (مرشح؛ الشراكة ثم مسار النزاع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-03/SUB-03.1.1 | فحص أهلية الشريك وربط نتائج الفحص بسجل المخاطر في DOM-26 | J03 (مرشح؛ الاستثمار/الشراكة والتوسع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-03/SUB-03.2.1 | تتبع الحصص والالتزامات ومواعيد التجديد مع إحالة العقود لـDOM-09 | J03 (مرشح؛ الاستثمار/الشراكة والتوسع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-03/SUB-03.3.1 | ربط أي إخلال بالالتزام بفتح ملف نزاع في DOM-11 دون إنهاء آلي | J03 + J08 (مرشح؛ الشراكة ثم مسار النزاع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-12/F2 | تتبع تواريخ تجديد العلامات والبراءات وتنبيه الاستحقاق المبكر | J03 (مرشح؛ حقوق الملكية ضمن الاستثمار والتوسع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-12/F3 | تجهيز ملف التجديد وتسليمه للمالك عبر AP-EXT وحظر وسم «مجدد» بلا إثبات | J03 (مرشح؛ حقوق الملكية ضمن الاستثمار والتوسع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-12/F4 | تسجيل حالات رصد التعديات وإحالتها إلى DOM-09 وDOM-11 | J08 (مرشح؛ التعدي/النزاع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-12/SUB-12.2.1 | تتبع تواريخ تجديد العلامات والبراءات وتنبيه الاستحقاق المبكر | J03 (مرشح؛ حقوق الملكية ضمن الاستثمار والتوسع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-12/SUB-12.3.1 | تجهيز ملف التجديد وتسليمه للمالك عبر AP-EXT وحظر وسم «مجدد» بلا إثبات | J03 (مرشح؛ حقوق الملكية ضمن الاستثمار والتوسع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-12/SUB-12.4.1 | تسجيل حالات رصد التعديات وإحالتها إلى DOM-09 وDOM-11 | J08 (مرشح؛ التعدي/النزاع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-21/F1 | ربط العدادات وعقود الإيجار والمرافق بالسجل | لا رحلة مستقلة مثبتة؛ J06 فقط إذا ارتبطت الصيانة بحادث/عطل | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-21/F2 | كشف شذوذ الاستهلاك أو الفواتير وتعليق الاعتماد التلقائي للمراجعة | J06 / J10 (مرشح مشروط بعطل/انقطاع المرفق) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-21/F3 | تتبع مواعيد التجديد والتعديلات التعاقدية للمرافق | لا رحلة مستقلة مثبتة؛ J06 فقط إذا ارتبطت الصيانة بحادث/عطل | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-21/SUB-21.1.1 | ربط العدادات وعقود الإيجار والمرافق بالسجل | لا رحلة مستقلة مثبتة؛ J06 فقط إذا ارتبطت الصيانة بحادث/عطل | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-21/SUB-21.2.1 | كشف شذوذ الاستهلاك أو الفواتير وتعليق الاعتماد التلقائي للمراجعة | J06 / J10 (مرشح مشروط بعطل/انقطاع المرفق) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-21/SUB-21.3.1 | تتبع مواعيد التجديد والتعديلات التعاقدية للمرافق | لا رحلة مستقلة مثبتة؛ J06 فقط إذا ارتبطت الصيانة بحادث/عطل | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-23/F1 | توثيق أبحاث السوق والمنافسين كمصادر معزولة | J03 (مرشح؛ بحث السوق والتوسع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-23/F2 | إعداد الحملات وربط ميزانيتها بـDOM-06 | J02 (مرشح؛ البيع والحملات والعلاقة التجارية) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-23/F3 | اشتراط موافقة المالك (AP-OWN) على النشر أو الصرف خارج التفويض وقياس الأداء | J02 (مرشح؛ البيع والحملات والعلاقة التجارية) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-23/SUB-23.1.1 | توثيق أبحاث السوق والمنافسين كمصادر معزولة | J03 (مرشح؛ بحث السوق والتوسع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-23/SUB-23.2.1 | إعداد الحملات وربط ميزانيتها بـDOM-06 | J02 (مرشح؛ البيع والحملات والعلاقة التجارية) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-23/SUB-23.3.1 | اشتراط موافقة المالك (AP-OWN) على النشر أو الصرف خارج التفويض وقياس الأداء | J02 (مرشح؛ البيع والحملات والعلاقة التجارية) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-24/F1 | رصد الإشارات الإعلامية وتصنيف حدتها | J06 / J10 (مرشح؛ رصد أزمة مرتبطة بحادث/انقطاع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-24/F2 | إعداد مسودات بيانات الأزمات وحفظ سجل الإصدارات | J06 / J10 / J08 (مرشح؛ بيان أزمة مع احتمال نزاع قانوني) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-24/F3 | اشتراط موافقة المالك (AP-OWN) ومراجعة قانونية عند اللزوم قبل النشر | J06 / J10 / J08 (مرشح؛ بيان أزمة مع احتمال نزاع قانوني) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-24/SUB-24.1.1 | رصد الإشارات الإعلامية وتصنيف حدتها | J06 / J10 (مرشح؛ رصد أزمة مرتبطة بحادث/انقطاع) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-24/SUB-24.2.1 | إعداد مسودات بيانات الأزمات وحفظ سجل الإصدارات | J06 / J10 / J08 (مرشح؛ بيان أزمة مع احتمال نزاع قانوني) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-24/SUB-24.3.1 | اشتراط موافقة المالك (AP-OWN) ومراجعة قانونية عند اللزوم قبل النشر | J06 / J10 / J08 (مرشح؛ بيان أزمة مع احتمال نزاع قانوني) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-27/F1 | إدارة السياسات والإجراءات والمعايير المعتمدة | لا رحلة مستقلة مثبتة؛ إدارة السياسات دورية | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-27/F2 | تسجيل حالات عدم المطابقة (NCR) وربطها بـDOM-18 وDOM-19 | J06 / J13 (مرشح؛ عدم مطابقة/حادث أو مرتجع وضمان) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-27/F3 | التحقق من الأثر الوقائي قبل إغلاق CAPA | J06 / J13 (مرشح؛ عدم مطابقة/حادث أو مرتجع وضمان) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-27/SUB-27.1.1 | إدارة السياسات والإجراءات والمعايير المعتمدة | لا رحلة مستقلة مثبتة؛ إدارة السياسات دورية | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-27/SUB-27.2.1 | تسجيل حالات عدم المطابقة (NCR) وربطها بـDOM-18 وDOM-19 | J06 / J13 (مرشح؛ عدم مطابقة/حادث أو مرتجع وضمان) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-27/SUB-27.3.1 | التحقق من الأثر الوقائي قبل إغلاق CAPA | J06 / J13 (مرشح؛ عدم مطابقة/حادث أو مرتجع وضمان) | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-31/F1 | تفعيل المجال شرطياً فقط عند اشتراط السوق أو العميل أو التنظيم (OPEN-04) | لا رحلة مستقلة مثبتة؛ تفعيل ESG مشروط | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-31/F2 | تتبع المؤشرات البيئية والاجتماعية بإثباتات مرتبطة | J06 فقط عند وجود حادث/أثر بيئي أو سلامة؛ لا يغطي التقارير الدورية | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-31/F3 | إعداد تقارير الامتثال ومراجعتها قبل التسليم للمالك عبر AP-EXT | J06 فقط عند وجود حادث/أثر بيئي أو سلامة؛ لا يغطي التقارير الدورية | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-31/SUB-31.1.1 | تفعيل المجال شرطياً فقط عند اشتراط السوق أو العميل أو التنظيم (OPEN-04) | لا رحلة مستقلة مثبتة؛ تفعيل ESG مشروط | DERIVED-CANDIDATE / conditional or no journey applicable |
+| DOM-31/SUB-31.2.1 | تتبع المؤشرات البيئية والاجتماعية بإثباتات مرتبطة | J06 فقط عند وجود حادث/أثر بيئي أو سلامة؛ لا يغطي التقارير الدورية | DERIVED-CANDIDATE / conditional or no journey applicable |
+
+**نتيجة disposition:** جميع الخانات الـ42 التي لا تملك رابط J مصدرّياً أصبحت ذات حكم ظاهر: مرشح مشتق أو عدم انطباق مبرر. تبقى هذه الروابط غير معتمدة مصدرّياً، ولا يجوز تقديمها على أنها اختبار رحلة مكتمل. إذا أريد تحويلها إلى مسارات E2E إلزامية أو إضافة رحلات جديدة، فهذا تغيير نطاق يحتاج قرار المالك.
+
+## 15. تفسير عدم وجود روابط C01–C55 لـ134 خانة F/SUB
+
+مصفوفة C01–C55 نطاقها حالات الالتزام/المشتريات/الفواتير/الأداء/الاستلام/المخزون/التخصيص والزمن والمخاطر العابرة، وليست مصفوفة اختبارات شاملة لكل وظيفة في المنتج. لذلك فإن غياب رابط C لا يترك خانة مجهولة: إنه N/A بالنسبة إلى نطاق C الحالي، مع وجود REQ/AC/TST لكل خانة في §3. المجالات التي لا تظهر لها حالات C حالياً:
+
+| DOM | سبب عدم وجود C مباشر في المجموعة الحالية |
+|---|---|
+| DOM-02 | الاستثمار/المشاريع: مغطى على مستوى الرحلة J03؛ C01–C55 نطاقها حالات دورة الالتزام المالية لا اختبارات جدوى المشاريع. |
+| DOM-03 | الشراكات: لا حالة C مالية محددة؛ تغطية رحلة مرشحة J03/J08 وJ12 مشروطة. |
+| DOM-04 | المناقصات: تغطية رحلة J04؛ حالات C الحالية لا تشمل دورة المناقصة قبل الترسية. |
+| DOM-07 | الضرائب: التتبع في J14؛ حالات C تركز المطابقة والالتزام المالي ولا تمثل اختبار إقرار ضريبي. |
+| DOM-08 | الائتمان/التمويل: تغطية رحلة J02/J03/J04؛ لا توجد حالة C مستقلة لحدود الائتمان. |
+| DOM-10 | التجارة والجمارك: تغطية رحلة J05؛ لا توجد حالة C جمركية مخصصة. |
+| DOM-12 | الملكية الفكرية: مرشحات J03/J08؛ لا توجد حالة C مخصصة. |
+| DOM-13 | الموارد البشرية: تغطية رحلة J07؛ لا توجد حالة C موارد بشرية. |
+| DOM-14 | السلامة والبيئة: تغطية رحلة J06؛ لا توجد حالة C سلامة مخصصة. |
+| DOM-15 | التأمين: تغطية رحلة J11؛ لا توجد حالة C مطالبات تأمين مستقلة. |
+| DOM-16 | المبيعات: تغطية رحلة J02؛ لا توجد حالة C تسعير/ائتمان/بيع مستقلة. |
+| DOM-20 | الأصول الثابتة: تقاطع J06/J11؛ لا توجد حالة C سجل أصول مستقلة. |
+| DOM-22 | الأسطول واللوجستيات: تقاطع J02/J05؛ لا توجد حالة C شحن مستقلة. |
+| DOM-23 | التسويق/الأبحاث: مرشحات J02/J03؛ لا توجد حالة C تسويق مستقلة. |
+| DOM-24 | الأزمات والسمعة: مرشحات J06/J10/J08؛ لا توجد حالة C اتصال أزمات مستقلة. |
+| DOM-27 | الجودة: مرشحات J06/J13؛ لا توجد حالة C جودة مستقلة. |
+| DOM-28 | استمرارية الأعمال: تغطية J10؛ لا توجد حالة C استمرارية مستقلة. |
+| DOM-29 | تقنية المعلومات: تغطية J07/J10؛ لا توجد حالة C إدارة IT مستقلة. |
+| DOM-31 | ESG: مجال مشروط؛ لا توجد حالة C ESG مستقلة. |
+
+لا يعني N/A أن المجال لا يحتاج اختباراً؛ بل يعني أن اختباره ينتمي إلى بطاقة TST أو رحلة أو سيناريو مجال مستقل، ولا يجوز احتساب C01–C55 تغطية شاملة له. تبقى TST/J/C جميعها NOT RUN.
+
+## 16. حكم التتبعية بعد dispositions
+
+- كل واحدة من 225 خانة F/SUB مرتبطة بـREQ وAC وTST؛ روابط 105 F و103 SUB مستندة إلى REQ source rows، وروابط 6 F و11 SUB مشتقة ومقترحة R2.
+- كل واحدة من 225 خانة F/SUB ترث علاقة واحدة أو أكثر إلى مجالات الرؤية الـ24 عبر DOM؛ هذه علاقات تحليلية لا مصدرية.
+- لكل خانة F/SUB حالة J: رابط صريح/موروث عبر REQ، أو مرشح مشتق، أو عدم انطباق مبرر. الـ42 التي لم يكن لها رابط صريح موضحة في §14.
+- لكل خانة F/SUB حالة C: رابط مرشح إلى حالة واحدة أو أكثر، أو N/A موضح بنطاق المصفوفة في §15. 91 خانة لها روابط C مرشحة؛ 134 خانة لا تدخل في نطاق الحالات الحالية.
+- كل 103 REQ لها DOM/F/SUB/AC/TST ومصدر سطر؛ كل 37 AC و32 TST و14 J و55 C و58 محوراً لها سجل مستقل في الملفات المتخصصة.
+- هذا يثبت اكتمال **جرد التتبع مع dispositions**، ولا يثبت أن جميع الروابط مصدرية أو معتمدة، ولا أن كل الوظائف تحتاج رحلة أو حالة C.
