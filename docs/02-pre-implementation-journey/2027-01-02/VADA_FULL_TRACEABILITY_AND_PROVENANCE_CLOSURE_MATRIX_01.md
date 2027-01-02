@@ -600,13 +600,13 @@ J12 تبقى رحلة مشروطة: لا توجد لها حزمة REQ/AC كام�
 - cat: `docs/02-pre-implementation-journey/2027-01-01/VADA_FUNCTIONAL_CATALOGUE_31_DOM_111_FUNCTIONS_114_SUBFUNCTIONS_RECONSTRUCTED_01.md` — SHA `a6792f664969e307644d608c7f7c61719027a0ad`
 - req: `docs/reference-recovery/2027-01-01/extracted/VADA_V4.6_EXTRACTED.md` — SHA `68ca84fdb0fac7900cb181c90a08c477a316ea05`
 - journey: `docs/02-pre-implementation-journey/2027-01-01/VADA_14_END_TO_END_JOURNEY_TRACEABILITY_AUDIT_01.md` — SHA `0c2272106f91911bb96883ac363351f50d0b0c6b`
-- control: `docs/02-pre-implementation-journey/2027-01-01/VADA_C01_C55_CONTROL_TRACEABILITY_AND_VERIFICATION_MATRIX_01.md` — SHA `d90a13656da3e3df842aeedced6caba0be1a4a90`
-- vision: `docs/02-pre-implementation-journey/2027-01-01/VADA_24_VISION_DOMAINS_TO_31_FUNCTIONAL_DOMAINS_CROSSWALK_DRAFT_01.md` — SHA `2c95b8b395cccf2f40542dfbbe4da81ad4cdc2ef`
-- axis: `docs/02-pre-implementation-journey/2027-01-01/VADA_58_AXIS_COVERAGE_REVALIDATION_03.md` — SHA `f37f9fc3243f63ea05c123da3ad11c5666f319d0`
+- control: `docs/02-pre-implementation-journey/2027-01-01/VADA_C01_C55_CONTROL_TRACEABILITY_AND_VERIFICATION_MATRIX_01.md` — SHA `1c996433b42f2cffee60019d87171cb950224fa0`
+- vision: `docs/02-pre-implementation-journey/2027-01-01/VADA_24_VISION_DOMAINS_TO_31_FUNCTIONAL_DOMAINS_CROSSWALK_DRAFT_01.md` — SHA `996d4c3a3de467631e4b9e4352356fb4f3931626`
+- axis: `docs/02-pre-implementation-journey/2027-01-01/VADA_58_AXIS_COVERAGE_REVALIDATION_03.md` — SHA `98f875e6c0c5758404fef3b8374b7382f9b7488c`
 - ac: `docs/02-pre-implementation-journey/2027-01-01/VADA_ACCEPTANCE_CRITERIA_SEMANTIC_COMPLETENESS_AUDIT_01.md` — SHA `431c4ca6dd31cc15327366e9eb0d77eefe6c1bc1`
 - tst: `docs/02-pre-implementation-journey/2027-01-01/VADA_TEST_SPECIFICATION_COMPLETENESS_AUDIT_01.md` — SHA `9de6f708f04d5935c4d99f6dc2b922c50daac2c3`
 - المصدر النصي لـV4.6: `docs/reference-recovery/2027-01-01/extracted/VADA_V4.6_EXTRACTED.md`؛ يصرح في مقدمته بأنه استخراج من vada.docx، وليس الأصل الثنائي.
-- سجل المصالحة الحالية: المواصفة الموحدة 1.2، القسم 72؛ وسجل الإغلاق المركزي.
+- سجل المصالحة الحالية: المواصفة الموحدة 1.3، القسم 73؛ وسجل الإغلاق المركزي.
 
 ## 14. استكمال disposition للـ42 وظيفة/فرع بلا رحلة مصدرية صريحة
 
