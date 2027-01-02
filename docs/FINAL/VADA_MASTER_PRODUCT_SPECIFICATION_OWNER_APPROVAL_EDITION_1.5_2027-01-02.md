@@ -3,7 +3,7 @@
 
 **تاريخ الإصدار:** 2027-01-02  
 **المستودع المرجعي:** `groundtruth-channel/vada`  
-**الإصدارات السابقة المحفوظة دون استبدال:** `VADA_MASTER_PRODUCT_SPECIFICATION_OWNER_APPROVAL_EDITION_1.0_2027-01-01.md` و`VADA_MASTER_PRODUCT_SPECIFICATION_OWNER_APPROVAL_EDITION_1.1_2027-01-02.md` و`VADA_MASTER_PRODUCT_SPECIFICATION_OWNER_APPROVAL_EDITION_1.2_2027-01-02.md` و`VADA_MASTER_PRODUCT_SPECIFICATION_OWNER_APPROVAL_EDITION_1.3_2027-01-02.md`  
+**الإصدارات السابقة المحفوظة دون استبدال:** `VADA_MASTER_PRODUCT_SPECIFICATION_OWNER_APPROVAL_EDITION_1.0_2027-01-01.md` و`VADA_MASTER_PRODUCT_SPECIFICATION_OWNER_APPROVAL_EDITION_1.1_2027-01-02.md` و`VADA_MASTER_PRODUCT_SPECIFICATION_OWNER_APPROVAL_EDITION_1.2_2027-01-02.md` و`VADA_MASTER_PRODUCT_SPECIFICATION_OWNER_APPROVAL_EDITION_1.3_2027-01-02.md` و`VADA_MASTER_PRODUCT_SPECIFICATION_OWNER_APPROVAL_EDITION_1.4_2027-01-02.md`  
 **الحالة:** إصدار موحد محدث يدمج OWN-01..OWN-06 والحسم التشغيلي §§74–76 وتصحيح ترتيب التجربة الشخصية. تفاصيل MVP والتقنية في §76 توصيات حسم مفوضة؛ لا تصبح اعتماداً نهائياً للحزمة إلا بقرار المالك وفق OWN-06. اعتماد القرارات الستة لا يعني اعتماد كل اقتراح أو تحقق خارجي، ولا اجتياز بوابة التنفيذ.  
 **النطاق:** الرؤية، المجالات، المتطلبات، قواعد التشغيل، الحوكمة، المسؤوليات، القبول والاختبارات، الرحلات، الضوابط، المعمارية والأمن والخصوصية والذكاء الاصطناعي، الحدود المهنية والقانونية، قرارات المالك، الجاهزية وبوابات التنفيذ.
 
@@ -9329,7 +9329,7 @@ OWN-01..OWN-06 = **OWNER-APPROVED**. وتتلخص في:
 
 ### 76.2 اختيارات هندسية لنسخة Android التجريبية
 
-| الطبقة | الاختيار المعتمد لحزمة النموذج التجريبي | حدود القرار |
+| الطبقة | الاختيار المقرر ضمن التفويض لحزمة النموذج التجريبي | حدود القرار |
 |---|---|---|
 | تطبيق الهاتف | Flutter + Dart، Android أولاً | لا تطبيق ويب في النموذج الأول؛ لا إعادة استخدام لشفرة قديمة |
 | API والخادم | NestJS + TypeScript، Modular Monolith، REST موثق بـOpenAPI | لا microservices في MVP؛ الخدمات الداخلية تفصل منطقياً داخل وحدات |
