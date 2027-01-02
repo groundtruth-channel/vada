@@ -110,3 +110,19 @@ These journeys establish cross-domain interactions in the source; they do not pr
 ## 9. Change log
 
 - 2027-01-01: Created a provisional semantic crosswalk for the 24 broad vision domains and 31 coded functional domains from the requirement descriptions and cross-domain journey evidence. The source does not contain an explicit approved 24-to-31 table; therefore all inferred relationships are labelled as analytical and remain subject to later function/subfunction traceability.
+
+ 
+## 10. Function/subfunction-level traceability overlay — 2027-01-02
+
+The domain-level mapping above is now inherited to the full working function catalogue through:
+`docs/02-pre-implementation-journey/2027-01-02/VADA_FULL_TRACEABILITY_AND_PROVENANCE_CLOSURE_MATRIX_01.md`, §§3–5.
+
+- 24/24 vision domains map to one or more of 31/31 DOMs.
+- All 111 F and 114 SUB entries inherit the primary/supporting vision-domain links of their DOM.
+- The inherited links are analytical/derived; they are not source-native labels or owner-approved taxonomy.
+- All 225 F/SUB entries have REQ, AC and TST references. The 6 F and 11 SUB added in catalogue R2 are DERIVED-PROPOSED and their cross-links remain candidate-derived.
+- 42 F/SUB entries have no explicit journey reference in the source/REQ journey matrix. Candidate journey dispositions or reasoned non-applicability are recorded in the integrated matrix §14; these are not promoted to source links.
+- 91 F/SUB entries have candidate C01–C55 links. The remaining 134 are outside the current C matrix's declared cross-case financial/commitment scope; the per-domain scope rationale is recorded in integrated matrix §15.
+- The earlier §6 list of function-level and branch-level mapping work is a historical snapshot before the integrated matrix. It is superseded for current reading by the matrix §§3–5 and §§14–16, while the source-native limitation remains.
+
+**Current judgment:** the 24↔31 and inherited F/SUB traceability inventory is complete as a derived, provenance-labelled crosswalk. It is not a source-verbatim relationship or final owner approval. No new DOM/F/SUB/REQ/AC/TST/J identifiers are created by this overlay.
